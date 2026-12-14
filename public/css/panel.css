@@ -181,3 +181,18 @@
 .asignado span { display: block; }
 .asignado .apagado { color: var(--apagado); }
 .mini__form--asignar .checks { max-height: none; overflow: visible; }
+
+/* Listado compacto: la tabla arranca bien arriba */
+.pnl-main--compacto { padding-top: 14px; gap: 14px; }
+.filtros__buscar .btn--primario { flex: none; }
+
+/* Resumen */
+.grilla-2--par { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (max-width: 900px) { .grilla-2--par { grid-template-columns: 1fr; } }
+.avance { display: inline-flex; align-items: center; gap: 8px; font-weight: 700; font-size: 13px; }
+.avance__barra { width: 80px; height: 6px; border-radius: 999px; background: var(--linea); overflow: hidden; }
+.avance__barra i { display: block; height: 100%; background: var(--verde); }
+.filtros__buscar { flex-wrap: wrap; row-gap: 6px; }
+.filtros__buscar input { flex: 1 1 200px; }
+.filtros__buscar select { font-size: 13.5px; padding: 0 6px; }
+.btn--icono { width: 40px; min-height: 40px; padding: 0; justify-content: center; }

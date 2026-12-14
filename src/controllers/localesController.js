@@ -112,6 +112,27 @@ module.exports = {
     });
   },
 
+  // Totales aparte del listado: general, por provincia y por categoría (según lo asignado)
+  async resumen(req, res) {
+    const base = whereAlcance(req.alcance);
+    const contar = (col) =>
+      db.Local.findAll({
+        where: base,
+        attributes: [col, [db.sequelize.fn("COUNT", db.sequelize.col("id")), "total"], [db.sequelize.fn("SUM", db.sequelize.col("contactado")), "hechos"]],
+        group: [col],
+        raw: true,
+      });
+    const fila = (nombre, c) => ({ nombre, total: Number(c?.total) || 0, hechos: Number(c?.hechos) || 0 });
+    const [porProv, porRubro] = await Promise.all([contar("provincia"), contar("rubro")]);
+    const provincias = req.alcance.provincias.map((p) => fila(p, porProv.find((c) => c.provincia === p))).filter((f) => f.total);
+    const rubros = req.alcance.rubros.map((r) => fila(r, porRubro.find((c) => c.rubro === r))).filter((f) => f.total);
+    const sinRubro = porRubro.find((c) => !c.rubro);
+    if (sinRubro) rubros.push(fila("Sin categoría", sinRubro));
+    const total = provincias.reduce((s, f) => s + f.total, 0);
+    const hechos = provincias.reduce((s, f) => s + f.hechos, 0);
+    res.render("resumen", { titulo: "Resumen", seccion: "resumen", resumen: { total, hechos, pendientes: total - hechos }, provincias, porRubro: rubros });
+  },
+
   nuevo(req, res) {
     const { provincias } = req.alcance;
     const provincia = provincias.includes(req.query.provincia) ? req.query.provincia : provincias.length === 1 ? provincias[0] : "";

@@ -20,9 +20,10 @@ router.use(soloLogueados, cargarAlcance);
 
 // ── Locales ─────────────────────────────────────────────────
 router.get("/", localesController.listado);
+router.get("/resumen", localesController.resumen);
 router.get("/locales/estado", localesController.estado);
-router.get("/locales/nuevo", localesController.nuevo);
-router.post("/locales", localesController.crear);
+router.get("/locales/nuevo", soloAdmin, localesController.nuevo);
+router.post("/locales", soloAdmin, localesController.crear);
 router.get("/locales/:id/editar", localesController.editar);
 router.put("/locales/:id", localesController.actualizar);
 router.post("/locales/:id/contactado", localesController.marcarContactado);

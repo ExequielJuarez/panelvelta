@@ -1,0 +1,48 @@
+<% locals.estilo = 'panel' %>
+<%- include('partials/head') %>
+<%- include('partials/panel-inicio') %>
+<% const pct = (f) => f.total ? Math.round((f.hechos / f.total) * 100) : 0;
+   const tabla = (titulo, filas, filtro) => ({ titulo, filas, filtro }); %>
+
+<section class="cab">
+  <div>
+    <p class="cab__pre">Resumen</p>
+    <h1 class="cab__titulo">Cómo vamos</h1>
+  </div>
+</section>
+
+<section class="kpis">
+  <a href="/" class="kpi"><span class="kpi__t">Total</span><b class="kpi__n"><%= resumen.total %></b></a>
+  <a href="/?estado=pendientes" class="kpi kpi--pend"><span class="kpi__t">Sin contactar</span><b class="kpi__n"><%= resumen.pendientes %></b></a>
+  <a href="/?estado=contactados" class="kpi kpi--ok"><span class="kpi__t">Contactados</span><b class="kpi__n"><%= resumen.hechos %></b></a>
+</section>
+
+<div class="grilla-2 grilla-2--par">
+  <% [tabla('Por provincia', provincias, 'provincia'), tabla('Por categoría', porRubro, 'rubro')].forEach(t => { %>
+    <section class="tarjeta">
+      <h2 class="tarjeta__titulo"><%= t.titulo %></h2>
+      <div class="tabla-envoltura">
+        <table class="tabla tabla--simple">
+          <thead><tr><th><%= t.filtro === 'provincia' ? 'Provincia' : 'Categoría' %></th><th>Locales</th><th>Contactados</th><th>Sin contactar</th><th>Avance</th></tr></thead>
+          <tbody>
+            <% t.filas.forEach(f => { %>
+              <tr>
+                <td data-t="<%= t.filtro === 'provincia' ? 'Provincia' : 'Categoría' %>">
+                  <% if (f.nombre === 'Sin categoría') { %><strong><%= f.nombre %></strong>
+                  <% } else { %><a href="/?<%= t.filtro %>=<%= encodeURIComponent(f.nombre) %>" class="link"><strong><%= f.nombre %></strong></a><% } %>
+                </td>
+                <td data-t="Locales"><%= f.total %></td>
+                <td data-t="Contactados"><%= f.hechos %></td>
+                <td data-t="Sin contactar"><%= f.total - f.hechos %></td>
+                <td data-t="Avance"><span class="avance"><span class="avance__barra"><i style="width: <%= pct(f) %>%"></i></span><%= pct(f) %>%</span></td>
+              </tr>
+            <% }) %>
+            <% if (!t.filas.length) { %><tr><td colspan="5" class="nada">Sin locales todavía.</td></tr><% } %>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  <% }) %>
+</div>
+
+<%- include('partials/panel-fin') %>

@@ -2,6 +2,7 @@
 <% const sec = locals.seccion || '';
    const items = [
      ['locales', '/', 'Locales', '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'],
+     ['resumen', '/resumen', 'Resumen', '<path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/>'],
    ];
    if (esSuperAdmin(usuario)) items.push(['usuarios', '/usuarios', 'Equipo', '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 013.5 6"/>']);
 %>
@@ -37,4 +38,4 @@
     </div>
   </header>
 
-  <main class="pnl-main" id="contenido">
+  <main class="pnl-main <%= locals.compacto ? 'pnl-main--compacto' : '' %>" id="contenido">

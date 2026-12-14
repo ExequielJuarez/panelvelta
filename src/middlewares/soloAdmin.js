@@ -1,4 +1,4 @@
-// Solo para admin o superadmin (borrar locales)
+// Solo para admin o superadmin (cargar y borrar locales)
 const { esAdmin } = require("../helpers/roles");
 module.exports = (req, res, next) => {
   if (esAdmin(req.session.usuarioLogueado)) return next();

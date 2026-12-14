@@ -1,4 +1,4 @@
-<% locals.estilo = 'panel' %>
+<% locals.estilo = 'panel'; locals.compacto = true; %>
 <%- include('partials/head') %>
 <%- include('partials/panel-inicio') %>
 
@@ -10,30 +10,13 @@
      const s = p.toString();
      return '/' + (s ? '?' + s : '');
    };
+   const puedeCargar = esAdmin(usuario);
    const puedeDesmarcar = (l) => !l.contactado || l.contactadoPorId === usuario.id || esAdmin(usuario);
 %>
-
-<section class="cab">
-  <div>
-    <p class="cab__pre">Listado</p>
-    <h1 class="cab__titulo">Locales por provincia</h1>
-  </div>
-  <a href="/locales/nuevo<%= filtros.provincia ? '?provincia=' + encodeURIComponent(filtros.provincia) : '' %>" class="btn btn--primario">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
-    Agregar local
-  </a>
-</section>
-
-<section class="kpis">
-  <a href="<%= url({ estado: '' }) %>" class="kpi <%= !filtros.estado ? 'activo' : '' %>"><span class="kpi__t">Total</span><b class="kpi__n" data-kpi="total"><%= resumen.total %></b></a>
-  <a href="<%= url({ estado: 'pendientes' }) %>" class="kpi kpi--pend <%= filtros.estado === 'pendientes' ? 'activo' : '' %>"><span class="kpi__t">Sin contactar</span><b class="kpi__n" data-kpi="pendientes"><%= resumen.pendientes %></b></a>
-  <a href="<%= url({ estado: 'contactados' }) %>" class="kpi kpi--ok <%= filtros.estado === 'contactados' ? 'activo' : '' %>"><span class="kpi__t">Contactados</span><b class="kpi__n" data-kpi="hechos"><%= resumen.hechos %></b></a>
-</section>
 
 <section class="filtros">
   <form action="/" method="GET" class="filtros__buscar">
     <% if (filtros.provincia) { %><input type="hidden" name="provincia" value="<%= filtros.provincia %>"><% } %>
-    <% if (filtros.estado) { %><input type="hidden" name="estado" value="<%= filtros.estado %>"><% } %>
     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
     <input type="search" name="q" value="<%= filtros.q %>" placeholder="Buscar local, nombre, ubicación, Instagram…" aria-label="Buscar">
     <select name="provincia" aria-label="Provincia" onchange="this.form.submit()">
@@ -41,6 +24,11 @@
       <% provincias.forEach(p => { const c = porProvincia[p]; %>
         <option value="<%= p %>" <%= filtros.provincia === p ? 'selected' : '' %>><%= p %><%= c ? ` (${c.total})` : '' %></option>
       <% }) %>
+    </select>
+    <select name="estado" aria-label="Estado" onchange="this.form.submit()">
+      <option value="">Todos los estados</option>
+      <option value="pendientes" <%= filtros.estado === 'pendientes' ? 'selected' : '' %>>Sin contactar</option>
+      <option value="contactados" <%= filtros.estado === 'contactados' ? 'selected' : '' %>>Contactados</option>
     </select>
     <select name="rubro" aria-label="Categoría" onchange="this.form.submit()">
       <option value="">Todas las categorías</option>
@@ -63,6 +51,11 @@
       <option value="revisar" <%= filtros.web === 'revisar' ? 'selected' : '' %>>Web sin revisar</option>
     </select>
     <button type="submit" class="btn">Buscar</button>
+    <% if (puedeCargar) { %>
+      <a href="/locales/nuevo<%= filtros.provincia ? '?provincia=' + encodeURIComponent(filtros.provincia) : '' %>" class="btn btn--primario btn--icono" title="Agregar local" aria-label="Agregar local">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+      </a>
+    <% } %>
   </form>
 </section>
 
@@ -73,8 +66,8 @@
       <p>Probá con otra búsqueda o <a href="/">mirá todo el listado</a>.</p>
     <% } else { %>
       <h2>Todavía no hay locales cargados</h2>
-      <p>Agregá el primero y empezá a marcar los contactos del equipo.</p>
-      <a href="/locales/nuevo" class="btn btn--primario">Agregar local</a>
+      <p>Cuando un admin cargue locales, van a aparecer acá.</p>
+      <% if (puedeCargar) { %><a href="/locales/nuevo" class="btn btn--primario">Agregar local</a><% } %>
     <% } %>
   </section>
 <% } %>
@@ -84,7 +77,7 @@
     <header class="provincia__cab">
       <h2><%= g.provincia %></h2>
       <p><b data-cuenta="total"><%= g.locales.length %></b> <%= g.locales.length === 1 ? 'local' : 'locales' %> · <b data-cuenta="hechos"><%= hechos %></b> contactados</p>
-      <a href="/locales/nuevo?provincia=<%= encodeURIComponent(g.provincia) %>" class="provincia__mas" title="Agregar local en <%= g.provincia %>">+ Agregar</a>
+      <% if (puedeCargar) { %><a href="/locales/nuevo?provincia=<%= encodeURIComponent(g.provincia) %>" class="provincia__mas" title="Agregar local en <%= g.provincia %>">+ Agregar</a><% } %>
     </header>
 
     <div class="tabla-envoltura">
