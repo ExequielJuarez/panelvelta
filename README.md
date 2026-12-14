@@ -19,7 +19,7 @@ La base `velta_panel` y sus tablas se crean solas al arrancar.
 ## Acceso
 
 - Usuario **admin** / contraseña **admin1234** (rol **superadmin**; cambiala en
-  *Cambiar mi contraseña* o poné `ADMIN_PASSWORD` en el `.env`).
+  *Cambiar mi contraseña*; `ADMIN_PASSWORD` en el `.env` solo sirve para la contraseña inicial).
 - Solo el superadmin crea los usuarios del equipo en **Equipo**. El *nombre* de cada usuario
   es el que aparece en "Contactado por".
 

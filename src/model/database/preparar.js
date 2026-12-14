@@ -21,7 +21,8 @@ async function crearBaseSiFalta() {
 }
 
 // El superadmin fijo (admin / admin1234) se crea solo si no hay ningún superadmin.
-// Si en el .env está ADMIN_PASSWORD, esa pasa a ser su contraseña.
+// Si en el .env está ADMIN_PASSWORD, se usa esa al crearlo. Después NO se vuelve a aplicar:
+// la contraseña que se cambie desde el panel queda guardada aunque se reinicie el servidor.
 async function asegurarAdmin(db) {
   // Bases anteriores no tenían el rol superadmin
   const { rol } = await db.sequelize.getQueryInterface().describeTable("usuarios");
@@ -36,16 +37,10 @@ async function asegurarAdmin(db) {
       await admin.update({ rol: "superadmin" });
       console.log("👑 El usuario admin ahora es superadmin");
     } else {
-      await db.Usuario.create({ ...ADMIN, password: bcrypt.hashSync(ADMIN.password, 10) });
-      console.log("👤 Usuario superadmin creado (admin / admin1234)");
-    }
-  }
-  const nueva = process.env.ADMIN_PASSWORD;
-  if (nueva && nueva.length >= 8) {
-    const admin = await db.Usuario.scope("conPassword").findOne({ where: { usuario: ADMIN.usuario } });
-    if (admin && !bcrypt.compareSync(nueva, admin.password)) {
-      await admin.update({ password: bcrypt.hashSync(nueva, 10) });
-      console.log("🔐 Contraseña del admin actualizada desde ADMIN_PASSWORD");
+      const delEnv = process.env.ADMIN_PASSWORD;
+      const clave = delEnv && delEnv.length >= 8 ? delEnv : ADMIN.password;
+      await db.Usuario.create({ ...ADMIN, password: bcrypt.hashSync(clave, 10) });
+      console.log(`👤 Usuario superadmin creado (admin / ${clave === ADMIN.password ? "admin1234" : "la de ADMIN_PASSWORD"})`);
     }
   }
 }
