@@ -1,0 +1,277 @@
+[
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Wine Concept",
+  "ubicacion": "San Luis 1612, Posadas",
+  "instagram": "@wineconcept",
+  "seguidores": 3601,
+  "whatsapp": "543765229042",
+  "telefono": "0376 522-9042",
+  "web": "wine-concept.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Gaucha Wine",
+  "ubicacion": "Av. Bartolomé Mitre 1902, Posadas",
+  "instagram": "@gauchawines",
+  "seguidores": 4070,
+  "whatsapp": "5493765291911",
+  "telefono": "0376 438-5885",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Buen Gusto Vinoteca",
+  "ubicacion": "Posadas",
+  "instagram": "@buengustovinoteca123",
+  "seguidores": 6068,
+  "whatsapp": "5493764226262",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Pinot Buenos Vinos",
+  "ubicacion": "Av. Sgto. Cabral 2464, Posadas",
+  "instagram": "@pinotvinos",
+  "seguidores": 10800,
+  "whatsapp": "5493765047499",
+  "telefono": "0376 504-7499",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Napa Vinoteca Bar",
+  "ubicacion": "Posadas",
+  "instagram": "@napavinoteca",
+  "seguidores": 2592,
+  "web": "napa.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Barrika's Vinotecas",
+  "ubicacion": "Entre Ríos 2222, Posadas",
+  "instagram": "@barrikavinoteca",
+  "seguidores": 1640,
+  "telefono": "0376 442-1385",
+  "web": "barrika.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca El Gallego",
+  "ubicacion": "Av. Centenario 3133, Posadas",
+  "instagram": "@vinotecaelgallego",
+  "seguidores": 2391,
+  "whatsapp": "5493764581414",
+  "telefono": "0376 472-4482",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Tonel",
+  "ubicacion": "Posadas",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Cepas Vinos",
+  "ubicacion": "Posadas",
+  "instagram": "@cepasvinosposadas",
+  "seguidores": 2092,
+  "whatsapp": "543764669571",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Nuevo Orden",
+  "ubicacion": "Av. Corrientes 1866, Posadas",
+  "instagram": "@nuevoordenposadas",
+  "seguidores": 9875,
+  "whatsapp": "5493764211201",
+  "telefono": "0376 421-1201",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Delidrinks",
+  "ubicacion": "Salta 2209, Posadas",
+  "instagram": "@delidrinksposadas",
+  "seguidores": 59900,
+  "whatsapp": "5493764284333",
+  "telefono": "0376 428-4333",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Todo Frío Market",
+  "ubicacion": "Av. República Oriental del Uruguay, Posadas",
+  "instagram": "@todofrio",
+  "seguidores": 3404,
+  "whatsapp": "5493765292609",
+  "telefono": "0376 529-2609",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Vid",
+  "ubicacion": "Av. Vivanco, Posadas",
+  "instagram": "@lavidvinoteca",
+  "seguidores": 327,
+  "telefono": "0376 431-2080",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Weekend Drink Store",
+  "ubicacion": "San Lorenzo 2079, Posadas",
+  "instagram": "@weekendbebidas",
+  "seguidores": 6588,
+  "whatsapp": "543764905547",
+  "telefono": "0376 490-5547",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Generación Y",
+  "ubicacion": "Posadas",
+  "instagram": "@generaciony.ar",
+  "seguidores": 36800,
+  "whatsapp": "5493765074999",
+  "web": "generaciony.menudigital.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Cavas Vinoteca",
+  "ubicacion": "Posadas",
+  "instagram": "@cavasvinoteca",
+  "seguidores": 238,
+  "telefono": "0376 443-2738",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Bebidas Chon",
+  "ubicacion": "Posadas",
+  "instagram": "@bebidaschon",
+  "seguidores": 2156,
+  "whatsapp": "543764249404",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Distribuidora Mr. Wine",
+  "ubicacion": "Av. Rademacher 3969, Posadas",
+  "telefono": "0376 442-6462",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Don Rosendo Vinoteca",
+  "ubicacion": "Av. Jauretche 3905, Posadas",
+  "instagram": "@donrosendo_",
+  "seguidores": 128,
+  "whatsapp": "5493764880494",
+  "telefono": "0376 488-0494",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Punto Drink",
+  "ubicacion": "Av. República Oriental del Uruguay, Posadas",
+  "instagram": "@puntodrinkposadas",
+  "seguidores": 5715,
+  "telefono": "0376 452-1242",
+  "web": "puntodrink.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Carpe Diem",
+  "ubicacion": "Av. Domingo Cabred 2090, Posadas",
+  "telefono": "0376 410-9509",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Cir Blend",
+  "ubicacion": "Av. Francisco de Haro 508, Posadas",
+  "instagram": "@cirblend.vinos",
+  "seguidores": 412,
+  "telefono": "0376 460-3742",
+  "web": "cirblend.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Estación Bebidas",
+  "ubicacion": "C. 147 6869, Posadas",
+  "instagram": "@estacionbebidas_posadas",
+  "seguidores": 1295,
+  "whatsapp": "5493764659122",
+  "telefono": "0376 465-9122",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinomio Veredita del Vino",
+  "ubicacion": "Santa Fe 1980, Posadas",
+  "instagram": "@veredadevinomio",
+  "seguidores": 4613,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Así es la Birra",
+  "ubicacion": "Colón 1445, Posadas",
+  "telefono": "0376 477-0583",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Bouquet Vinos",
+  "ubicacion": "Av. Cocomarola 7341, Posadas",
+  "instagram": "@bouquetvineria",
+  "seguidores": 2600,
+  "telefono": "0376 414-5083",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Posadas Wine",
+  "ubicacion": "Posadas",
+  "instagram": "@posadaswine",
+  "seguidores": 1798,
+  "whatsapp": "5493764249788",
+  "tieneWeb": false
+ }
+]

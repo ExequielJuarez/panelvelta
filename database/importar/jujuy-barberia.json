@@ -1,0 +1,92 @@
+[
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Depelos Distribuidora de Artículos de Peluquería",
+  "ubicacion": "Gral. Alvear 675, San Salvador de Jujuy",
+  "instagram": "@depelosjujuy",
+  "seguidores": 3817,
+  "whatsapp": "5493885012254",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Mia Distribuidora Jujuy",
+  "ubicacion": "Gral. Alvear 1349, San Salvador de Jujuy",
+  "instagram": "@distribuidoramia19",
+  "seguidores": 88,
+  "whatsapp": "5493884484508",
+  "web": "https://miadistribuidora.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Perfumería Venus",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@perfumeria_venus_ii",
+  "seguidores": 1654,
+  "web": "https://perfumeriavenus.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Club Capelli Jujuy",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@clubcapellijujuy",
+  "seguidores": 524,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "MERCI insumos para peluquerías",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@merci.insumos",
+  "seguidores": 78,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Velvet Distribuidora",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@velvet_distribuidora",
+  "seguidores": 2475,
+  "whatsapp": "5493884347445",
+  "web": "https://velvetdistribuidora.empretienda.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "GROW Salon Distribuidora",
+  "ubicacion": "Av. Gral. Martijena 32, San Salvador de Jujuy",
+  "instagram": "@grow.distribuidora",
+  "seguidores": 541,
+  "whatsapp": "5493884969840",
+  "web": "https://growdistribuidora.empretienda.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Noni Insumos",
+  "ubicacion": "Urdininea 278, San Salvador de Jujuy",
+  "instagram": "@noni.insumos",
+  "seguidores": 686,
+  "whatsapp": "5493885840542",
+  "web": "https://noniinsumos.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Cosméticos Monique",
+  "ubicacion": "Cap. García Cuerva 617, San Salvador de Jujuy",
+  "whatsapp": "5493885193153",
+  "tieneWeb": false
+ }
+]

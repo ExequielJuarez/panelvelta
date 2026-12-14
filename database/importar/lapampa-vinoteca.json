@@ -1,0 +1,110 @@
+[
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "ByB Vinotecas Boutique",
+  "ubicacion": "M. T. de Alvear 696, Santa Rosa",
+  "whatsapp": "5492954549932",
+  "telefono": "02954 54-9932",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Bodega Vinoteca",
+  "ubicacion": "Pellegrini 278, Santa Rosa",
+  "telefono": "02954 45-6540",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Tonel Vinos",
+  "ubicacion": "Av. Perón, Santa Rosa",
+  "telefono": "02954 41-2733",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteka",
+  "ubicacion": "Av. Santiago Marzo, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Caminos",
+  "ubicacion": "Av. Ameghino 782, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vino",
+  "ubicacion": "Quintana 54, Santa Rosa",
+  "whatsapp": "5492954335443",
+  "telefono": "02954 33-5443",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "SM Almacén de Vinos",
+  "ubicacion": "Av. Dr. Palacios 1611, Santa Rosa",
+  "whatsapp": "5492954541770",
+  "telefono": "02954 54-1770",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Entre Copas",
+  "ubicacion": "Nicolino Locche 559, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Paby's Licorería",
+  "ubicacion": "San Luis 365, Santa Rosa",
+  "whatsapp": "5492954677951",
+  "telefono": "02954 67-7951",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Borgoña Tienda de Vinos",
+  "ubicacion": "Av. San Martín 730, Santa Rosa",
+  "telefono": "02954 40-2656",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Distribuidora ByM Capel",
+  "ubicacion": "Av. Santiago Marzo, Santa Rosa",
+  "whatsapp": "5492954677854",
+  "telefono": "02954 67-7854",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Distribuidora Enzo",
+  "ubicacion": "San Roque 2190, Santa Rosa",
+  "whatsapp": "5492954514323",
+  "telefono": "02954 51-4323",
+  "web": "distribuidoraenzo.tiendanegocio.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Uva Wine Bar",
+  "ubicacion": "Quintana 54, Santa Rosa",
+  "telefono": "02954 47-7634",
+  "tieneWeb": false
+ }
+]

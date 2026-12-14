@@ -1,0 +1,360 @@
+[
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Tienda Galver",
+  "ubicacion": "9 de Julio 71, Santa Rosa",
+  "telefono": "02954 42-2362",
+  "web": "galver.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "VIA Ropa Urbana",
+  "ubicacion": "Gral. Pico 135, Santa Rosa",
+  "whatsapp": "5492954772900",
+  "telefono": "02954 77-2900",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Dúo Indumentaria",
+  "ubicacion": "25 de Mayo 466, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Mora",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "instagram": "@morasantarosa",
+  "seguidores": 8885,
+  "telefono": "02954 41-5272",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Delta Street Indumentaria",
+  "ubicacion": "Cnel. Gil 325, Santa Rosa",
+  "instagram": "@deltastreet.ar",
+  "seguidores": 16800,
+  "whatsapp": "5492954390108",
+  "telefono": "02954 39-0108",
+  "web": "deltastreet.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Signore",
+  "ubicacion": "Quintana 83, Santa Rosa",
+  "telefono": "02954 41-6316",
+  "web": "signore.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Aitue Vestir",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "instagram": "@aituevestir",
+  "seguidores": 4210,
+  "whatsapp": "5492954665091",
+  "telefono": "02954 66-5091",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Select Sastrería",
+  "ubicacion": "Pellegrini 212, Santa Rosa",
+  "whatsapp": "5492954242800",
+  "telefono": "02954 24-2800",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Kirilan Deportes",
+  "ubicacion": "Hipólito Yrigoyen 202, Santa Rosa",
+  "telefono": "02954 41-4029",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Juana La Cuerda Indumentaria",
+  "ubicacion": "Mansilla 659, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Kraken",
+  "ubicacion": "Esq. Villegas, Santa Rosa",
+  "whatsapp": "5492954605613",
+  "telefono": "02954 60-5613",
+  "web": "krakenshop.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Zona Fitness Indumentaria",
+  "ubicacion": "Av. San Martín 184, Santa Rosa",
+  "whatsapp": "5492954809652",
+  "telefono": "02954 80-9652",
+  "web": "ammazona.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "More Indumentaria Deportiva",
+  "ubicacion": "Jones 1760, Santa Rosa",
+  "telefono": "02954 43-8464",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "La Colmena",
+  "ubicacion": "Cnel. Gil 201, Santa Rosa",
+  "whatsapp": "5492954734002",
+  "telefono": "02954 73-4002",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "La Tranquera Todo Grafa",
+  "ubicacion": "Juan B. Justo 302, Santa Rosa",
+  "whatsapp": "5492954561111",
+  "telefono": "02954 56-1111",
+  "web": "latranquera.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Seven Indumentaria",
+  "ubicacion": "Pestalozzi 827, Santa Rosa",
+  "instagram": "@se7en_indumentaria_ok",
+  "seguidores": 3018,
+  "whatsapp": "5492954592670",
+  "telefono": "02954 81-5671",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "De Moda Indumentaria",
+  "ubicacion": "Cnel. Gil 671, Santa Rosa",
+  "whatsapp": "5492954813136",
+  "telefono": "02954 81-3136",
+  "web": "demodaa.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Líbero Deportes Santa Rosa",
+  "ubicacion": "25 de Mayo 235, Santa Rosa",
+  "instagram": "@liberosantarosa",
+  "seguidores": 8971,
+  "whatsapp": "5492954385635",
+  "telefono": "02954 38-5635",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Elece Creaciones",
+  "ubicacion": "Cnel. Gil 100, Santa Rosa",
+  "whatsapp": "5492954817028",
+  "telefono": "02954 81-7028",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Zhoue",
+  "ubicacion": "Avellaneda 112, Santa Rosa",
+  "whatsapp": "5492954303440",
+  "telefono": "02954 30-3440",
+  "web": "zhoue.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "La Cumbre Ropa Deportiva",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "whatsapp": "5492954877524",
+  "telefono": "02954 87-7524",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "BienBenito Ropa+Arte",
+  "ubicacion": "Hipólito Yrigoyen 702, Santa Rosa",
+  "whatsapp": "5492954342358",
+  "telefono": "02954 34-2358",
+  "web": "bienbenito.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Be Strong Indumentaria Deportiva",
+  "ubicacion": "Hilario Lagos 685, Santa Rosa",
+  "whatsapp": "5492954299745",
+  "telefono": "02954 29-9745",
+  "web": "bestrongdeportiva.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Sarah Indumentaria",
+  "ubicacion": "Av. San Martín Este 50, Santa Rosa",
+  "instagram": "@sarah.indumentaria",
+  "seguidores": 3584,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Kill Santa Rosa",
+  "ubicacion": "Gral. Pico 335, Santa Rosa",
+  "whatsapp": "5492954612882",
+  "telefono": "02954 61-2882",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Renata",
+  "ubicacion": "Caminito 75, Santa Rosa",
+  "telefono": "02954 46-9732",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Rústicos",
+  "ubicacion": "Mansilla 430, Santa Rosa",
+  "whatsapp": "5492954337874",
+  "telefono": "02954 33-7874",
+  "web": "rusticoslp.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Bodacious Clothing Store",
+  "ubicacion": "Hipólito Yrigoyen 25, Santa Rosa",
+  "whatsapp": "5492954745303",
+  "telefono": "02954 74-5303",
+  "web": "bodaciousclothing.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "R.D Indumentaria",
+  "ubicacion": "Unanue 474, Santa Rosa",
+  "whatsapp": "5492954655253",
+  "telefono": "02954 65-5253",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "El Palenque Ropa de Campo",
+  "ubicacion": "Juan XXIII 1753, Santa Rosa",
+  "telefono": "02954 41-1513",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Tienda D'tutto",
+  "ubicacion": "Marcelo T. de Alvear 9, Santa Rosa",
+  "instagram": "@tiendadtutto",
+  "seguidores": 1784,
+  "whatsapp": "5492954704040",
+  "telefono": "02954 70-4040",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Gladis De Biasi Boutique",
+  "ubicacion": "Escalante 183, Santa Rosa",
+  "telefono": "02954 41-1527",
+  "web": "gladisodedebiasi.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "La Percha",
+  "ubicacion": "Bartolomé Mitre 50, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Donatella",
+  "ubicacion": "9 de Julio 180, Santa Rosa",
+  "instagram": "@donatella.lp",
+  "seguidores": 13200,
+  "whatsapp": "5492954591037",
+  "telefono": "02954 59-1037",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Reset",
+  "ubicacion": "Gral. Pico 229, Santa Rosa",
+  "instagram": "@reset.ind",
+  "seguidores": 15400,
+  "whatsapp": "5492954386511",
+  "telefono": "02954 38-6511",
+  "web": "reset3.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "La Góndola",
+  "ubicacion": "Córdoba 674, Santa Rosa",
+  "telefono": "02954 41-2619",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Vasquitas",
+  "ubicacion": "Lisandro de la Torre 7, Santa Rosa",
+  "whatsapp": "5492954378079",
+  "telefono": "02954 37-8079",
+  "web": "vasquitas.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Ropa",
+  "nombreLocal": "Textil Santa Rosa",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "whatsapp": "5492954387400",
+  "telefono": "02954 38-7400",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,234 @@
+[
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Millenium Computación",
+  "ubicacion": "Alvarado 915, Salta",
+  "instagram": "@milleniumcomputacionsalta",
+  "seguidores": 463,
+  "whatsapp": "543872283658",
+  "telefono": "0387 421-5177",
+  "web": "https://milleniumcomputacion.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "SALTACOM",
+  "ubicacion": "Caseros 856, Salta",
+  "instagram": "@saltacom_informatica",
+  "seguidores": 3576,
+  "whatsapp": "5493875126555",
+  "web": "https://www.saltacom.com/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Informática Miguel Llaó",
+  "ubicacion": "Frente Central de Policía, Salta",
+  "instagram": "@informaticallao",
+  "seguidores": 546,
+  "telefono": "0387 422-1316",
+  "web": "https://miguelllao.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Delta Computación",
+  "ubicacion": "Córdoba 245, Salta",
+  "instagram": "@deltacompusalta",
+  "seguidores": 90,
+  "telefono": "0387 431-1329",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Black",
+  "ubicacion": "La Florida 219, Salta",
+  "instagram": "@blacksaltaonline",
+  "seguidores": 35100,
+  "whatsapp": "5493874462316",
+  "telefono": "0387 431-5727",
+  "web": "https://blacksalta.com/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Nova Informática S.A. - Salta",
+  "ubicacion": "Salta Capital",
+  "instagram": "@novainformaticastore",
+  "seguidores": 4927,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Compu Hard",
+  "ubicacion": "Rivadavia 688, Salta",
+  "instagram": "@compuhard_",
+  "seguidores": 195,
+  "whatsapp": "5493876391839",
+  "telefono": "0387 431-0876",
+  "web": "https://compuhardsalta.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Eproveed",
+  "ubicacion": "Catamarca 362, Salta",
+  "instagram": "@eproveed_",
+  "seguidores": 7065,
+  "whatsapp": "5493875128300",
+  "web": "https://eproveed.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "ToP Informática",
+  "ubicacion": "Barrio Parque Belgrano, Salta",
+  "instagram": "@top_informatica_salta",
+  "seguidores": 706,
+  "whatsapp": "5493876009652",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "MEBAC",
+  "ubicacion": "Salta Capital",
+  "instagram": "@mebacsalta",
+  "seguidores": 10600,
+  "whatsapp": "5493875849278",
+  "web": "https://www.mebac.com.ar/salta",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Pixer Electrónica",
+  "ubicacion": "Mendoza 806, Salta",
+  "instagram": "@pixersalta",
+  "seguidores": 26000,
+  "whatsapp": "5493875887713",
+  "telefono": "0387 525-7387",
+  "web": "https://pixerelectronica.com/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Radaz PC Zona Norte",
+  "ubicacion": "Barrio Universidad Católica, Salta",
+  "instagram": "@radazpc",
+  "seguidores": 352,
+  "whatsapp": "5493875278489",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Drska Computación",
+  "ubicacion": "Av. San Martín 608, Salta",
+  "instagram": "@drska_computacion",
+  "seguidores": 133,
+  "whatsapp": "5493876093063",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "ACSI Soluciones Informáticas",
+  "ubicacion": "Maipú 149, Salta",
+  "whatsapp": "5493876328740",
+  "web": "https://acsisalta.com/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "El Aleph Informática",
+  "ubicacion": "San Luis 569, Salta",
+  "telefono": "0387 409-4961",
+  "web": "https://elalephsalta.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Tecnograf",
+  "ubicacion": "Salta Capital",
+  "instagram": "@tecnografsa",
+  "seguidores": 5115,
+  "web": "https://tecnografsalta.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Binario Informática Samsung",
+  "ubicacion": "Av. Paraguay 1215, Salta",
+  "instagram": "@binario_informatica",
+  "seguidores": 240,
+  "telefono": "0387 423-5594",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "SIStec",
+  "ubicacion": "Alvarado 1073, Salta",
+  "instagram": "@sistec_salta",
+  "seguidores": 1797,
+  "whatsapp": "5493875080876",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Logic Informática",
+  "ubicacion": "12 de Octubre 110, Salta",
+  "telefono": "0387 402-8800",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Frontera Informática",
+  "ubicacion": "Mendoza 149, Salta",
+  "telefono": "0387 422-4246",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "Herters Soluciones Informáticas",
+  "ubicacion": "La Rioja 625, Salta",
+  "whatsapp": "5493876848549",
+  "web": "https://herters.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "ECIN Soluciones",
+  "ubicacion": "Catamarca 12, Salta",
+  "telefono": "0387 431-9200",
+  "web": "https://ecinsoluciones.com/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Informática",
+  "nombreLocal": "LX-NET Informática",
+  "ubicacion": "B° Universidad Católica, Salta",
+  "telefono": "0387 496-5596",
+  "web": "https://lx-net.com.ar/",
+  "tieneWeb": true
+ }
+]

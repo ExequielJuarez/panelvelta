@@ -1,0 +1,391 @@
+[
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Pencilbag Mayorista",
+  "ubicacion": "Buenos Aires 398, Córdoba",
+  "whatsapp": "5493517310921",
+  "telefono": "0351 731-0921",
+  "web": "pencilbag.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Mayorista Sofía",
+  "ubicacion": "Buenos Aires 346, Córdoba",
+  "whatsapp": "5493517533005",
+  "telefono": "0351 753-3005",
+  "web": "mayoristasofia.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Social",
+  "ubicacion": "Deán Funes 45, Córdoba",
+  "instagram": "@libreria.social",
+  "seguidores": 8483,
+  "whatsapp": "5493512146518",
+  "telefono": "0351 214-6518",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Mil Trazos",
+  "ubicacion": "Crisol 106, Córdoba",
+  "whatsapp": "5493516329830",
+  "telefono": "0351 632-9830",
+  "web": "libreriamiltrazos.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Buenos Aires",
+  "ubicacion": "Buenos Aires 536, Córdoba",
+  "instagram": "@libreriabuenosairesok",
+  "seguidores": 7662,
+  "whatsapp": "5493516666337",
+  "telefono": "0351 666-6337",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "El Buen Papel",
+  "ubicacion": "Córdoba",
+  "whatsapp": "5493513935944",
+  "telefono": "0351 393-5944",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "La Librería de Bolsillo",
+  "ubicacion": "Entre Ríos 412, Córdoba",
+  "whatsapp": "5493517030999",
+  "telefono": "0351 703-0999",
+  "web": "libreriadebolsillo.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Punto Centro",
+  "ubicacion": "San Jerónimo 270, Córdoba",
+  "whatsapp": "5493517664903",
+  "telefono": "0351 766-4903",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Estela Montenegro Librería",
+  "ubicacion": "Córdoba, Córdoba",
+  "telefono": "0351 424-1898",
+  "web": "estelamontenegro.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "La Paz Librería Escolar",
+  "ubicacion": "Garzón Maceda, Córdoba",
+  "whatsapp": "5493516280708",
+  "telefono": "0351 628-0708",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Casa Mirta",
+  "ubicacion": "Cura Brochero, Córdoba",
+  "telefono": "0351 474-0329",
+  "web": "casamirta.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Libremática",
+  "ubicacion": "Jujuy 258, Córdoba",
+  "whatsapp": "5493518009633",
+  "telefono": "0351 800-9633",
+  "web": "librematica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "PIXEL Librería + Gráfica",
+  "ubicacion": "Córdoba, Córdoba",
+  "telefono": "0351 422-4490",
+  "web": "pixelgrafica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Papelera Caseros",
+  "ubicacion": "Caseros 928, Córdoba",
+  "whatsapp": "5493515999337",
+  "telefono": "0351 599-9337",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Lima",
+  "ubicacion": "Lima 2100, Córdoba",
+  "whatsapp": "5493512410739",
+  "telefono": "0351 241-0739",
+  "web": "pedix.app/librerialima",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Tinta Amarilla",
+  "ubicacion": "Av. Duarte Quirós 1400, Córdoba",
+  "whatsapp": "5493517388287",
+  "telefono": "0351 738-8287",
+  "web": "tintaamarilla.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Fede",
+  "ubicacion": "Roma 1205, Córdoba",
+  "whatsapp": "5493513151405",
+  "telefono": "0351 315-1405",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Master Copy",
+  "ubicacion": "9 de Julio 931, Córdoba",
+  "whatsapp": "5493512039852",
+  "telefono": "0351 203-9852",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería y Papelería Arco Iris",
+  "ubicacion": "Av. Colón 2744, Córdoba",
+  "telefono": "0351 408-4209",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Offischool Librerías",
+  "ubicacion": "Galería Cabildo, Córdoba",
+  "whatsapp": "5493518138640",
+  "telefono": "0351 813-8640",
+  "web": "offischool.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "El Mundo del Libro",
+  "ubicacion": "Obispo Trejo, Córdoba",
+  "whatsapp": "5493516085555",
+  "telefono": "0351 608-5555",
+  "web": "elmundodellibro.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Sarmiento Librerías",
+  "ubicacion": "Av. Duarte Quirós 2752, Córdoba",
+  "whatsapp": "5493516136594",
+  "telefono": "0351 613-6594",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Lunaria Librerías",
+  "ubicacion": "José Manuel Estrada, Córdoba",
+  "whatsapp": "5493516208180",
+  "telefono": "0351 620-8180",
+  "web": "lunarialibrerias.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "La Tiendita Librería & Gráfica",
+  "ubicacion": "Mariano Fragueiro 2192, Córdoba",
+  "whatsapp": "5493515467447",
+  "telefono": "0351 546-7447",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Los Troncos",
+  "ubicacion": "Av. Fuerza Aérea 2989, Córdoba",
+  "instagram": "@librerialostroncos",
+  "seguidores": 6436,
+  "whatsapp": "5493512807006",
+  "telefono": "0351 280-7006",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Grafitto Librería",
+  "ubicacion": "Independencia 915, Córdoba",
+  "whatsapp": "5493515334565",
+  "telefono": "0351 533-4565",
+  "web": "grafitto.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Ri-Lu",
+  "ubicacion": "Av. Vélez Sarsfield, Córdoba",
+  "telefono": "0351 422-9951",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Rioja",
+  "ubicacion": "La Rioja 14, Córdoba",
+  "telefono": "0351 421-3288",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Graffitti Librería",
+  "ubicacion": "Av. Vélez Sarsfield, Córdoba",
+  "whatsapp": "5493516185296",
+  "telefono": "0351 618-5296",
+  "web": "graffittilibreria.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Papelera Box3",
+  "ubicacion": "Caseros 954, Córdoba",
+  "whatsapp": "5493517404617",
+  "telefono": "0351 740-4617",
+  "web": "papelerabox3.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Quantum Librería Técnica",
+  "ubicacion": "Ituzaingó 1156, Córdoba",
+  "whatsapp": "5493512410762",
+  "telefono": "0351 241-0762",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "PDF Pasados de Finales",
+  "ubicacion": "Crisol 240, Córdoba",
+  "instagram": "@pasadosdefinales",
+  "seguidores": 1235,
+  "whatsapp": "5493512607373",
+  "telefono": "0351 260-7373",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Manías",
+  "ubicacion": "27 de Abril 170, Córdoba",
+  "whatsapp": "5493517867773",
+  "telefono": "0351 786-7773",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Tokio Librería",
+  "ubicacion": "Montevideo 15, Córdoba",
+  "whatsapp": "5493513145802",
+  "telefono": "0351 314-5802",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Flopy-Copy",
+  "ubicacion": "27 de Abril 804, Córdoba",
+  "instagram": "@libreriaflopycopy",
+  "seguidores": 784,
+  "whatsapp": "5493518111846",
+  "telefono": "0351 811-1846",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería y Papelería Sucre",
+  "ubicacion": "José Antonio de Sucre, Córdoba",
+  "telefono": "0351 424-8548",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Winie Mayorista",
+  "ubicacion": "Buenos Aires 330, Córdoba",
+  "whatsapp": "5493517680049",
+  "telefono": "0351 768-0049",
+  "web": "winiemayorista.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "El Espejo Libros",
+  "ubicacion": "Paseo Santa Catalina, Córdoba",
+  "telefono": "0351 424-2420",
+  "web": "elespejolibros.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Librería del Boulevard",
+  "ubicacion": "Güemes, Córdoba",
+  "whatsapp": "5493515814414",
+  "telefono": "0351 581-4414",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Artemisa Librería",
+  "ubicacion": "Av. 24 de Septiembre, Córdoba",
+  "whatsapp": "5493516591978",
+  "telefono": "0351 659-1978",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Librería",
+  "nombreLocal": "Copy.ar",
+  "ubicacion": "Blvd. San Juan 714, Córdoba",
+  "whatsapp": "5493515117972",
+  "telefono": "0351 511-7972",
+  "tieneWeb": false
+ }
+]

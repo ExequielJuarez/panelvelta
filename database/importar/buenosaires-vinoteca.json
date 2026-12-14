@@ -1,0 +1,270 @@
+[
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Casa Dionisio",
+  "ubicacion": "La Plata, La Plata",
+  "telefono": "0221 427-6400",
+  "web": "tienda.dionisioonline.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca El Viejo Bodegón",
+  "ubicacion": "Diag. 75 569, La Plata",
+  "instagram": "@vinotecaelviejobodegon",
+  "seguidores": 1642,
+  "telefono": "0221 457-3979",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Mercado del Vino",
+  "ubicacion": "La Plata, La Plata",
+  "whatsapp": "5492213523642",
+  "telefono": "0221 352-3642",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Primera Junta Tienda de Vinos",
+  "ubicacion": "Diag. 74 1981, La Plata",
+  "instagram": "@primerajuntaoficial",
+  "seguidores": 26300,
+  "whatsapp": "5492213635577",
+  "telefono": "0221 363-5577",
+  "web": "primerajunta.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Su Bodega",
+  "ubicacion": "C. 9 605, La Plata",
+  "telefono": "0221 428-6366",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Bodegón del Medio",
+  "ubicacion": "Diag. 73 2630, La Plata",
+  "whatsapp": "5492215633939",
+  "telefono": "0221 563-3939",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Casa Tomada Wine House",
+  "ubicacion": "C. 11 569, La Plata",
+  "whatsapp": "5492215631358",
+  "telefono": "0221 563-1358",
+  "web": "casatomada.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Mercadito",
+  "ubicacion": "Av. 19 711, La Plata",
+  "instagram": "@elmercadito56",
+  "seguidores": 26100,
+  "whatsapp": "5492213504444",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Distribuidora de Bebidas Il Zago",
+  "ubicacion": "Av. 31 530, La Plata",
+  "instagram": "@ilzago_",
+  "seguidores": 6035,
+  "whatsapp": "5492215901999",
+  "telefono": "0221 590-1999",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vino Rojo / Red Wine",
+  "ubicacion": "La Plata",
+  "instagram": "@vinorojo.redwine",
+  "seguidores": 3113,
+  "whatsapp": "5492215081308",
+  "telefono": "0221 508-1308",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Galpón de Vinos",
+  "ubicacion": "Diag. 74 2472, La Plata",
+  "instagram": "@galpondevinoslp",
+  "seguidores": 3421,
+  "whatsapp": "5492216009363",
+  "telefono": "0221 352-7606",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Kiosca Tienda de Bebidas",
+  "ubicacion": "Av. 7 1268, La Plata",
+  "instagram": "@lakioscaok",
+  "seguidores": 19000,
+  "whatsapp": "5492215088486",
+  "telefono": "0221 508-8486",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Cava Vrava",
+  "ubicacion": "C. 6 257, La Plata",
+  "whatsapp": "5492216187855",
+  "telefono": "0221 618-7855",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca El Decanter",
+  "ubicacion": "Diag. 76 107, La Plata",
+  "whatsapp": "5492216124838",
+  "telefono": "0221 612-4838",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinos Galán",
+  "ubicacion": "C. 45 1377, La Plata",
+  "telefono": "0221 479-8456",
+  "web": "bodegagalan.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Assemblage",
+  "ubicacion": "Calle 10 1312, La Plata",
+  "telefono": "0221 421-1400",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Ennio Tierra de Vinos",
+  "ubicacion": "Diag. 73 2183, La Plata",
+  "whatsapp": "5492216177323",
+  "telefono": "0221 617-7323",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Wine Bar Concreto",
+  "ubicacion": "C. 58 1189, La Plata",
+  "telefono": "0221 494-2767",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vesper Bebidas Espirituosas",
+  "ubicacion": "Calle 12 1056, La Plata",
+  "instagram": "@vesperbebidas",
+  "seguidores": 1422,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vikinga Almacén de Bebidas",
+  "ubicacion": "7 y 73, La Plata",
+  "instagram": "@vikinga.bebidas",
+  "seguidores": 4389,
+  "whatsapp": "5492216827031",
+  "telefono": "0221 682-7031",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Búnker Refugio de Sabores",
+  "ubicacion": "C. 5 759, La Plata",
+  "whatsapp": "5492216499914",
+  "telefono": "0221 649-9914",
+  "web": "bunkerplatense.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Pámpano's Wine",
+  "ubicacion": "C. 65 637, La Plata",
+  "instagram": "@pampanoswine.vinoteca",
+  "seguidores": 3862,
+  "whatsapp": "5492212003178",
+  "telefono": "0221 200-3178",
+  "web": "pampanoswine.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca 45",
+  "ubicacion": "Av. 60 1907, La Plata",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Corchos",
+  "ubicacion": "C. 48 892, La Plata",
+  "instagram": "@vinotecacorchos",
+  "seguidores": 4144,
+  "whatsapp": "542214976413",
+  "telefono": "0221 497-6413",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Dulcinée",
+  "ubicacion": "C. 5 888, La Plata",
+  "telefono": "0221 423-1565",
+  "web": "dulcineelaplata.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Cultores del Vino",
+  "ubicacion": "Av. 60 492, La Plata",
+  "telefono": "0221 424-6568",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Ría Vinoteca",
+  "ubicacion": "Av. 13 282, La Plata",
+  "instagram": "@vinoteca_ria",
+  "seguidores": 4742,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Alma de los Andes",
+  "ubicacion": "Av. 44 1585, La Plata",
+  "telefono": "0115 021-0342",
+  "web": "almadelosandes.com.ar",
+  "tieneWeb": true
+ }
+]

@@ -1,0 +1,100 @@
+[
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Atelier del Peinador",
+  "ubicacion": "Dr. Teodoro L. Planas, Neuquén",
+  "telefono": "0299 442-5134",
+  "web": "atelierdelpeinador.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Rubén Morado Distribuciones",
+  "ubicacion": "Gatica 675, Neuquén",
+  "telefono": "0299 448-7512",
+  "web": "rubenmorado.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Rubén Morado Centro",
+  "ubicacion": "Corrientes 262, Neuquén",
+  "whatsapp": "5492995061243",
+  "telefono": "0299 506-1243",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Eternity",
+  "ubicacion": "Eugenio Perticone 189, Neuquén",
+  "whatsapp": "5492993281297",
+  "telefono": "0299 328-1297",
+  "web": "distribuidoraeternity.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Kaiser",
+  "ubicacion": "Gral. Belgrano, Neuquén",
+  "telefono": "0299 462-5747",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Perfumerías Malú",
+  "ubicacion": "Zona Centro, Neuquén",
+  "whatsapp": "5492996018015",
+  "telefono": "0299 601-8015",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Peluquería y Distribuidora Alto Godoy",
+  "ubicacion": "Barrio Alto Godoy, Neuquén",
+  "whatsapp": "5492995496031",
+  "telefono": "0299 549-6031",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "El Almacén del Pelo",
+  "ubicacion": "Av. Dr. Ramón 439, Neuquén",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Sweet Nails Insumos",
+  "ubicacion": "Neuquén, Neuquén",
+  "whatsapp": "5492995049843",
+  "telefono": "0299 504-9843",
+  "web": "sweetnails-nqn.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora M&M",
+  "ubicacion": "Gral. Belgrano, Neuquén",
+  "whatsapp": "5492996091327",
+  "telefono": "0299 609-1327",
+  "web": "mymneuquen.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "VG Integral Beauty",
+  "ubicacion": "Miguel Muñoz 440, Neuquén",
+  "telefono": "0299 468-7085",
+  "tieneWeb": false
+ }
+]

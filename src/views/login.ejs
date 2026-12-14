@@ -1,0 +1,40 @@
+<% locals.estilo = 'login' %>
+<%- include('partials/head') %>
+<body class="login-body">
+  <main class="login">
+    <div class="login__caja">
+      <div class="login__marca">
+        <%- include('partials/logo') %>
+        <small>Panel</small>
+      </div>
+      <h1>Iniciar sesión</h1>
+      <p class="login__sub">Entrá con el usuario que te dio el admin.</p>
+
+      <% if (error) { %><p class="alerta alerta--error" role="alert"><%= error %></p><% } %>
+
+      <form action="/login" method="POST" class="form" novalidate>
+        <label class="campo">
+          <span>Usuario</span>
+          <input type="text" name="usuario" value="<%= valor %>" autocomplete="username" autocapitalize="none" required autofocus>
+        </label>
+        <label class="campo">
+          <span>Contraseña</span>
+          <span class="campo__clave">
+            <input type="password" name="password" autocomplete="current-password" required>
+            <button type="button" class="ver-clave" aria-label="Mostrar contraseña">Ver</button>
+          </span>
+        </label>
+        <label class="check"><input type="checkbox" name="recordar" value="1"> Mantener la sesión iniciada</label>
+        <button type="submit" class="btn btn--primario btn--ancho">Entrar</button>
+      </form>
+    </div>
+  </main>
+  <script>
+    document.querySelector('.ver-clave').addEventListener('click', function () {
+      var i = this.previousElementSibling, ver = i.type === 'password';
+      i.type = ver ? 'text' : 'password';
+      this.textContent = ver ? 'Ocultar' : 'Ver';
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,595 @@
+[
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "MyM Cueros",
+  "ubicacion": "Gorriti 4837, CABA",
+  "whatsapp": "5491130238100",
+  "telefono": "011 3023-8100",
+  "web": "mymcueros.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "María Antonieta Boutique",
+  "ubicacion": "Nicaragua 4799, CABA",
+  "whatsapp": "5491138685738",
+  "telefono": "011 3868-5738",
+  "web": "antonietaboutique.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Motive Boutique",
+  "ubicacion": "Av. Corrientes 2450, CABA",
+  "whatsapp": "5491162910610",
+  "telefono": "011 6291-0610",
+  "web": "motiveboutique.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Capri Boutique",
+  "ubicacion": "Av. Luis María Campos 559, CABA",
+  "whatsapp": "5491156158372",
+  "telefono": "011 5615-8372",
+  "web": "capriboutique.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Helena Boutique",
+  "ubicacion": "Av. Santa Fe 1592, CABA",
+  "whatsapp": "5491173630515",
+  "telefono": "011 7363-0515",
+  "web": "shop.helena.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Lookingarage Feria Vintage",
+  "ubicacion": "Gascón 1326, CABA",
+  "whatsapp": "5491126434402",
+  "telefono": "011 2643-4402",
+  "web": "lookingarage.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Vetement Boutique Masculina",
+  "ubicacion": "Tte. Gral. Juan Domingo Perón, CABA",
+  "telefono": "011 4811-3461",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Tienda Patrón",
+  "ubicacion": "Malabia 1644, CABA",
+  "telefono": "011 5606-0298",
+  "web": "patronba.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "SEDA Boutique",
+  "ubicacion": "Thames 1554, CABA",
+  "whatsapp": "5491122510371",
+  "telefono": "011 2251-0371",
+  "web": "seda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Pomba Boutique",
+  "ubicacion": "Estados Unidos 268, CABA",
+  "instagram": "@pombaboutique",
+  "seguidores": 4950,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Boutique Miriam",
+  "ubicacion": "Av. Corrientes 2797, CABA",
+  "instagram": "@boutiquemiriam2797",
+  "seguidores": 1537,
+  "whatsapp": "5491171914000",
+  "telefono": "011 4964-9242",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "G. Furer",
+  "ubicacion": "Pasteur 453, CABA",
+  "whatsapp": "5491123864125",
+  "telefono": "011 2386-4125",
+  "web": "gfurer.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Eureka Vintage",
+  "ubicacion": "Suipacha 901, CABA",
+  "whatsapp": "5491164080808",
+  "telefono": "011 6408-0808",
+  "web": "eurekavintageclub.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Osadhas",
+  "ubicacion": "Galería San José, CABA",
+  "whatsapp": "5491132364667",
+  "telefono": "011 3236-4667",
+  "web": "osadhas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Sofía Boutique",
+  "ubicacion": "Del Barco Centenera 273, CABA",
+  "telefono": "011 4901-0766",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Burgués Palermo Soho",
+  "ubicacion": "Gurruchaga 1743, CABA",
+  "whatsapp": "5491155744005",
+  "telefono": "011 5574-4005",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Ximena Boutique",
+  "ubicacion": "Av. Rivadavia 4337, CABA",
+  "instagram": "@ximenaboutique_ar",
+  "seguidores": 3171,
+  "whatsapp": "5491131669000",
+  "telefono": "011 3166-9000",
+  "web": "ximenaboutique.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "La Boutique",
+  "ubicacion": "Paraná 1081, CABA",
+  "telefono": "011 4813-1081",
+  "web": "laboutiquemoda.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Punto Sur Indumentaria",
+  "ubicacion": "Defensa 1135, CABA",
+  "telefono": "011 4300-9320",
+  "web": "feriapuntosur.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Josefa Bohemia",
+  "ubicacion": "Teodoro García 1720, CABA",
+  "web": "josefabohemia.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Jaleo Buenos Aires",
+  "ubicacion": "Ángel Justiniano Carranza 2201, CABA",
+  "instagram": "@jaleobuenosaires",
+  "seguidores": 18000,
+  "whatsapp": "5491159431937",
+  "telefono": "011 5943-1937",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Silvia y Mario",
+  "ubicacion": "Marcelo T. de Alvear, CABA",
+  "whatsapp": "5491168096474",
+  "telefono": "011 6809-6474",
+  "web": "silviaymario.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Silmolina Boutique de Tango",
+  "ubicacion": "Ciudad de la Paz 237, CABA",
+  "whatsapp": "5491155883070",
+  "telefono": "011 5588-3070",
+  "web": "silmolinaboutique.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Moda Sustentable",
+  "ubicacion": "Av. Santa Fe 1980, CABA",
+  "whatsapp": "5491154085341",
+  "telefono": "011 5408-5341",
+  "web": "modasustentablebsas.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Neon Vintage Boutique",
+  "ubicacion": "CABA",
+  "telefono": "011 5493-4095",
+  "web": "neonvintageboutique.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Showroom Belgrano",
+  "ubicacion": "Franklin D. Roosevelt 2157, CABA",
+  "telefono": "011 7368-5945",
+  "web": "showroombelgrano.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Rubí Sol Showroom",
+  "ubicacion": "José Bonifacio 645, CABA",
+  "whatsapp": "5491133828960",
+  "telefono": "011 3382-8960",
+  "web": "rubisolshowroom.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Espacio PH",
+  "ubicacion": "Uriarte 2463, CABA",
+  "instagram": "@espacioph",
+  "seguidores": 57500,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "The Luxe",
+  "ubicacion": "Godoy Cruz 2067, CABA",
+  "whatsapp": "5491134092801",
+  "telefono": "011 3409-2801",
+  "web": "theluxe.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Beluu Showroom",
+  "ubicacion": "Sánchez de Bustamante 444, CABA",
+  "whatsapp": "5491124063782",
+  "telefono": "011 2406-3782",
+  "web": "beluuindumentaria24.tiendanegocio.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Dream Big Showroom",
+  "ubicacion": "Av. Álvarez Thomas 2962, CABA",
+  "whatsapp": "5491122514634",
+  "telefono": "011 2251-4634",
+  "web": "dreambig-store.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Etiopía Showroom",
+  "ubicacion": "Argerich 615, CABA",
+  "instagram": "@etiopiashowroom",
+  "seguidores": 141000,
+  "whatsapp": "5491133933798",
+  "web": "etiopiashowroom.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "PM Showroom Multimarca",
+  "ubicacion": "Tte. Gral. Juan Domingo Perón, CABA",
+  "instagram": "@pm_showroom_",
+  "seguidores": 911,
+  "whatsapp": "5491127795621",
+  "telefono": "011 2779-5621",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Mavis Showroom",
+  "ubicacion": "Dr. Tomás M. de Anchorena, CABA",
+  "web": "mavisshowroom1.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Sicilia Showroom",
+  "ubicacion": "Malabia 400, CABA",
+  "whatsapp": "5491165964986",
+  "telefono": "011 6596-4986",
+  "web": "siciliashowroom.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Nesa Carter Showroom",
+  "ubicacion": "Arenales 900, CABA",
+  "whatsapp": "5491135912678",
+  "telefono": "011 3591-2678",
+  "web": "nesacartershowroom.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Maldito Paparazzo",
+  "ubicacion": "Malabia 1667, CABA",
+  "telefono": "011 7181-3601",
+  "web": "malditopaparazzo.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Noa Indumentaria",
+  "ubicacion": "Av. Santa Fe 1739, CABA",
+  "telefono": "011 5756-1863",
+  "web": "noaindumentaria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Guapas Showroom",
+  "ubicacion": "Av. Monroe 5134, CABA",
+  "instagram": "@guapas.showroom",
+  "seguidores": 5340,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Design Plus",
+  "ubicacion": "Avellaneda 3360, CABA",
+  "whatsapp": "5491123543948",
+  "telefono": "011 2354-3948",
+  "web": "designplus.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Ayres del Plata Showroom",
+  "ubicacion": "Arenales 1124, CABA",
+  "telefono": "011 4816-0556",
+  "web": "ayresdelplata.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Moksha Vintage",
+  "ubicacion": "Av. Álvarez Thomas 225, CABA",
+  "instagram": "@mokshavint",
+  "seguidores": 20500,
+  "whatsapp": "5491158798949",
+  "telefono": "011 5879-8949",
+  "web": "mokshaferia.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Rebel Denim",
+  "ubicacion": "Jorge Newbery 3466, CABA",
+  "whatsapp": "5491134820685",
+  "telefono": "011 3482-0685",
+  "web": "shoprebeldenim.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Keito",
+  "ubicacion": "Av. Raúl Scalabrini Ortiz 1186, CABA",
+  "whatsapp": "5491164815064",
+  "telefono": "011 6481-5064",
+  "web": "keito.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Avellaneda Store",
+  "ubicacion": "Morón 3067, CABA",
+  "whatsapp": "5491168614784",
+  "telefono": "011 6861-4784",
+  "web": "avellanedastore.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Xyrus Showroom",
+  "ubicacion": "Amenábar 141, CABA",
+  "web": "xyrus.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "El Atelier Showroom",
+  "ubicacion": "Donado 1971, CABA",
+  "instagram": "@elatelier.ok",
+  "seguidores": 97200,
+  "web": "showroomelatelier.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Acubens Showroom",
+  "ubicacion": "Cucha Cucha 1475, CABA",
+  "telefono": "011 4446-3650",
+  "web": "shopacubens.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Vete Destino Showroom",
+  "ubicacion": "Av. Olazábal 5187, CABA",
+  "whatsapp": "5491161165669",
+  "telefono": "011 6116-5669",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Tukson",
+  "ubicacion": "CABA",
+  "whatsapp": "5491127488743",
+  "telefono": "011 2748-8743",
+  "web": "tuksonargentina.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Anastasia Mónaco",
+  "ubicacion": "Honduras 4656, CABA",
+  "telefono": "011 7238-0441",
+  "web": "anastasiamonaco.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Casa Fuego",
+  "ubicacion": "Yapeyú 26, CABA",
+  "instagram": "@_casafuego_",
+  "seguidores": 16600,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Showroom Mas Roma Outlet",
+  "ubicacion": "Av. Rivadavia 7055, CABA",
+  "whatsapp": "5491128662992",
+  "telefono": "011 2866-2992",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Filositas",
+  "ubicacion": "Av. Rivadavia 5894, CABA",
+  "telefono": "011 5470-9934",
+  "web": "filositas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Sownne",
+  "ubicacion": "Remedios de Escalada de San Martín, CABA",
+  "whatsapp": "5491178269242",
+  "telefono": "011 7826-9242",
+  "web": "sownne.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Hidra Tienda",
+  "ubicacion": "Av. Santa Fe 2729, CABA",
+  "web": "hidratienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Mil Vidas Store",
+  "ubicacion": "Av. Gral. Mosconi 3785, CABA",
+  "web": "milvidasstore.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Treveca Showroom",
+  "ubicacion": "Av. Gral. Las Heras 3515, CABA",
+  "whatsapp": "5491165165847",
+  "telefono": "011 6516-5847",
+  "web": "treveca.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "GOGO Accesorios Showroom",
+  "ubicacion": "Maipú 521, CABA",
+  "whatsapp": "5491126670269",
+  "telefono": "011 2667-0269",
+  "web": "gogoargentina.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Showroom Liniers",
+  "ubicacion": "Timoteo Gordillo 65, CABA",
+  "telefono": "011 5263-7856",
+  "web": "showroom.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Romantiside Ropa Gótica",
+  "ubicacion": "CABA",
+  "web": "romantiside.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Neratta",
+  "ubicacion": "Av. Callao 1490, CABA",
+  "whatsapp": "5491123260092",
+  "telefono": "011 2326-0092",
+  "web": "neratta.com",
+  "tieneWeb": true
+ }
+]

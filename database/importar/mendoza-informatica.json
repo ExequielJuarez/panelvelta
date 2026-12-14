@@ -1,0 +1,312 @@
+[
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "AyP Computación",
+  "ubicacion": "Salta 1384, Mendoza",
+  "whatsapp": "5492616012099",
+  "telefono": "0261 601-2099",
+  "web": "aypcomputacion.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Gamehard Computación",
+  "ubicacion": "Av. San Martín 1233, Mendoza",
+  "whatsapp": "5492617186196",
+  "telefono": "0261 718-6196",
+  "web": "gamehard.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Electrónica Mendoza",
+  "ubicacion": "Lavalle 295, Mendoza",
+  "whatsapp": "5492615676493",
+  "telefono": "0261 567-6493",
+  "web": "electronicamendoza.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Todo Computación",
+  "ubicacion": "Lavalle 143, Mendoza",
+  "telefono": "0261 420-1555",
+  "web": "tcmza.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "TiendaOP",
+  "ubicacion": "Catamarca 356, Mendoza",
+  "whatsapp": "5492612592084",
+  "telefono": "0261 259-2084",
+  "web": "tiendaop.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Gaming City Mendoza",
+  "ubicacion": "Lavalle 334, Mendoza",
+  "instagram": "@gamingcitymendoza",
+  "seguidores": 40100,
+  "whatsapp": "5492613998443",
+  "telefono": "0261 399-8443",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Más Computación",
+  "ubicacion": "Del Valle Iberlucea, Mendoza",
+  "whatsapp": "5492613747712",
+  "telefono": "0261 374-7712",
+  "web": "mascomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "InfoCuyo",
+  "ubicacion": "Julio L. Aguirre, Mendoza",
+  "telefono": "0261 423-7407",
+  "web": "infocuyo.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Gen Digital",
+  "ubicacion": "San Juan 1116, Mendoza",
+  "telefono": "0261 420-0079",
+  "web": "gendigital.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Intermza Informática",
+  "ubicacion": "Penna 2031, Mendoza",
+  "whatsapp": "5492615355395",
+  "telefono": "0261 535-5395",
+  "web": "intermza.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Milerprint",
+  "ubicacion": "Entre Ríos 125, Mendoza",
+  "whatsapp": "5492615530003",
+  "telefono": "0261 553-0003",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Cuyo Digital",
+  "ubicacion": "9 de Julio 1130, Mendoza",
+  "whatsapp": "5492615112205",
+  "telefono": "0261 511-2205",
+  "web": "cuyodigital.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "One Store Peatonal",
+  "ubicacion": "Sarmiento 59, Mendoza",
+  "whatsapp": "5492615369323",
+  "telefono": "0261 536-9323",
+  "web": "onestore.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "MendoHard",
+  "ubicacion": "Pedro Vargas 565, Mendoza",
+  "whatsapp": "5492612484343",
+  "telefono": "0261 248-4343",
+  "web": "mendohard.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Electrosof",
+  "ubicacion": "Luzuriaga 384, Mendoza",
+  "telefono": "0261 428-0975",
+  "web": "electrosof.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Meraki Store",
+  "ubicacion": "Metraux 506, Mendoza",
+  "whatsapp": "5492616015837",
+  "telefono": "0261 601-5837",
+  "web": "meraki-store.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Importadora Leysa",
+  "ubicacion": "San Luis 62, Mendoza",
+  "whatsapp": "5492616182581",
+  "telefono": "0261 618-2581",
+  "web": "importadoraleysa.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Rix Distribuciones",
+  "ubicacion": "Olascoaga 605, Mendoza",
+  "whatsapp": "5492612163702",
+  "telefono": "0261 216-3702",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "SK Informática",
+  "ubicacion": "Roque Sáenz Peña 955, Mendoza",
+  "whatsapp": "5492616187143",
+  "telefono": "0261 618-7143",
+  "web": "linktr.ee/sk.informatica",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "5ta Informática",
+  "ubicacion": "Granaderos 1404, Mendoza",
+  "whatsapp": "5492612576006",
+  "telefono": "0261 257-6006",
+  "web": "5tainformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "On Site Net Computación",
+  "ubicacion": "9 de Julio 1009, Mendoza",
+  "whatsapp": "5492616907529",
+  "telefono": "0261 690-7529",
+  "web": "onsitenet.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Info Soporte",
+  "ubicacion": "San Juan 752, Mendoza",
+  "whatsapp": "5492612081583",
+  "telefono": "0261 208-1583",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Tecno Express",
+  "ubicacion": "Lavalle 79, Mendoza",
+  "telefono": "0261 418-2691",
+  "web": "tecnoexpressmendoza.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Servicio PC Mendoza",
+  "ubicacion": "Lavalle 354, Mendoza",
+  "whatsapp": "5492616093192",
+  "telefono": "0261 609-3192",
+  "web": "serviciopcmendoza.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Infoar Computación",
+  "ubicacion": "Buenos Aires 292, Mendoza",
+  "whatsapp": "5492617493577",
+  "telefono": "0261 749-3577",
+  "web": "infoarcomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Am Tecno",
+  "ubicacion": "9 de Julio 792, Mendoza",
+  "whatsapp": "5492612520986",
+  "telefono": "0261 252-0986",
+  "web": "am-tecno.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Informática Richardi",
+  "ubicacion": "Paso de los Andes 1845, Mendoza",
+  "whatsapp": "5492618007789",
+  "telefono": "0261 800-7789",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Microlec",
+  "ubicacion": "Av. España 1767, Mendoza",
+  "whatsapp": "5492612546000",
+  "telefono": "0261 254-6000",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "ADN Servicios Informáticos",
+  "ubicacion": "Av. Bandera de los Andes, Mendoza",
+  "whatsapp": "5492613688606",
+  "telefono": "0261 368-8606",
+  "web": "adnpc.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "RED-COM Mendoza",
+  "ubicacion": "San Juan 742, Mendoza",
+  "whatsapp": "5492615733908",
+  "telefono": "0261 573-3908",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "VF Computación",
+  "ubicacion": "Leguizamón 50, Mendoza",
+  "whatsapp": "5492615974182",
+  "telefono": "0261 597-4182",
+  "web": "vfstore.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Informática",
+  "nombreLocal": "Compugarage",
+  "ubicacion": "Av. Godoy Cruz 394, Mendoza",
+  "whatsapp": "5492612725958",
+  "telefono": "0261 272-5958",
+  "web": "compugarage.com.ar",
+  "tieneWeb": true
+ }
+]

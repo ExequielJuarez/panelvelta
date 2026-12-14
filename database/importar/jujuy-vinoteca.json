@@ -1,0 +1,96 @@
+[
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería San Juan",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@vineriasanjuan",
+  "seguidores": 12400,
+  "whatsapp": "543885924333",
+  "web": "https://www.vineriasanjuan.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería Tiendas del Norte",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@tiendasdelnortevineria",
+  "seguidores": 6381,
+  "web": "https://www.tiendasdelnorte.com/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería El Tonel",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@vineriaeltonel",
+  "seguidores": 3941,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Chaplin Tabaquería y Vinoteca",
+  "ubicacion": "Gral. Belgrano 1053, San Salvador de Jujuy",
+  "instagram": "@chaplin.tabaqueria",
+  "seguidores": 380,
+  "whatsapp": "5493883146107",
+  "web": "https://chaplinjujuy.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería Las Moras",
+  "ubicacion": "Tumusla 794, San Salvador de Jujuy",
+  "instagram": "@lasmorasjujuy",
+  "seguidores": 730,
+  "whatsapp": "5493884126955",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Acacia Vinos & Fiambres",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@acaciafiambresyvinos",
+  "seguidores": 8451,
+  "whatsapp": "5493885735750",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería De Punta y Hacha",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@vineriadepuntayhacha",
+  "seguidores": 135,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Falcon Crest Vinos",
+  "ubicacion": "Gral. Güemes 1282, San Salvador de Jujuy",
+  "telefono": "0388 431-0287",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería Andi",
+  "ubicacion": "Av. El Éxodo 654, San Salvador de Jujuy",
+  "telefono": "0388 423-0448",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Go Bar Jujuy",
+  "ubicacion": "Av. Senador Pérez 154, San Salvador de Jujuy",
+  "telefono": "0388 422-1867",
+  "tieneWeb": false
+ }
+]

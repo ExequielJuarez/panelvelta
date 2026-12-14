@@ -1,0 +1,20 @@
+<% locals.estilo = 'panel' %>
+<%- include('partials/head') %>
+<%- include('partials/panel-inicio') %>
+
+<section class="cab">
+  <div>
+    <p class="cab__pre"><a href="/">← Volver al listado</a></p>
+    <h1 class="cab__titulo">Mi contraseña</h1>
+  </div>
+</section>
+
+<form action="/mi-clave" method="POST" class="tarjeta form form--angosto" novalidate>
+  <% if (error) { %><p class="alerta alerta--error" role="alert"><%= error %></p><% } %>
+  <label class="campo"><span>Contraseña actual</span><input type="password" name="actual" autocomplete="current-password" required></label>
+  <label class="campo"><span>Nueva contraseña</span><input type="password" name="nueva" minlength="6" autocomplete="new-password" required></label>
+  <label class="campo"><span>Repetir la nueva</span><input type="password" name="repetir" minlength="6" autocomplete="new-password" required></label>
+  <div class="form__acciones"><button type="submit" class="btn btn--primario">Cambiar contraseña</button><a href="/" class="btn btn--texto">Cancelar</a></div>
+</form>
+
+<%- include('partials/panel-fin') %>

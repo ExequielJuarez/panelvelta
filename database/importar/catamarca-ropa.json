@@ -1,0 +1,328 @@
+[
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "SALOMÉ Indumentaria y Accesorios",
+  "ubicacion": "San Juan Apóstol 07, San Fernando del Valle de Catamarca",
+  "instagram": "@salome_indumentaria",
+  "seguidores": 7537,
+  "telefono": "0383 406-8208",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Zona Zero Catamarca",
+  "ubicacion": "Mate de Luna 567, San Fernando del Valle de Catamarca",
+  "instagram": "@zonazerocatamarca",
+  "seguidores": 3140,
+  "telefono": "0383 441-9090",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "ACTITUD Indumentaria",
+  "ubicacion": "Av. Belgrano 130, San Fernando del Valle de Catamarca",
+  "instagram": "@actitudindumentaria",
+  "seguidores": 16,
+  "telefono": "0383 466-5555",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Weekend",
+  "ubicacion": "República 207, San Fernando del Valle de Catamarca",
+  "telefono": "0383 467-4444",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "47 Street Catamarca",
+  "ubicacion": "Sarmiento 552, San Fernando del Valle de Catamarca",
+  "instagram": "@47stcatamarca",
+  "seguidores": 10900,
+  "telefono": "0383 497-4042",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Amaru",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@amarucatamarca",
+  "seguidores": 8872,
+  "whatsapp": "5493834346150",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Joy Indumentaria",
+  "ubicacion": "Dermidio Narváez 2394, San Fernando del Valle de Catamarca",
+  "instagram": "@joyindumentaria__",
+  "seguidores": 4652,
+  "telefono": "0383 476-6605",
+  "web": "indumentariajoy.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Mafalda Moda",
+  "ubicacion": "Pje. Bandera Nacional 32, San Fernando del Valle de Catamarca",
+  "instagram": "@mafaldamoda",
+  "seguidores": 12700,
+  "whatsapp": "5493834055590",
+  "telefono": "0383 405-5590",
+  "web": "mafaldashop.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Caviar Catamarca",
+  "ubicacion": "Mota Botello 391, San Fernando del Valle de Catamarca",
+  "instagram": "@caviar_catamarca",
+  "seguidores": 1921,
+  "telefono": "0383 402-2865",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Momosha",
+  "ubicacion": "Salta 737, San Fernando del Valle de Catamarca",
+  "instagram": "@momosha_store",
+  "seguidores": 2701,
+  "whatsapp": "5493834614744",
+  "telefono": "0383 461-4744",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "El Buen Vestir",
+  "ubicacion": "Rivadavia 710, San Fernando del Valle de Catamarca",
+  "telefono": "0383 442-9034",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Man Indumentaria",
+  "ubicacion": "Rivadavia 577, San Fernando del Valle de Catamarca",
+  "instagram": "@manindumentariacatamarca",
+  "seguidores": 1632,
+  "telefono": "0383 445-0692",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Mala Mía",
+  "ubicacion": "Sarmiento 820, San Fernando del Valle de Catamarca",
+  "instagram": "@malamiacatamarca",
+  "seguidores": 304,
+  "telefono": "0383 490-0591",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Attrazione",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@attrazione.cat",
+  "seguidores": 687,
+  "whatsapp": "5493834192695",
+  "telefono": "0383 419-2695",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Allegra",
+  "ubicacion": "Sto. Domingo de Guzmán 1250, San Fernando del Valle de Catamarca",
+  "instagram": "@allegra.catamarca",
+  "seguidores": 10000,
+  "telefono": "0383 401-5717",
+  "web": "allegracatamarca.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Renacer Indumentaria",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@renacerindumentariaof",
+  "seguidores": 395,
+  "whatsapp": "543834288086",
+  "telefono": "0383 428-8086",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Valeria Boutique",
+  "ubicacion": "Adán Quiroga 288, San Fernando del Valle de Catamarca",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "MUNNA",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "telefono": "0383 433-7065",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Laymi",
+  "ubicacion": "Salta 713, San Fernando del Valle de Catamarca",
+  "instagram": "@laymi.indumentaria",
+  "seguidores": 607,
+  "telefono": "0383 442-1397",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Sol del Norte",
+  "ubicacion": "Sarmiento 590, San Fernando del Valle de Catamarca",
+  "telefono": "0383 445-4813",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Amore",
+  "ubicacion": "Mate de Luna 580, San Fernando del Valle de Catamarca",
+  "instagram": "@amore_catamarca1",
+  "seguidores": 11300,
+  "whatsapp": "5493833435650",
+  "telefono": "0383 343-5650",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Like Moda",
+  "ubicacion": "Vicario Segura 722, San Fernando del Valle de Catamarca",
+  "instagram": "@likeokcatamarca",
+  "seguidores": 4775,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "MAMUSHKA",
+  "ubicacion": "Caseros 58, San Fernando del Valle de Catamarca",
+  "instagram": "@mamushka.indumentaria_",
+  "seguidores": 58300,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Dios Te Salve",
+  "ubicacion": "Maipú 685, San Fernando del Valle de Catamarca",
+  "instagram": "@dts_catamarca",
+  "seguidores": 13200,
+  "whatsapp": "5493834052286",
+  "telefono": "0383 425-6775",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "VALKA",
+  "ubicacion": "9 de Julio 406, San Fernando del Valle de Catamarca",
+  "instagram": "@valka_indumentaria",
+  "seguidores": 972,
+  "whatsapp": "5493834011869",
+  "telefono": "0383 401-1869",
+  "web": "valkashop.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Stulook",
+  "ubicacion": "Dr. E. Maradona 299, San Fernando del Valle de Catamarca",
+  "instagram": "@stulook_",
+  "seguidores": 10200,
+  "telefono": "0383 491-1014",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Los6miles Outdoor",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "telefono": "0383 429-1283",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "AngelCe Lencería",
+  "ubicacion": "Estanislao Maldones 220, San Fernando del Valle de Catamarca",
+  "instagram": "@angelcelenceria",
+  "seguidores": 22900,
+  "telefono": "0383 429-2088",
+  "web": "angelcelenceria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Tienda Desde el Alma",
+  "ubicacion": "Chacabuco 588, San Fernando del Valle de Catamarca",
+  "instagram": "@desdeelalma.tienda",
+  "seguidores": 14300,
+  "telefono": "0383 459-0940",
+  "web": "tiendadesdeelalma.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "BS Indumentaria Deportiva",
+  "ubicacion": "Obispo Esquiú 385, San Fernando del Valle de Catamarca",
+  "telefono": "0383 429-1840",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "J&L Indumentaria",
+  "ubicacion": "Sarmiento 1068, San Fernando del Valle de Catamarca",
+  "whatsapp": "5493833457618",
+  "telefono": "0383 345-7618",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Vizzenza",
+  "ubicacion": "Av. Ramón Recalde 3236, San Fernando del Valle de Catamarca",
+  "instagram": "@vizzenza.ind",
+  "seguidores": 1396,
+  "whatsapp": "5493834779155",
+  "telefono": "0383 477-9155",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Ropa",
+  "nombreLocal": "Ginger Indumentaria",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@gingerindumentaria.cta",
+  "seguidores": 8982,
+  "web": "gingerindumentaria.com",
+  "tieneWeb": true
+ }
+]

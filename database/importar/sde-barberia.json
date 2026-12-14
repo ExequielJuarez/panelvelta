@@ -1,0 +1,90 @@
+[
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Rossi",
+  "ubicacion": "Av. Colón 2180, Santiago del Estero",
+  "instagram": "@distribuidora_rossiok",
+  "seguidores": 1552,
+  "whatsapp": "5493853129705",
+  "telefono": "0385 312-9705",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Punto Estético Distribuidora",
+  "ubicacion": "Av. Libertad 777, Santiago del Estero",
+  "whatsapp": "5493853137086",
+  "telefono": "0385 313-7086",
+  "web": "puntoestetico.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Club Capelli",
+  "ubicacion": "Pellegrini 18, Santiago del Estero",
+  "instagram": "@clubcapelli_santiagodelestero",
+  "seguidores": 1614,
+  "telefono": "0385 422-9001",
+  "web": "clubcapelli.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "ProTec Insumos Esenciales",
+  "ubicacion": "Mitre 336, Santiago del Estero",
+  "telefono": "0385 487-7516",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "MR Productos de Belleza",
+  "ubicacion": "Santiago del Estero",
+  "instagram": "@mr.productosdebelleza",
+  "seguidores": 917,
+  "whatsapp": "5493855165394",
+  "telefono": "0385 516-5394",
+  "web": "mrproductosdebelleza.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Casa Roma SRL",
+  "ubicacion": "España 38, La Banda, Santiago del Estero",
+  "telefono": "0385 423-1495",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Estilísima",
+  "ubicacion": "Av. Rivadavia 1357, Santiago del Estero",
+  "instagram": "@estilisimaok",
+  "seguidores": 3267,
+  "telefono": "0385 498-4560",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Nipol Distribuidora",
+  "ubicacion": "Av. Moreno Sur, Santiago del Estero",
+  "telefono": "0385 468-7458",
+  "web": "nipol.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Sedi Distribuidora",
+  "ubicacion": "Tomás Edison 360, Santiago del Estero",
+  "whatsapp": "5493856104106",
+  "telefono": "0385 610-4106",
+  "tieneWeb": false
+ }
+]

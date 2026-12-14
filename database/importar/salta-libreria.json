@@ -1,0 +1,186 @@
+[
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Lerma",
+  "ubicacion": "Salta Capital",
+  "instagram": "@librerialerma",
+  "seguidores": 146000,
+  "whatsapp": "543874576331",
+  "web": "https://www.librerialerma.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Rayuela",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreriarayuelasalta",
+  "seguidores": 7509,
+  "whatsapp": "5493875752022",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería de Salta",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreriadesalta_",
+  "seguidores": 1651,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Doce Letras Libros",
+  "ubicacion": "Salta Capital",
+  "instagram": "@doceletraslibros",
+  "seguidores": 4453,
+  "whatsapp": "5493875999921",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Plural Libros",
+  "ubicacion": "Salta Capital",
+  "instagram": "@plural.libros",
+  "seguidores": 1348,
+  "whatsapp": "5493874491192",
+  "web": "https://plurallibros.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Papelera Salta",
+  "ubicacion": "Salta Capital",
+  "instagram": "@papelerasalta",
+  "seguidores": 2157,
+  "web": "https://papelerasalta.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Kiddie",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreriakiddie",
+  "seguidores": 863,
+  "whatsapp": "5493876859338",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Maru",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreriamaru",
+  "seguidores": 157,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Arcoíris",
+  "ubicacion": "Salta Capital",
+  "instagram": "@arcoirislibreriaok",
+  "seguidores": 86,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Bello Librería",
+  "ubicacion": "Salta Capital",
+  "instagram": "@bellolibreria",
+  "seguidores": 575,
+  "web": "https://bellolibreria.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Índigo Salta",
+  "ubicacion": "Salta Capital",
+  "instagram": "@indigosalta",
+  "seguidores": 2421,
+  "whatsapp": "543875083188",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Salta",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreriasalta",
+  "seguidores": 1637,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería San Francisco",
+  "ubicacion": "Salta Capital",
+  "instagram": "@san_francisco_libreria",
+  "seguidores": 319,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "La Librería de Pablito",
+  "ubicacion": "Salta Capital",
+  "instagram": "@lalibreriadepablito",
+  "seguidores": 229,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Hersapel",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreriahersapel.srl",
+  "seguidores": 2857,
+  "telefono": "0387 683-54",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Huaico",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreria.huaico",
+  "seguidores": 177,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Brillantina La Librería",
+  "ubicacion": "Salta Capital",
+  "instagram": "@brillantina.lalibreria",
+  "seguidores": 4217,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Los Pintorcitos",
+  "ubicacion": "Salta Capital",
+  "instagram": "@lospintorcitos",
+  "seguidores": 1443,
+  "whatsapp": "5493872444953",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Salta",
+  "rubro": "Librería",
+  "nombreLocal": "Librerías Apuntes",
+  "ubicacion": "Salta Capital",
+  "instagram": "@libreriasapuntes",
+  "seguidores": 1003,
+  "whatsapp": "5493875456511",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,68 @@
+<% locals.estilo = 'panel' %>
+<%- include('partials/head') %>
+<%- include('partials/panel-inicio') %>
+<% const v = valores || {}; const err = errores || {};
+   const campo = (nombre, etiqueta, opciones = {}) => ({ nombre, etiqueta, ...opciones }); %>
+
+<section class="cab">
+  <div>
+    <p class="cab__pre"><a href="/">← Volver al listado</a></p>
+    <h1 class="cab__titulo"><%= local ? 'Editar local' : 'Nuevo local' %></h1>
+  </div>
+</section>
+
+<form action="<%= local ? `/locales/${local.id}?_method=PUT` : '/locales' %>" method="POST" class="tarjeta form form--grilla" novalidate>
+  <label class="campo <%= err.provincia ? 'campo--error' : '' %>">
+    <span>Provincia *</span>
+    <select name="provincia" required>
+      <option value="">Elegí la provincia</option>
+      <% provincias.forEach(p => { %><option value="<%= p %>" <%= v.provincia === p ? 'selected' : '' %>><%= p %></option><% }) %>
+    </select>
+    <% if (err.provincia) { %><small class="campo__error"><%= err.provincia %></small><% } %>
+  </label>
+
+  <% [
+       campo('ubicacion', 'Ubicación', { ayuda: 'Ciudad, dirección o link de Google Maps', max: 160 }),
+       campo('nombre', 'Nombre', { ayuda: 'Persona de contacto', max: 80 }),
+       campo('nombreLocal', 'Nombre del local *', { max: 120, requerido: true }),
+       campo('instagram', 'Instagram', { ayuda: '@usuario o link', max: 120 }),
+       campo('seguidores', 'Seguidores de Instagram', { ayuda: 'Ej: 12500 o 12,5 mil', max: 20 }),
+       campo('whatsapp', 'WhatsApp de contacto', { ayuda: 'Con código de área, ej: 5493811234567', max: 30, tipo: 'tel' }),
+       campo('telefono', 'Teléfono', { ayuda: 'Fijo u otro número', max: 30, tipo: 'tel' }),
+       campo('email', 'Gmail de contacto', { max: 120, tipo: 'email' }),
+       campo('web', 'Página web', { ayuda: 'Link, si tiene', max: 200 }),
+     ].forEach(c => { %>
+    <label class="campo <%= err[c.nombre] ? 'campo--error' : '' %>">
+      <span><%= c.etiqueta %></span>
+      <input type="<%= c.tipo || 'text' %>" name="<%= c.nombre %>" value="<%= v[c.nombre] || '' %>" maxlength="<%= c.max %>" <%= c.requerido ? 'required' : '' %>>
+      <% if (err[c.nombre]) { %><small class="campo__error"><%= err[c.nombre] %></small><% } else if (c.ayuda) { %><small><%= c.ayuda %></small><% } %>
+    </label>
+  <% }) %>
+
+  <label class="campo <%= err.rubro ? 'campo--error' : '' %>">
+    <span>Categoría</span>
+    <select name="rubro">
+      <option value="">Sin categoría</option>
+      <% rubros.forEach(r => { %><option value="<%= r %>" <%= v.rubro === r ? 'selected' : '' %>><%= r %></option><% }) %>
+    </select>
+    <% if (err.rubro) { %><small class="campo__error"><%= err.rubro %></small><% } %>
+  </label>
+
+  <label class="campo">
+    <span>¿Tiene página web?</span>
+    <select name="tieneWeb">
+      <option value="" <%= v.tieneWeb == null ? 'selected' : '' %>>Sin revisar</option>
+      <option value="no" <%= v.tieneWeb === false ? 'selected' : '' %>>No tiene</option>
+      <option value="si" <%= v.tieneWeb === true ? 'selected' : '' %>>Sí tiene</option>
+    </select>
+    <small>Si cargás el link de la web, queda como "Sí tiene".</small>
+  </label>
+
+  <div class="form__acciones">
+    <button type="submit" class="btn btn--primario"><%= local ? 'Guardar cambios' : 'Agregar local' %></button>
+    <% if (!local) { %><button type="submit" name="otro" value="1" class="btn">Agregar y cargar otro</button><% } %>
+    <a href="/" class="btn btn--texto">Cancelar</a>
+  </div>
+</form>
+
+<%- include('partials/panel-fin') %>

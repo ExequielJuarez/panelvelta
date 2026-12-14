@@ -1,0 +1,493 @@
+[
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Nina Mayorista",
+  "ubicacion": "Ituzaingó 282, Córdoba",
+  "whatsapp": "5493512534082",
+  "telefono": "0351 253-4082",
+  "web": "ninayco.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Kika Mayorista",
+  "ubicacion": "Ituzaingó 169, Córdoba",
+  "instagram": "@kika.cba",
+  "seguidores": 412000,
+  "whatsapp": "5493518017401",
+  "telefono": "0351 801-7401",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Lizi",
+  "ubicacion": "Corrientes 215, Córdoba",
+  "instagram": "@lizi.cba",
+  "seguidores": 82500,
+  "whatsapp": "5493515912812",
+  "telefono": "0351 591-2812",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Moda Circular CBA",
+  "ubicacion": "Sta Rosa 137, Córdoba",
+  "whatsapp": "5493518769406",
+  "telefono": "0351 876-9406",
+  "web": "modacircularcba.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Oli Ali",
+  "ubicacion": "Blvr. Chacabuco 565, Córdoba",
+  "whatsapp": "5493513845159",
+  "telefono": "0351 384-5159",
+  "web": "olialicba.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Mi María",
+  "ubicacion": "Independencia 222, Córdoba",
+  "whatsapp": "5493513053030",
+  "telefono": "0351 305-3030",
+  "web": "mimaria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Overwild Store",
+  "ubicacion": "Independencia 1168, Córdoba",
+  "instagram": "@overwildstore",
+  "seguidores": 56600,
+  "whatsapp": "5493517697755",
+  "telefono": "0351 769-7755",
+  "web": "overwildstore.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Litoral Tienda",
+  "ubicacion": "Dr. T. Achával Rodríguez, Córdoba",
+  "whatsapp": "5493515385648",
+  "telefono": "0351 538-5648",
+  "web": "litoraltienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Miss Tienda",
+  "ubicacion": "San Lorenzo 231, Córdoba",
+  "whatsapp": "5493513041949",
+  "telefono": "0351 304-1949",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Cocoshao",
+  "ubicacion": "Rondeau 45, Córdoba",
+  "whatsapp": "5493512373399",
+  "telefono": "0351 237-3399",
+  "web": "cocoshao.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Kira Indumentaria",
+  "ubicacion": "Rondeau 112, Córdoba",
+  "instagram": "@kiraoficialcordoba",
+  "seguidores": 19300,
+  "whatsapp": "5493517606423",
+  "telefono": "0351 760-6423",
+  "web": "kiraoficialcordoba.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Terzo Indumentaria",
+  "ubicacion": "Nicolás Avellaneda 404, Córdoba",
+  "whatsapp": "5493512262505",
+  "telefono": "0351 226-2505",
+  "web": "terzo.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "NOTBASIC",
+  "ubicacion": "Rondeau 133, Córdoba",
+  "web": "notbasic.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Baja California",
+  "ubicacion": "Av. Hipólito Yrigoyen, Córdoba",
+  "whatsapp": "5493515742827",
+  "telefono": "0351 574-2827",
+  "web": "bajacalifornia.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Ruma Tienda",
+  "ubicacion": "Rondeau 93, Córdoba",
+  "instagram": "@rumatienda",
+  "seguidores": 450000,
+  "whatsapp": "5493517874044",
+  "telefono": "0351 319-6189",
+  "web": "rumatiendaonline.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "LTO Mayoristas",
+  "ubicacion": "Corrientes 181, Córdoba",
+  "whatsapp": "5493516178482",
+  "telefono": "0351 617-8482",
+  "web": "lto.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Las Locas Lindas",
+  "ubicacion": "Galería Paseo de la Ciudad, Córdoba",
+  "instagram": "@laslocaslindas",
+  "seguidores": 14900,
+  "whatsapp": "5493512058816",
+  "telefono": "0351 205-8816",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Tienda Fuencarral",
+  "ubicacion": "Buenos Aires 956, Córdoba",
+  "telefono": "0351 433-3390",
+  "web": "tiendafuencarral.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Alison Ropa Alternativa",
+  "ubicacion": "Ayacucho 319, Córdoba",
+  "instagram": "@alisonalternativo",
+  "seguidores": 41600,
+  "whatsapp": "5493517726849",
+  "telefono": "0351 772-6849",
+  "web": "alisonalternativo.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Modas Kim",
+  "ubicacion": "San Martín 146, Córdoba",
+  "whatsapp": "5493513193441",
+  "telefono": "0351 319-3441",
+  "web": "modaskim.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Güemes Vintage",
+  "ubicacion": "Dr. T. Achával Rodríguez, Córdoba",
+  "whatsapp": "5493512586695",
+  "telefono": "0351 258-6695",
+  "web": "guemesvintage.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "IXXO Nueva Córdoba",
+  "ubicacion": "Ituzaingó 575, Córdoba",
+  "telefono": "0351 424-7726",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Donna Córdoba Vestidos",
+  "ubicacion": "Tucumán 27, Córdoba",
+  "telefono": "0351 422-1729",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Aimara Ropa Femenina",
+  "ubicacion": "Justo José de Urquiza, Córdoba",
+  "instagram": "@aimara_indument",
+  "seguidores": 23700,
+  "whatsapp": "5493512044639",
+  "telefono": "0351 204-4639",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Closet",
+  "ubicacion": "Independencia 851, Córdoba",
+  "whatsapp": "5493513623793",
+  "telefono": "0351 362-3793",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Sonder Córdoba",
+  "ubicacion": "Caseros 56, Córdoba",
+  "whatsapp": "5493512012465",
+  "telefono": "0351 201-2465",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Olmak",
+  "ubicacion": "Deán Funes 128, Córdoba",
+  "whatsapp": "5493516090080",
+  "telefono": "0351 609-0080",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "MCH Ropa Exclusiva",
+  "ubicacion": "Corrientes 353, Córdoba",
+  "whatsapp": "5493512095924",
+  "telefono": "0351 209-5924",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "La Reyna Indumentaria",
+  "ubicacion": "Corrientes 317, Córdoba",
+  "whatsapp": "5493517694361",
+  "telefono": "0351 769-4361",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Córdoba Mayorista",
+  "ubicacion": "25 de Mayo 219, Córdoba",
+  "whatsapp": "5493515928924",
+  "telefono": "0351 592-8924",
+  "web": "cordobamayorista.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Marfil Boutique",
+  "ubicacion": "Tucumán 85, Córdoba",
+  "whatsapp": "5493517189938",
+  "telefono": "0351 718-9938",
+  "web": "marfil.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Salomé Boutique",
+  "ubicacion": "Almte. Brown, Córdoba",
+  "instagram": "@salome.boutique.cba",
+  "seguidores": 1375,
+  "whatsapp": "5493515435377",
+  "telefono": "0351 543-5377",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Gran Diosas",
+  "ubicacion": "Galería Vía de la Fontana, Córdoba",
+  "telefono": "0351 425-7092",
+  "web": "grandiosas10.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Ranhill Boutique Masculina",
+  "ubicacion": "Tucumán 99, Córdoba",
+  "whatsapp": "5493512426372",
+  "telefono": "0351 242-6372",
+  "web": "ranhill.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Divas Multitalles",
+  "ubicacion": "Galería Gran Rex, Córdoba",
+  "instagram": "@divasmultitalles",
+  "seguidores": 8094,
+  "whatsapp": "5493516822632",
+  "telefono": "0351 682-2632",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Umma Concept",
+  "ubicacion": "Av. Duarte Quirós 1808, Córdoba",
+  "telefono": "0351 488-1924",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "KPINK",
+  "ubicacion": "Ituzaingó 309, Córdoba",
+  "whatsapp": "5493518557030",
+  "telefono": "0351 855-7030",
+  "web": "kpink.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Eztilo!",
+  "ubicacion": "Córdoba",
+  "whatsapp": "5493516509416",
+  "telefono": "0351 650-9416",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Solfina Tienda Boutique",
+  "ubicacion": "Cnel. Pringles, Córdoba",
+  "whatsapp": "5493515337190",
+  "telefono": "0351 533-7190",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "El Bronx Harlem",
+  "ubicacion": "San Lorenzo 310, Córdoba",
+  "whatsapp": "5493513768080",
+  "telefono": "0351 376-8080",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Mala Eres",
+  "ubicacion": "Rosario de Sta. Fe 479, Córdoba",
+  "instagram": "@mala_eres_",
+  "seguidores": 39100,
+  "whatsapp": "5493518059501",
+  "telefono": "0351 805-9501",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Rojaijo",
+  "ubicacion": "Montevideo 20, Córdoba",
+  "web": "tiendarojaijo.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Boutique Fran Pandy",
+  "ubicacion": "José Antonio Guardado, Córdoba",
+  "whatsapp": "5493513474698",
+  "telefono": "0351 347-4698",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Quell Modas",
+  "ubicacion": "Deán Funes 131, Córdoba",
+  "instagram": "@quellmodas_",
+  "seguidores": 7368,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Orfeo",
+  "ubicacion": "Obispo Trejo 141, Córdoba",
+  "telefono": "0351 421-4849",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Sal & Pimienta",
+  "ubicacion": "Galería del Centro, Córdoba",
+  "telefono": "0351 421-8838",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Cuatro Estaciones",
+  "ubicacion": "Rondeau 255, Córdoba",
+  "telefono": "0351 428-3496",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Diosa Griega",
+  "ubicacion": "Sta Fe 426, Córdoba",
+  "whatsapp": "5493515904414",
+  "telefono": "0351 590-4414",
+  "web": "tiendadiosagriega.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Livia Love",
+  "ubicacion": "Pje. Sívori 301, Córdoba",
+  "telefono": "0351 422-7271",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Vintage Boutique",
+  "ubicacion": "Av. Tronador 2031, Córdoba",
+  "whatsapp": "5493515060745",
+  "telefono": "0351 506-0745",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Ropa",
+  "nombreLocal": "Chipi Chic",
+  "ubicacion": "San Jerónimo 2678, Córdoba",
+  "telefono": "0351 458-0436",
+  "tieneWeb": false
+ }
+]

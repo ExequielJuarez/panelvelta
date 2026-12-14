@@ -1,0 +1,140 @@
+[
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Barricas",
+  "ubicacion": "French 402, Resistencia, Chaco",
+  "instagram": "@barricas.ar",
+  "seguidores": 3530,
+  "whatsapp": "5493624267009",
+  "telefono": "0362 442-7747",
+  "web": "barricasderoble.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Sabores",
+  "ubicacion": "Resistencia, Chaco",
+  "instagram": "@vinotecasabores",
+  "seguidores": 5623,
+  "telefono": "0362 489-4354",
+  "web": "vinotecasabores.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Tu Gusto Gourmet",
+  "ubicacion": "Julio A. Roca, Resistencia, Chaco",
+  "instagram": "@tugustogourmet",
+  "seguidores": 11700,
+  "whatsapp": "5493624766295",
+  "telefono": "0362 476-6295",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Bodega de Kiki",
+  "ubicacion": "Juan B. Justo 986, Resistencia, Chaco",
+  "instagram": "@labodegadekiki",
+  "seguidores": 5355,
+  "whatsapp": "5493625187365",
+  "telefono": "0362 427-6648",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Delidrinks",
+  "ubicacion": "Salta 184, Resistencia, Chaco",
+  "telefono": "0362 466-9644",
+  "web": "tiendadelidrinkschaco.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Los Horacios",
+  "ubicacion": "Av. Laprida 406, Resistencia, Chaco",
+  "whatsapp": "5493625171553",
+  "telefono": "0362 517-1553",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Amour du Vin",
+  "ubicacion": "José Mármol 1819, Resistencia, Chaco",
+  "instagram": "@amour_duvin_",
+  "seguidores": 1277,
+  "telefono": "0362 422-0187",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Las Rosas",
+  "ubicacion": "Salta 386, Resistencia, Chaco",
+  "instagram": "@lasrosasgourmet",
+  "seguidores": 7951,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Fase Tres Bebidas",
+  "ubicacion": "Av. M. Moreno 1099, Resistencia, Chaco",
+  "instagram": "@fasetresbebidas",
+  "seguidores": 10700,
+  "whatsapp": "543624597836",
+  "telefono": "0362 459-7836",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Piper Drinks",
+  "ubicacion": "Av. Laprida 781, Resistencia, Chaco",
+  "instagram": "@piper.drinks",
+  "seguidores": 4119,
+  "whatsapp": "5493625286604",
+  "telefono": "0362 528-6604",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Don Sendo S.A.",
+  "ubicacion": "Ruta 11 km 1006, Resistencia, Chaco",
+  "instagram": "@donsendo.s.a",
+  "seguidores": 8373,
+  "whatsapp": "5493624852832",
+  "telefono": "0362 485-2832",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Cueva Tienda de Bebidas",
+  "ubicacion": "Roldán 490, Resistencia, Chaco",
+  "instagram": "@tiendadebebidaslacueva",
+  "seguidores": 3268,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Lo de Joaqui",
+  "ubicacion": "José Hernández 310, Resistencia, Chaco",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Beer & Wine Almacén de Bebidas",
+  "ubicacion": "Av. Mac Lean 2300, Resistencia, Chaco",
+  "tieneWeb": false
+ }
+]

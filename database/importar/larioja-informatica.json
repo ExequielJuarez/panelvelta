@@ -1,0 +1,145 @@
+[
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "SOLUTEC",
+  "ubicacion": "Pje. Farud, Raúl Sufan 72, La Rioja",
+  "instagram": "@solutec.lr",
+  "seguidores": 14600,
+  "telefono": "0380 478-5508",
+  "web": "solutecpc.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Maxtech Informática",
+  "ubicacion": "Güemes 230, La Rioja",
+  "instagram": "@maxtech_lr",
+  "seguidores": 860,
+  "whatsapp": "5493804528518",
+  "telefono": "0380 452-8518",
+  "web": "maxtechsrl.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Dr. PC",
+  "ubicacion": "Benjamín de la Vega 55, La Rioja",
+  "telefono": "0380 446-5153",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "SUMAX Soluciones Informáticas",
+  "ubicacion": "Rivadavia 479, La Rioja",
+  "instagram": "@sumaxlr",
+  "seguidores": 944,
+  "whatsapp": "543804805173",
+  "telefono": "0380 480-5173",
+  "web": "sumaxlr.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Tecno Insumos",
+  "ubicacion": "Cap. Giachino 1847, La Rioja",
+  "telefono": "0380 453-2501",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "MODEx",
+  "ubicacion": "Abel Bazán y Bustos 600, La Rioja",
+  "instagram": "@modex.lr",
+  "seguidores": 2709,
+  "telefono": "0380 435-3826",
+  "web": "modex.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Computación e Informática",
+  "ubicacion": "Agustín Bosetti, La Rioja",
+  "telefono": "0380 495-2806",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Sara Insumos Centro",
+  "ubicacion": "25 de Mayo 74, La Rioja",
+  "instagram": "@insumos.sara",
+  "seguidores": 60,
+  "telefono": "0380 498-8388",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Sara Informática",
+  "ubicacion": "Av. Carlos Saúl Menem, La Rioja",
+  "telefono": "0351 813-5470",
+  "web": "sara-informatica.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Lógica Computacional",
+  "ubicacion": "Portal del San Nicolás, La Rioja",
+  "instagram": "@logica_computacional",
+  "telefono": "0380 491-7902",
+  "web": "logicacomputacional.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "SC Soluciones Informáticas",
+  "ubicacion": "Base Primavera 17, La Rioja",
+  "telefono": "0380 465-6400",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Sinapsys Informática",
+  "ubicacion": "La Rioja",
+  "instagram": "@informatica.sinapsis",
+  "seguidores": 731,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "Electro Power Bytes",
+  "ubicacion": "La Rioja",
+  "instagram": "@electro_bytes_",
+  "seguidores": 134,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "DEAPC Gaming",
+  "ubicacion": "La Rioja",
+  "instagram": "@deapcgaming",
+  "seguidores": 177,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Informática",
+  "nombreLocal": "ZS Tecnology",
+  "ubicacion": "La Rioja",
+  "instagram": "@zstecnology",
+  "seguidores": 1210,
+  "tieneWeb": false
+ }
+]

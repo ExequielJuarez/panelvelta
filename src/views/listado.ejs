@@ -1,0 +1,178 @@
+<% locals.estilo = 'panel' %>
+<%- include('partials/head') %>
+<%- include('partials/panel-inicio') %>
+
+<%# URL del listado conservando los filtros actuales %>
+<% const url = (cambios) => {
+     const p = new URLSearchParams();
+     const f = { ...filtros, ...cambios };
+     Object.entries(f).forEach(([k, v]) => { if (v) p.set(k, v); });
+     const s = p.toString();
+     return '/' + (s ? '?' + s : '');
+   };
+   const puedeDesmarcar = (l) => !l.contactado || l.contactadoPorId === usuario.id || esAdmin(usuario);
+%>
+
+<section class="cab">
+  <div>
+    <p class="cab__pre">Listado</p>
+    <h1 class="cab__titulo">Locales por provincia</h1>
+  </div>
+  <a href="/locales/nuevo<%= filtros.provincia ? '?provincia=' + encodeURIComponent(filtros.provincia) : '' %>" class="btn btn--primario">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
+    Agregar local
+  </a>
+</section>
+
+<section class="kpis">
+  <a href="<%= url({ estado: '' }) %>" class="kpi <%= !filtros.estado ? 'activo' : '' %>"><span class="kpi__t">Total</span><b class="kpi__n" data-kpi="total"><%= resumen.total %></b></a>
+  <a href="<%= url({ estado: 'pendientes' }) %>" class="kpi kpi--pend <%= filtros.estado === 'pendientes' ? 'activo' : '' %>"><span class="kpi__t">Sin contactar</span><b class="kpi__n" data-kpi="pendientes"><%= resumen.pendientes %></b></a>
+  <a href="<%= url({ estado: 'contactados' }) %>" class="kpi kpi--ok <%= filtros.estado === 'contactados' ? 'activo' : '' %>"><span class="kpi__t">Contactados</span><b class="kpi__n" data-kpi="hechos"><%= resumen.hechos %></b></a>
+</section>
+
+<section class="filtros">
+  <form action="/" method="GET" class="filtros__buscar">
+    <% if (filtros.provincia) { %><input type="hidden" name="provincia" value="<%= filtros.provincia %>"><% } %>
+    <% if (filtros.estado) { %><input type="hidden" name="estado" value="<%= filtros.estado %>"><% } %>
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+    <input type="search" name="q" value="<%= filtros.q %>" placeholder="Buscar local, nombre, ubicación, Instagram…" aria-label="Buscar">
+    <select name="provincia" aria-label="Provincia" onchange="this.form.submit()">
+      <option value="">Todas las provincias</option>
+      <% provincias.forEach(p => { const c = porProvincia[p]; %>
+        <option value="<%= p %>" <%= filtros.provincia === p ? 'selected' : '' %>><%= p %><%= c ? ` (${c.total})` : '' %></option>
+      <% }) %>
+    </select>
+    <select name="rubro" aria-label="Categoría" onchange="this.form.submit()">
+      <option value="">Todas las categorías</option>
+      <% rubros.forEach(r => { %><option value="<%= r %>" <%= filtros.rubro === r ? 'selected' : '' %>><%= r %></option><% }) %>
+    </select>
+    <select name="seg" aria-label="Seguidores en Instagram" onchange="this.form.submit()">
+      <option value="">Todos los seguidores</option>
+      <% [['0-1000','Menos de 1.000'],['1000-5000','1.000 a 5.000'],['5000-10000','5.000 a 10.000'],['10000-50000','10.000 a 50.000'],['50000+','Más de 50.000']].forEach(([v, t]) => { %>
+        <option value="<%= v %>" <%= filtros.seg === v ? 'selected' : '' %>><%= t %> seguidores</option>
+      <% }) %>
+    </select>
+    <select name="orden" aria-label="Ordenar" onchange="this.form.submit()">
+      <option value="">Ordenar por nombre</option>
+      <option value="seguidores" <%= filtros.orden === 'seguidores' ? 'selected' : '' %>>Más seguidores primero</option>
+    </select>
+    <select name="web" aria-label="Página web" onchange="this.form.submit()">
+      <option value="">Con y sin web</option>
+      <option value="sin" <%= filtros.web === 'sin' ? 'selected' : '' %>>Sin web</option>
+      <option value="con" <%= filtros.web === 'con' ? 'selected' : '' %>>Con web</option>
+      <option value="revisar" <%= filtros.web === 'revisar' ? 'selected' : '' %>>Web sin revisar</option>
+    </select>
+    <button type="submit" class="btn">Buscar</button>
+  </form>
+
+  <% const totalRubros = Object.values(porRubro).reduce((s, n) => s + n, 0); %>
+  <div class="chips" aria-label="Filtrar por categoría">
+    <span class="chips__t">Categoría</span>
+    <a href="<%= url({ rubro: '' }) %>" class="chip chip--cat <%= !filtros.rubro ? 'activo' : '' %>">Todas <small><%= totalRubros %></small></a>
+    <% rubros.forEach(r => { %>
+      <a href="<%= url({ rubro: r }) %>" class="chip chip--cat <%= filtros.rubro === r ? 'activo' : '' %>"><%= r %> <small><%= porRubro[r] || 0 %></small></a>
+    <% }) %>
+  </div>
+
+  <div class="chips" aria-label="Filtrar por provincia">
+    <span class="chips__t">Provincia</span>
+    <a href="<%= url({ provincia: '' }) %>" class="chip <%= !filtros.provincia ? 'activo' : '' %>">Todas <small><%= resumen.total %></small></a>
+    <% provincias.filter(p => porProvincia[p]).forEach(p => { const c = porProvincia[p]; %>
+      <a href="<%= url({ provincia: p }) %>" class="chip <%= filtros.provincia === p ? 'activo' : '' %>" data-chip="<%= p %>" data-total="<%= c.total %>"><%= p %> <small><%= c.hechos %>/<%= c.total %></small></a>
+    <% }) %>
+  </div>
+</section>
+
+<% if (!grupos.length) { %>
+  <section class="vacio">
+    <% if (resumen.total) { %>
+      <h2>No hay locales con esos filtros</h2>
+      <p>Probá con otra búsqueda o <a href="/">mirá todo el listado</a>.</p>
+    <% } else { %>
+      <h2>Todavía no hay locales cargados</h2>
+      <p>Agregá el primero y empezá a marcar los contactos del equipo.</p>
+      <a href="/locales/nuevo" class="btn btn--primario">Agregar local</a>
+    <% } %>
+  </section>
+<% } %>
+
+<% grupos.forEach(g => { const hechos = g.locales.filter(l => l.contactado).length; %>
+  <section class="provincia" data-provincia="<%= g.provincia %>">
+    <header class="provincia__cab">
+      <h2><%= g.provincia %></h2>
+      <p><b data-cuenta="total"><%= g.locales.length %></b> <%= g.locales.length === 1 ? 'local' : 'locales' %> · <b data-cuenta="hechos"><%= hechos %></b> contactados</p>
+      <a href="/locales/nuevo?provincia=<%= encodeURIComponent(g.provincia) %>" class="provincia__mas" title="Agregar local en <%= g.provincia %>">+ Agregar</a>
+    </header>
+
+    <div class="tabla-envoltura">
+      <table class="tabla">
+        <thead>
+          <tr>
+            <th>Ubicación</th>
+            <th>Nombre</th>
+            <th>Nombre del local</th>
+            <th>Categoría</th>
+            <th>Instagram</th>
+            <th>Seguidores</th>
+            <th>WhatsApp / Tel.</th>
+            <th>Gmail</th>
+            <th>Web</th>
+            <th>Contactado</th>
+            <th><span class="oculto">Acciones</span></th>
+          </tr>
+        </thead>
+        <tbody>
+          <% g.locales.forEach(l => { const ig = linkInstagram(l.instagram), wa = linkWhatsapp(l.whatsapp), mapa = linkMapa(l.ubicacion, l.provincia); %>
+            <tr id="local-<%= l.id %>" class="fila <%= l.contactado ? 'fila--ok' : '' %>" data-id="<%= l.id %>">
+              <td data-t="Ubicación">
+                <% if (mapa) { %><a href="<%= mapa %>" target="_blank" rel="noopener" class="link-mapa"><%= esLink(l.ubicacion) ? 'Ver en el mapa' : l.ubicacion %></a><% } else { %><span class="nada">—</span><% } %>
+              </td>
+              <td data-t="Nombre"><%= l.nombre || '—' %></td>
+              <td data-t="Local"><strong class="fila__local"><%= l.nombreLocal %></strong></td>
+              <td data-t="Categoría"><% if (l.rubro) { %><span class="etiqueta"><%= l.rubro %></span><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="Instagram"><% if (ig) { %><a href="<%= ig.url %>" target="_blank" rel="noopener" class="link link--ig"><%= ig.usuario %></a><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="Seguidores"><% if (l.seguidores != null) { %><b class="seguidores"><%= l.seguidores.toLocaleString('es-AR') %></b><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="WhatsApp / Tel.">
+                <% if (wa) { %><a href="<%= wa.url %>" target="_blank" rel="noopener" class="link link--wa"><%= wa.numero %></a><% } %>
+                <% if (l.telefono) { %><a href="tel:<%= l.telefono.replace(/[^\d+]/g, '') %>" class="link link--tel"><%= l.telefono %></a><% } %>
+                <% if (!wa && !l.telefono) { %><span class="nada">—</span><% } %>
+              </td>
+              <td data-t="Gmail"><% if (l.email) { %><a href="mailto:<%= l.email %>" class="link link--mail"><%= l.email %></a><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="Web">
+                <% if (l.web) { %><a href="<%= l.web %>" target="_blank" rel="noopener" class="link link--web"><%= l.web.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '') %></a>
+                <% } else if (l.tieneWeb === false) { %><span class="sin-web">Sin web</span>
+                <% } else { %><span class="nada">Sin revisar</span><% } %>
+              </td>
+              <td data-t="Contactado">
+                <label class="contacto">
+                  <input type="checkbox" class="contacto__check" <%= l.contactado ? 'checked' : '' %> <%= puedeDesmarcar(l) ? '' : 'disabled' %> aria-label="Marcar <%= l.nombreLocal %> como contactado">
+                  <span class="contacto__texto">
+                    <% if (l.contactado) { %>
+                      Contactado por <b><%= l.contactadoPorNombre %></b><small><%= formatoFecha(l.contactadoEn) %></small>
+                    <% } else { %>
+                      Sin contactar
+                    <% } %>
+                  </span>
+                </label>
+              </td>
+              <td class="fila__acciones">
+                <a href="/locales/<%= l.id %>/editar" class="icono-btn" title="Editar" aria-label="Editar <%= l.nombreLocal %>">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></svg>
+                </a>
+                <% if (esAdmin(usuario)) { %>
+                  <form action="/locales/<%= l.id %>?_method=DELETE" method="POST" data-confirmar="¿Borrar &quot;<%= l.nombreLocal %>&quot; del listado?">
+                    <button type="submit" class="icono-btn icono-btn--peligro" title="Borrar" aria-label="Borrar <%= l.nombreLocal %>">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
+                    </button>
+                  </form>
+                <% } %>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </section>
+<% }) %>
+
+<%- include('partials/panel-fin') %>

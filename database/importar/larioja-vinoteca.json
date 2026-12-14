@@ -1,0 +1,108 @@
+[
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Racimo Tienda de Vinos",
+  "ubicacion": "Av. Los Caudillos, La Rioja",
+  "instagram": "@racimo.lr",
+  "seguidores": 1613,
+  "telefono": "0380 438-3314",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Lahaus Drinks Vinoteca",
+  "ubicacion": "Av. Ángel Vicente Peñaloza, La Rioja",
+  "instagram": "@lahaus.drinks",
+  "telefono": "0380 431-8430",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Sendero",
+  "ubicacion": "Apóstol San Marcos 1299, La Rioja",
+  "instagram": "@sendero.drink",
+  "seguidores": 8810,
+  "whatsapp": "5493804387639",
+  "telefono": "0380 438-7639",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Sisters Drink",
+  "ubicacion": "San Román 1193, La Rioja",
+  "instagram": "@sister.drinks",
+  "seguidores": 5073,
+  "telefono": "0380 473-0373",
+  "web": "sisterdrinks.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca y Regionales",
+  "ubicacion": "Copiapó 328, La Rioja",
+  "telefono": "0380 479-9979",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Rivadavia",
+  "ubicacion": "Rivadavia 743, La Rioja",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Nortegrande LR",
+  "ubicacion": "La Rioja",
+  "instagram": "@vinotecanortegrande",
+  "seguidores": 591,
+  "telefono": "0380 433-9851",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Vasija",
+  "ubicacion": "La Rioja",
+  "instagram": "@lavasijalr",
+  "seguidores": 6306,
+  "whatsapp": "543804556204",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Argentum Casa de Vinos",
+  "ubicacion": "La Rioja",
+  "instagram": "@argentum.casadevinos",
+  "seguidores": 443,
+  "web": "argentum.tiendadepuntos.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Su Vinería Regionales",
+  "ubicacion": "La Rioja",
+  "instagram": "@regionartelr",
+  "seguidores": 567,
+  "whatsapp": "5493804353809",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Tijuana Grow & Drinks",
+  "ubicacion": "La Rioja",
+  "instagram": "@tijuanagrowshop.lr",
+  "seguidores": 1848,
+  "whatsapp": "543804226291",
+  "tieneWeb": false
+ }
+]

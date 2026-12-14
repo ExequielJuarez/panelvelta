@@ -1,0 +1,168 @@
+[
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Guim Wine Store",
+  "ubicacion": "Av. Belgrano Sur 3270, Santiago del Estero",
+  "instagram": "@guim_winestore",
+  "seguidores": 12400,
+  "whatsapp": "5493854828886",
+  "telefono": "0385 601-6464",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca STECA",
+  "ubicacion": "B° Saint-Germain Mz 20, Santiago del Estero",
+  "whatsapp": "5493854763666",
+  "telefono": "0385 476-3666",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Puracepa",
+  "ubicacion": "Av. Rivadavia Oeste 1320, Santiago del Estero",
+  "telefono": "0385 481-0974",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Barrica",
+  "ubicacion": "Independencia 909, Santiago del Estero",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Pequeña Bodega",
+  "ubicacion": "Dorrego 240, Santiago del Estero",
+  "instagram": "@bodegapeque",
+  "seguidores": 84,
+  "whatsapp": "5493854898887",
+  "telefono": "0385 408-3924",
+  "web": "pequenabodega4.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Dinastía Bebidas",
+  "ubicacion": "Garibaldi y Pedro León Gallo, Santiago del Estero",
+  "instagram": "@dinastia.bebidas",
+  "seguidores": 4808,
+  "whatsapp": "5493855060297",
+  "telefono": "0385 506-0297",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Vinoteca",
+  "ubicacion": "Juncal 335, Santiago del Estero",
+  "instagram": "@lavinoteca.sgo",
+  "seguidores": 3264,
+  "whatsapp": "5493854028827",
+  "telefono": "0385 450-3561",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Il Bambino",
+  "ubicacion": "24 de Septiembre 510, Santiago del Estero",
+  "instagram": "@il_bambino_bebidas",
+  "seguidores": 7154,
+  "whatsapp": "5493855935735",
+  "telefono": "0385 593-5735",
+  "web": "tiendachat.net/ilbambino",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Neurus",
+  "ubicacion": "Av. Roca Sur 970, Santiago del Estero",
+  "instagram": "@neurus.sde",
+  "seguidores": 3778,
+  "whatsapp": "5493854788574",
+  "telefono": "0385 472-2054",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Al Capone Vinoteca",
+  "ubicacion": "24 de Septiembre 316, Santiago del Estero",
+  "instagram": "@alcapone.vinoteca",
+  "seguidores": 5115,
+  "whatsapp": "5493855713331",
+  "telefono": "0385 571-3331",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Cava",
+  "ubicacion": "Alvear 241, Santiago del Estero",
+  "instagram": "@lacavatienda",
+  "seguidores": 14900,
+  "whatsapp": "5493853124521",
+  "telefono": "0385 425-7395",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Almacén",
+  "ubicacion": "Av. Moreno Sur 1059, Santiago del Estero",
+  "whatsapp": "5493856001429",
+  "telefono": "0385 600-1429",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Dumas Bebidas",
+  "ubicacion": "Av. Moreno Sur 1071, Santiago del Estero",
+  "instagram": "@dumasbebidas",
+  "seguidores": 3339,
+  "whatsapp": "5493853006696",
+  "telefono": "0385 421-4563",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Giavá Vinoteca",
+  "ubicacion": "Catamarca 158, Santiago del Estero",
+  "instagram": "@giavavinoteca",
+  "seguidores": 2983,
+  "whatsapp": "5493854997868",
+  "telefono": "0385 499-7868",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Fullescabio SDE",
+  "ubicacion": "Av. Roca Sur 528, Santiago del Estero",
+  "instagram": "@fullescabiosantiagodelestero",
+  "seguidores": 5374,
+  "telefono": "0385 417-0008",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Santiago del Estero",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Especialista",
+  "ubicacion": "Independencia 599, Santiago del Estero",
+  "instagram": "@elespecialista.sde",
+  "seguidores": 1895,
+  "whatsapp": "5493854897896",
+  "telefono": "0385 489-7896",
+  "tieneWeb": false
+ }
+]

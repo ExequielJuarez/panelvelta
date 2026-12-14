@@ -1,0 +1,278 @@
+[
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Casa Yuli",
+  "ubicacion": "Pasteur 133, CABA",
+  "telefono": "011 4952-7534",
+  "web": "casayuli.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Picos & Ruleros",
+  "ubicacion": "Pasteur 169, CABA",
+  "whatsapp": "5491123281027",
+  "telefono": "011 2328-1027",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Pompeya",
+  "ubicacion": "Salta 1786, CABA",
+  "instagram": "@distripompeyaconstitucion",
+  "seguidores": 7054,
+  "whatsapp": "5491130030953",
+  "telefono": "011 4306-3826",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "La Casa del Peluquero",
+  "ubicacion": "Av. Rivadavia 7254, CABA",
+  "instagram": "@lacasadelpeluquero",
+  "seguidores": 10400,
+  "web": "lacasadelpeluquero.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Fanatic",
+  "ubicacion": "Av. Pueyrredón 873, CABA",
+  "instagram": "@fanaticbarber",
+  "seguidores": 4104,
+  "whatsapp": "5491128348588",
+  "telefono": "011 2834-8588",
+  "web": "distribuidorafanatic.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "BM Distribuidora",
+  "ubicacion": "Av. Juan B. Justo 4935, CABA",
+  "telefono": "011 4074-2900",
+  "web": "bmdistribuidora.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Kolors Odinroxs",
+  "ubicacion": "Av. Cnel. Ramón L. Falcón, CABA",
+  "whatsapp": "5491156245108",
+  "telefono": "011 5624-5108",
+  "web": "kolors-odinroxs.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Los Tanos",
+  "ubicacion": "Av. Rivadavia 4380 Loc 17, CABA",
+  "whatsapp": "5491166819069",
+  "telefono": "011 6681-9069",
+  "web": "lostanosdistribuidora.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "PeluqueríaMarket",
+  "ubicacion": "Av. Entre Ríos 1055 local 1, CABA",
+  "whatsapp": "5491134719394",
+  "telefono": "011 3471-9394",
+  "web": "peluqueriamarket.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "TodoPeluquerías",
+  "ubicacion": "Av. Entre Ríos 1055, CABA",
+  "whatsapp": "5491127904770",
+  "telefono": "011 2790-4770",
+  "web": "todopeluquerias.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Zabala Distribuciones",
+  "ubicacion": "Av. Entre Ríos 932, CABA",
+  "whatsapp": "5491160860921",
+  "telefono": "011 6086-0921",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Mola América",
+  "ubicacion": "Galería Marga, CABA",
+  "whatsapp": "5491128248082",
+  "telefono": "011 2824-8082",
+  "web": "molaamerica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Fígaro",
+  "ubicacion": "Río de Janeiro 43, CABA",
+  "telefono": "011 4903-8417",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Paula Distribuidora",
+  "ubicacion": "Marcos Sastre 3802, CABA",
+  "whatsapp": "5491130465699",
+  "telefono": "011 3046-5699",
+  "web": "pauladistribuidora.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Mundo Barber Insumos",
+  "ubicacion": "Av. Eva Perón 3864, CABA",
+  "instagram": "@mundobarber.insumos",
+  "seguidores": 1376,
+  "whatsapp": "5491122482411",
+  "telefono": "011 2248-2411",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Piera",
+  "ubicacion": "Av. Santa Fe 4494, CABA",
+  "instagram": "@pierabelleza",
+  "seguidores": 2712,
+  "telefono": "011 4771-7346",
+  "web": "tiendapiera.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Seller Pro",
+  "ubicacion": "Nicasio Oroño 2465, CABA",
+  "whatsapp": "5491139152929",
+  "telefono": "011 3915-2929",
+  "web": "sellerpro.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Profesional VDP",
+  "ubicacion": "Ricardo Gutiérrez 3234, CABA",
+  "instagram": "@profesional.vdp",
+  "seguidores": 3049,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Mix Professional",
+  "ubicacion": "Av. Pueyrredón 490, CABA",
+  "telefono": "011 5988-7509",
+  "web": "mistic.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Pelo City",
+  "ubicacion": "Av. Pueyrredón 1956, CABA",
+  "whatsapp": "5491128892333",
+  "telefono": "011 2889-2333",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Beautyfull",
+  "ubicacion": "Charcas 3373, CABA",
+  "telefono": "011 4824-7282",
+  "web": "beautyfull.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Bonpel Distribuidora",
+  "ubicacion": "Av. Triunvirato 3827, CABA",
+  "telefono": "011 5041-8041",
+  "web": "bonpel.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "HR Mayorista",
+  "ubicacion": "Larrea 269, CABA",
+  "instagram": "@hr_mayorista",
+  "seguidores": 1225,
+  "whatsapp": "5491135669996",
+  "telefono": "011 3566-9996",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Nalerio Barber Shop Distribuidora",
+  "ubicacion": "Lavalle 2766, CABA",
+  "whatsapp": "5491167361119",
+  "telefono": "011 6736-1119",
+  "web": "naleriobarbershop.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Bloom Mayorista",
+  "ubicacion": "Sarmiento 2659, CABA",
+  "telefono": "011 5626-9552",
+  "web": "mayoristabloom.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Leo Rodríguez Distribuidora",
+  "ubicacion": "Int. Manuel Quindimil 600, CABA",
+  "telefono": "011 7160-5604",
+  "web": "leorodriguezdistribuidora.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Artículos para Peluquerías",
+  "ubicacion": "Av. Emilio Castro 6603, CABA",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "DG Insumos de Peluquería",
+  "ubicacion": "Av. Córdoba 2425, CABA",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "MercadoPeluquería",
+  "ubicacion": "José A. Cabrera 5984, CABA",
+  "telefono": "011 5041-0237",
+  "web": "mercadopeluqueria.com.ar",
+  "tieneWeb": true
+ }
+]

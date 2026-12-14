@@ -1,0 +1,67 @@
+[
+ {
+  "provincia": "La Pampa",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Carolina Cosmética Capilar",
+  "ubicacion": "Namuncurá 375, Santa Rosa",
+  "instagram": "@carolinaccap",
+  "seguidores": 343,
+  "whatsapp": "5492954655529",
+  "telefono": "02954 65-5529",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Jimena Cajal Insumos de Belleza",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "whatsapp": "5492954315591",
+  "telefono": "02954 31-5591",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Daylo Plas Santa Rosa",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "telefono": "02954 41-9560",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Status Hair Care Distribuidora",
+  "ubicacion": "Av. San Martín Este 15, Santa Rosa",
+  "whatsapp": "5492954557130",
+  "telefono": "02954 55-7130",
+  "web": "statuslp.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Atelier Cosmética Profesional",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "B eme Insumos",
+  "ubicacion": "Alfredo Bravo, Santa Rosa",
+  "instagram": "@b_eme_insumos",
+  "seguidores": 4185,
+  "whatsapp": "5492954393138",
+  "telefono": "02954 39-3138",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "NL Distribuidora",
+  "ubicacion": "Hermanos d'Adam 1065, Santa Rosa",
+  "whatsapp": "5492954698149",
+  "telefono": "02954 69-8149",
+  "tieneWeb": false
+ }
+]

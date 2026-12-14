@@ -1,0 +1,40 @@
+<%# Armazón del panel: barra de arriba con el menú. Cada vista lo abre con panel-inicio y lo cierra con panel-fin %>
+<% const sec = locals.seccion || '';
+   const items = [
+     ['locales', '/', 'Locales', '<path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/>'],
+   ];
+   if (esSuperAdmin(usuario)) items.push(['usuarios', '/usuarios', 'Equipo', '<circle cx="9" cy="8" r="3.5"/><path d="M2.5 20a6.5 6.5 0 0113 0M16 4.5a3.5 3.5 0 010 7M18 14a6 6 0 013.5 6"/>']);
+%>
+<body class="pnl-body" data-yo="<%= usuario.id %>" data-rol="<%= usuario.rol %>">
+<div class="pnl">
+  <header class="pnl-top">
+    <div class="pnl-top__fila">
+      <a href="/" class="pnl-marca" aria-label="Velta Web · Panel">
+        <%- include('logo') %>
+        <small>Panel</small>
+      </a>
+
+      <nav class="pnl-nav" aria-label="Menú del panel">
+        <% items.forEach(([k, url, nombre, icono]) => { %>
+          <a href="<%= url %>" class="<%= sec === k ? 'activo' : '' %>" <%- sec === k ? 'aria-current="page"' : '' %>>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><%- icono %></svg>
+            <span><%= nombre %></span>
+          </a>
+        <% }) %>
+      </nav>
+
+      <details class="pnl-usuario">
+        <summary aria-label="Mi cuenta">
+          <span class="pnl-usuario__inicial"><%= usuario.nombre.charAt(0) %></span>
+          <span class="pnl-usuario__nombre"><%= usuario.nombre %><small><%= nombreRol(usuario.rol) %></small></span>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M6 9l6 6 6-6"/></svg>
+        </summary>
+        <div class="pnl-usuario__menu">
+          <a href="/mi-clave">Cambiar mi contraseña</a>
+          <form action="/logout" method="POST"><button type="submit">Cerrar sesión</button></form>
+        </div>
+      </details>
+    </div>
+  </header>
+
+  <main class="pnl-main" id="contenido">

@@ -1,0 +1,78 @@
+/* ==========================================================
+   VELTA PANEL — base: colores, tipografía, botones y campos
+   ========================================================== */
+:root {
+  --fondo: #f2f6fb;
+  --blanco: #ffffff;
+  --tinta: #0d1733;
+  --tinta-2: #34405e;
+  --apagado: #66708a;
+  --linea: #dfe6f0;
+  --linea-fuerte: #c3cddc;
+  --acento: #0b8ad6;
+  --acento-oscuro: #0a1a4f;
+  --acento-suave: #e3f4fe;
+  --verde: #0f8a4b;
+  --verde-suave: #e8f7ef;
+  --rojo: #d6331f;
+  --rojo-suave: #fdecea;
+  --ambar: #b86e00;
+  --radio: 12px;
+  --sombra: 0 1px 2px rgba(10, 26, 79, 0.05), 0 6px 20px rgba(10, 26, 79, 0.06);
+  --ff: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; font-family: var(--ff); font-size: 14.5px; line-height: 1.5; color: var(--tinta); background: var(--fondo); -webkit-font-smoothing: antialiased; }
+h1, h2, h3, p { margin: 0; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; }
+button { cursor: pointer; background: none; border: 0; padding: 0; }
+img, svg { display: block; max-width: 100%; }
+.oculto { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+:focus-visible { outline: 2px solid var(--acento); outline-offset: 2px; }
+
+/* Botones */
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 0 18px; border-radius: 10px; border: 1px solid var(--linea-fuerte); background: var(--blanco); font-weight: 700; font-size: 14px; white-space: nowrap; transition: background 0.15s, border-color 0.15s, transform 0.1s; }
+.btn:hover { border-color: var(--tinta); }
+.btn:active { transform: scale(0.98); }
+.btn svg { width: 17px; height: 17px; }
+.btn--primario { background: var(--acento); border-color: var(--acento); color: #fff; }
+.btn--primario:hover { background: var(--acento-oscuro); border-color: var(--acento-oscuro); }
+.btn--texto { border-color: transparent; background: transparent; color: var(--apagado); }
+.btn--texto:hover { border-color: transparent; color: var(--tinta); }
+.btn--ancho { width: 100%; }
+.btn--chico { min-height: 32px; padding: 0 12px; font-size: 12.5px; border-radius: 8px; }
+
+/* Campos */
+.form { display: grid; gap: 16px; }
+.campo { display: grid; gap: 6px; }
+.campo > span:first-child { font-size: 13px; font-weight: 700; color: var(--tinta-2); }
+.campo input, .campo select { width: 100%; min-height: 44px; padding: 0 14px; border: 1px solid var(--linea-fuerte); border-radius: 10px; background: var(--blanco); font-size: 15px; transition: border-color 0.15s, box-shadow 0.15s; }
+.campo input:focus, .campo select:focus { outline: none; border-color: var(--acento); box-shadow: 0 0 0 3px var(--acento-suave); }
+.campo small { font-size: 12.5px; color: var(--apagado); }
+.campo--error input, .campo--error select { border-color: var(--rojo); }
+.campo__error { color: var(--rojo) !important; font-weight: 600; }
+.campo__clave { position: relative; display: block; }
+.campo__clave input { padding-right: 78px; }
+.ver-clave { position: absolute; right: 8px; top: 50%; transform: translateY(-50%); padding: 6px 10px; border-radius: 8px; font-size: 12.5px; font-weight: 700; color: var(--acento); }
+.ver-clave:hover { background: var(--acento-suave); }
+.check { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--tinta-2); cursor: pointer; }
+.check input { width: 18px; height: 18px; accent-color: var(--acento); }
+
+.alerta { padding: 12px 14px; border-radius: 10px; font-size: 14px; font-weight: 600; }
+.alerta--error { background: var(--rojo-suave); color: var(--rojo); }
+
+/* Aviso flotante */
+.toast { position: fixed; left: 50%; bottom: 24px; z-index: 100; max-width: min(92vw, 460px); padding: 12px 18px; border-radius: 12px; background: var(--vw-azul); color: #fff; font-weight: 600; font-size: 14px; box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25); transform: translate(-50%, 20px); opacity: 0; pointer-events: none; transition: opacity 0.2s, transform 0.2s; }
+.toast.visible { opacity: 1; transform: translate(-50%, 0); }
+.toast.error { background: var(--rojo); }
+
+/* Logo Velta Web */
+:root { --vw-celeste: #14a6f5; --vw-azul: #0a1a4f; }
+.logo-vw { display: inline-flex; align-items: center; gap: 9px; line-height: 1; }
+.logo-vw__globo { width: 40px; height: 40px; flex: none; color: var(--vw-celeste); }
+.logo-vw__texto { display: grid; gap: 1px; }
+.logo-vw__texto b { font-size: 21px; font-weight: 800; letter-spacing: 0.01em; }
+.logo-vw__texto i { font-style: normal; font-size: 16px; font-weight: 800; color: var(--vw-celeste); }

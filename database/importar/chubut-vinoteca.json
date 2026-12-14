@@ -1,0 +1,73 @@
+[
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Bodeguita",
+  "ubicacion": "Lewis Jones 326, Rawson",
+  "whatsapp": "542804369983",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería Mario",
+  "ubicacion": "Rawson",
+  "telefono": "0280 442-5275",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Barrica de Kako",
+  "ubicacion": "Inmigrantes 185, Rawson",
+  "telefono": "0280 467-4896",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Galpón de Milo",
+  "ubicacion": "Bolivia 2310, Trelew",
+  "telefono": "0280 458-2782",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Mishé Tienda de Bebidas",
+  "ubicacion": "Pellegrini 1616, Trelew",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "RP Vinos y Espumantes",
+  "ubicacion": "Alem, Trelew",
+  "telefono": "0223 502-3801",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Segovia Wines",
+  "ubicacion": "Abraham Mathews 124, Trelew",
+  "telefono": "0280 458-9148",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "CAVA",
+  "ubicacion": "Musters 2022, Trelew",
+  "telefono": "0280 401-6863",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Perro Bravo Licorería",
+  "ubicacion": "9 de Julio 336, Trelew",
+  "telefono": "0280 401-0090",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,199 @@
+[
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Que Bárbara",
+  "ubicacion": "La Plata, La Plata",
+  "whatsapp": "5492215341881",
+  "telefono": "0221 534-1881",
+  "web": "quebarbara.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Luxo La Plata",
+  "ubicacion": "C. 49 711, La Plata",
+  "whatsapp": "5491168093183",
+  "telefono": "0116 809-3183",
+  "web": "luxo.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Pamplona La Plata",
+  "ubicacion": "Av. 7 88, La Plata",
+  "whatsapp": "5492215634200",
+  "telefono": "0221 563-4200",
+  "web": "pamplonaindumentaria.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Vancouver La Plata",
+  "ubicacion": "C. 8 859, La Plata",
+  "instagram": "@vancouver_la_plata",
+  "seguidores": 5967,
+  "whatsapp": "5491162282126",
+  "telefono": "0116 228-2126",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Maneki Neko Indumentaria",
+  "ubicacion": "Calle 8 1100 esq. 55, La Plata",
+  "whatsapp": "5492216055470",
+  "telefono": "0221 605-5470",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Ventas Varela",
+  "ubicacion": "C. 2 600, La Plata",
+  "whatsapp": "5492213573200",
+  "telefono": "0221 357-3200",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Beula",
+  "ubicacion": "C. 12 1233, La Plata",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "MuaA La Plata",
+  "ubicacion": "Calle 9 814, La Plata",
+  "telefono": "0221 482-4958",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Peras del Olmo",
+  "ubicacion": "Calle 49 717, La Plata",
+  "whatsapp": "5492213602828",
+  "telefono": "0221 360-2828",
+  "web": "linktr.ee/PerasdelOlmo",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Vicent Hombres",
+  "ubicacion": "C. 48 760, La Plata",
+  "telefono": "0221 483-0085",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Apparel Hombres",
+  "ubicacion": "C. 48 660, La Plata",
+  "whatsapp": "5492216693262",
+  "telefono": "0221 669-3262",
+  "web": "apparelhombres.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Miwok",
+  "ubicacion": "C. 55 702, La Plata",
+  "telefono": "0221 489-6239",
+  "web": "miwok.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Le Utthe",
+  "ubicacion": "C. 49 686, La Plata",
+  "web": "leutthe.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Ambos Oh La Plata",
+  "ubicacion": "C. 41 649, La Plata",
+  "telefono": "0221 422-1564",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Aurelius",
+  "ubicacion": "C. 10 778, La Plata",
+  "telefono": "0221 425-3411",
+  "web": "aurelius.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Rome Indumentaria",
+  "ubicacion": "C. 14 305, La Plata",
+  "whatsapp": "5492216805025",
+  "telefono": "0221 680-5025",
+  "web": "romeindumentaria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Meró",
+  "ubicacion": "C. 42 703, La Plata",
+  "web": "merostore.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Kritzia Talles Grandes",
+  "ubicacion": "Galería Panamericana, La Plata",
+  "whatsapp": "5492215238737",
+  "telefono": "0221 523-8737",
+  "web": "kritzia.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Rohana Indumentaria",
+  "ubicacion": "C. 9 702, La Plata",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Toska Jeans La Plata",
+  "ubicacion": "C. 12 1155, La Plata",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Errebé Basics La Plata",
+  "ubicacion": "C. 47 734, La Plata",
+  "whatsapp": "5492212234490",
+  "telefono": "0221 223-4490",
+  "web": "errebebasics.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Ropa",
+  "nombreLocal": "Medusa Indumentaria",
+  "ubicacion": "C. 12 1143, La Plata",
+  "telefono": "0221 459-7447",
+  "web": "medusa.com.ar",
+  "tieneWeb": true
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Gaming City",
+  "ubicacion": "Av. Raúl Alfonsín 3525, Corrientes",
+  "instagram": "@gamingcitycorrientes",
+  "seguidores": 4453,
+  "whatsapp": "5493795160144",
+  "telefono": "0379 516-0144",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Uno Informática",
+  "ubicacion": "Hipólito Yrigoyen 799, Corrientes",
+  "instagram": "@unoinformaticaoficial",
+  "seguidores": 1079,
+  "whatsapp": "5493795366266",
+  "telefono": "0379 442-2762",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Pixel Informática",
+  "ubicacion": "Belgrano 1588, Corrientes",
+  "instagram": "@pixelinformaticactes",
+  "seguidores": 4095,
+  "whatsapp": "5493794590861",
+  "telefono": "0379 473-1313",
+  "web": "pixelinformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Corrientes Sistemas",
+  "ubicacion": "Hipólito Yrigoyen 1659, Corrientes",
+  "instagram": "@corrientessistemas",
+  "seguidores": 19600,
+  "whatsapp": "543794039573",
+  "telefono": "0379 446-4264",
+  "web": "corrientessistemas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "PC24",
+  "ubicacion": "Corrientes",
+  "instagram": "@pc24srl",
+  "seguidores": 972,
+  "whatsapp": "5493795186301",
+  "telefono": "0379 518-6301",
+  "web": "pc24cys.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Digital World",
+  "ubicacion": "Pío XII 1767, Corrientes",
+  "instagram": "@digital___world____",
+  "seguidores": 26100,
+  "telefono": "0379 478-1939",
+  "web": "digitalworlddigitalsolution.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "MB Computación",
+  "ubicacion": "Av. Patagonia 3400, Corrientes",
+  "instagram": "@mb.computacion",
+  "seguidores": 410,
+  "telefono": "0379 444-7704",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Electrónica Delta",
+  "ubicacion": "Salta 842, Corrientes",
+  "instagram": "@electronica_delta_ctes",
+  "seguidores": 1037,
+  "telefono": "0379 462-6013",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "RedMil Informática",
+  "ubicacion": "Iberá 2197, Corrientes",
+  "instagram": "@redmil.ok",
+  "seguidores": 1104,
+  "whatsapp": "5493795022380",
+  "telefono": "0379 502-2380",
+  "web": "tienda.redmil.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Tressesenta Soluciones",
+  "ubicacion": "Junín 1911, Corrientes",
+  "instagram": "@tressesenta.soluciones",
+  "seguidores": 298,
+  "whatsapp": "5493794007758",
+  "telefono": "0379 400-7758",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Nextcomputación",
+  "ubicacion": "25 de Mayo 718, Corrientes",
+  "instagram": "@nextcomputacion.ctes",
+  "seguidores": 903,
+  "whatsapp": "543794466263",
+  "telefono": "0379 446-6263",
+  "web": "nextcomputacion.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Siglo XXI Servicios Informáticos",
+  "ubicacion": "La Rioja 1303, Corrientes",
+  "telefono": "0379 443-7423",
+  "web": "sigloxxicorrientes.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Jagā Soluciones Informáticas",
+  "ubicacion": "Junín 299, Corrientes",
+  "whatsapp": "5493795014911",
+  "telefono": "0379 501-4911",
+  "web": "jagasoluciones.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Compu Service",
+  "ubicacion": "Lavalle 1717, Corrientes",
+  "instagram": "@compu.service1717",
+  "seguidores": 1647,
+  "telefono": "0379 435-8328",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Servicios y Sistemas",
+  "ubicacion": "San Martín 1180, Corrientes",
+  "instagram": "@serviciosysistemas.ctes",
+  "seguidores": 1605,
+  "web": "serviciosysistemas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Tecno Móvil",
+  "ubicacion": "Catamarca 978, Corrientes",
+  "instagram": "@tecnomoviloficial",
+  "seguidores": 75800,
+  "whatsapp": "5493794033431",
+  "telefono": "0379 403-3431",
+  "web": "tecnomoviloficial.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Flash Informática",
+  "ubicacion": "Av. Pedro Ferré 2287, Corrientes",
+  "telefono": "0379 489-7903",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "L&L Tech",
+  "ubicacion": "Pje. Ambae, Corrientes",
+  "instagram": "@l.l_tech",
+  "seguidores": 434,
+  "telefono": "0379 460-7398",
+  "web": "lltechinfra.wixsite.com/tecnologia",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "SuperTECH",
+  "ubicacion": "Medrano 1165, Corrientes",
+  "instagram": "@supertech.serviciotecnico",
+  "seguidores": 1257,
+  "whatsapp": "5493794838517",
+  "telefono": "0379 483-8517",
+  "web": "supertech-st.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Zeta Accesorios Informáticos",
+  "ubicacion": "Río Juramento 1159, Corrientes",
+  "telefono": "0379 465-4215",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Corrientes",
+  "rubro": "Informática",
+  "nombreLocal": "Studio Computers",
+  "ubicacion": "Juan Gutenberg, Corrientes",
+  "instagram": "@studiocomputers2018",
+  "seguidores": 929,
+  "whatsapp": "5493794632582",
+  "telefono": "0379 463-2582",
+  "web": "studiocomputers.mitiendanube.com",
+  "tieneWeb": true
+ }
+]

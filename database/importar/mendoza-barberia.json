@@ -1,0 +1,93 @@
+[
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Loyal Insumos",
+  "ubicacion": "Lavalle 171, Mendoza",
+  "whatsapp": "5492615100033",
+  "telefono": "0261 510-0033",
+  "web": "pedix.app/loyal-insumos",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Séneca Insumos",
+  "ubicacion": "Paso de los Andes 1594, Mendoza",
+  "telefono": "0261 416-8406",
+  "web": "senecainsumos.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Pretty Chic Naturalmente",
+  "ubicacion": "Av. Sarmiento 632, Mendoza",
+  "whatsapp": "5492616578155",
+  "telefono": "0261 657-8155",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Casa Rossi",
+  "ubicacion": "Av. Las Heras 190, Mendoza",
+  "whatsapp": "5492612537582",
+  "telefono": "0261 253-7582",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Almacén del Peluquero",
+  "ubicacion": "Av. José Vicente Zapata, Mendoza",
+  "whatsapp": "5492616506007",
+  "telefono": "0261 650-6007",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Black & White Mza",
+  "ubicacion": "Roque Sáenz Peña 2010, Mendoza",
+  "whatsapp": "5492617024436",
+  "telefono": "0261 702-4436",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora de Productos Capilares",
+  "ubicacion": "Beltrán 1632, Mendoza",
+  "whatsapp": "5492615902544",
+  "telefono": "0261 590-2544",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Nilda",
+  "ubicacion": "Paso de los Andes 2112, Mendoza",
+  "telefono": "0261 428-4489",
+  "web": "distribuidoranilda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Las Margaritas",
+  "ubicacion": "Mariano Necochea 55, Mendoza",
+  "web": "lasmargaritas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Old Barber Chair",
+  "ubicacion": "Dorrego 3068, Mendoza",
+  "whatsapp": "5492616659497",
+  "telefono": "0261 665-9497",
+  "web": "oldbarberchair.com.ar",
+  "tieneWeb": true
+ }
+]

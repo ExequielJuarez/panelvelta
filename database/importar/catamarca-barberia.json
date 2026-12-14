@@ -1,0 +1,53 @@
+[
+ {
+  "provincia": "Catamarca",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Bertoldi Perfumería Profesional",
+  "ubicacion": "Sarmiento 1054, San Fernando del Valle de Catamarca",
+  "telefono": "0351 200-6939",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "BLP Insumos de Barbería",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@insumosbarberlp",
+  "seguidores": 157,
+  "telefono": "0383 488-1944",
+  "web": "tienda.treinta.co/blpinsumos",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Líquidos Para Alisados Catamarca",
+  "ubicacion": "C. Echeverría 438, San Fernando del Valle de Catamarca",
+  "instagram": "@alisados.aah",
+  "seguidores": 2911,
+  "whatsapp": "543834348952",
+  "telefono": "0383 437-9565",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Coketa Tu Estilo",
+  "ubicacion": "Graciela Araoz 700, San Fernando del Valle de Catamarca",
+  "instagram": "@coketa_tu_estilo",
+  "seguidores": 1105,
+  "whatsapp": "5493834905396",
+  "telefono": "0383 401-5448",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Nueva Diva",
+  "ubicacion": "República 330, San Fernando del Valle de Catamarca",
+  "instagram": "@nuevadivamakeup",
+  "seguidores": 2589,
+  "telefono": "0383 427-2744",
+  "tieneWeb": false
+ }
+]

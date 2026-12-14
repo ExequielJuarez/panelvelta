@@ -1,0 +1,315 @@
+[
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "DOC Bar de Vinos",
+  "ubicacion": "José A. Cabrera 4977, CABA",
+  "instagram": "@docbardevinos",
+  "seguidores": 67000,
+  "whatsapp": "5491125344166",
+  "telefono": "011 2534-4166",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Palermo Wine Club",
+  "ubicacion": "Gorriti 5646, CABA",
+  "web": "palermowineclub.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Malbequería",
+  "ubicacion": "Gurruchaga 1418, CABA",
+  "telefono": "011 4832-6011",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Lucrecia Vinos",
+  "ubicacion": "Jorge Newbery 3519, CABA",
+  "instagram": "@lucreciavinos",
+  "seguidores": 96500,
+  "whatsapp": "5491134450225",
+  "telefono": "011 3445-0225",
+  "web": "lucrecia.meitre.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Ser y Tiempo Bar de Vinos",
+  "ubicacion": "Gorriti 5910, CABA",
+  "instagram": "@serytiempo.bar",
+  "seguidores": 17600,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Cava Wine Store",
+  "ubicacion": "Rodríguez Peña 1084, CABA",
+  "instagram": "@lacavawine",
+  "seguidores": 5736,
+  "whatsapp": "5491128679048",
+  "telefono": "011 2867-9048",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Xtragos Wine Store",
+  "ubicacion": "Gorriti 5070, CABA",
+  "instagram": "@xtragosvii",
+  "seguidores": 3726,
+  "whatsapp": "5491123913144",
+  "telefono": "011 2391-3144",
+  "web": "xtragosvi.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "The Cult Dany",
+  "ubicacion": "Arribeños 2520, CABA",
+  "whatsapp": "5491169581792",
+  "telefono": "011 6958-1792",
+  "web": "thecultdany.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "1853 The Wine Experience",
+  "ubicacion": "Bolívar 1015, CABA",
+  "whatsapp": "5491126929649",
+  "telefono": "011 2692-9649",
+  "web": "1853experience.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Tierra Mendocina Wine Bar",
+  "ubicacion": "Av. Carlos Calvo 451, CABA",
+  "telefono": "011 4300-9480",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Distribuidora Puglia",
+  "ubicacion": "Av. Raúl Scalabrini Ortiz 542, CABA",
+  "whatsapp": "5491130255266",
+  "telefono": "011 3025-5266",
+  "web": "distribuidorapuglia.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Todo Whisky",
+  "ubicacion": "Uruguay 546, CABA",
+  "whatsapp": "5491132682585",
+  "telefono": "011 3268-2585",
+  "web": "todowhisky.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Terroir",
+  "ubicacion": "Juana Manuela Gorriti 850, CABA",
+  "whatsapp": "5491130546951",
+  "telefono": "011 3054-6951",
+  "web": "terroir.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Cueva de Musu",
+  "ubicacion": "J. F. Aranguren 1078, CABA",
+  "whatsapp": "5491141718019",
+  "telefono": "011 4171-8019",
+  "web": "lacuevademusu.my.canva.site",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Lo de Joaquín Alberdi",
+  "ubicacion": "Jorge Luis Borges 1772, CABA",
+  "telefono": "011 4408-2525",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Licorería Paradiso",
+  "ubicacion": "México 802, CABA",
+  "telefono": "011 5503-0461",
+  "web": "licoreriaparadiso.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Vinícola Wine Store",
+  "ubicacion": "José A. Cabrera 5115, CABA",
+  "whatsapp": "5491136351315",
+  "telefono": "011 3635-1315",
+  "web": "la-vinicola-web.vercel.app",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Bankedo Wines",
+  "ubicacion": "Gral. Lucio N. Mansilla, CABA",
+  "telefono": "011 5566-6343",
+  "web": "bankedowines.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Bonvino",
+  "ubicacion": "Gorriti 5640, CABA",
+  "whatsapp": "5491167155583",
+  "telefono": "011 6715-5583",
+  "web": "bonvino.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vino El Salvador",
+  "ubicacion": "Amenábar 34, CABA",
+  "whatsapp": "5491127801352",
+  "telefono": "011 2780-1352",
+  "web": "vinoelsalvador.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Soil",
+  "ubicacion": "Marcelo T. de Alvear 118, CABA",
+  "telefono": "011 4552-7776",
+  "web": "soilwines.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Enotek Vinos",
+  "ubicacion": "Virrey Arredondo 2959, CABA",
+  "telefono": "011 5054-8466",
+  "web": "enotek.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Franjamar",
+  "ubicacion": "Moreno 2291, CABA",
+  "instagram": "@elfranjamar",
+  "seguidores": 561,
+  "telefono": "011 4951-9201",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Lobso Market",
+  "ubicacion": "Av. Gral. Las Heras 2037, CABA",
+  "whatsapp": "5491136484175",
+  "telefono": "011 3648-4175",
+  "web": "lobsomarket.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Parra Club Vinoteca",
+  "ubicacion": "Ciudad de la Paz 596, CABA",
+  "whatsapp": "5491165839261",
+  "telefono": "011 6583-9261",
+  "web": "laparra.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Vientos del Sur",
+  "ubicacion": "French 2635, CABA",
+  "instagram": "@vinotecavientosdelsur",
+  "seguidores": 2277,
+  "whatsapp": "541156064531",
+  "telefono": "011 5606-4531",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinnovo",
+  "ubicacion": "Av. Pres. Manuel Quintana 500, CABA",
+  "instagram": "@vinnovoexperience",
+  "seguidores": 434,
+  "telefono": "011 4804-7304",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Pireo",
+  "ubicacion": "Av. Córdoba 844, CABA",
+  "instagram": "@elpireo_",
+  "seguidores": 438,
+  "whatsapp": "5491173725528",
+  "telefono": "011 4322-5781",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca & Regalería Sabores",
+  "ubicacion": "Av. Asamblea 657, CABA",
+  "web": "vinotecasabores.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Quirino Bebidas",
+  "ubicacion": "San José 1849, CABA",
+  "telefono": "011 5700-1402",
+  "web": "quirinobebidas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Che Malbec",
+  "ubicacion": "Av. de Mayo 777, CABA",
+  "instagram": "@che.malbec",
+  "seguidores": 40400,
+  "whatsapp": "5491128481233",
+  "telefono": "011 2848-1233",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Overo Bar de Copas",
+  "ubicacion": "Nicaragua 4583, CABA",
+  "whatsapp": "5491168784583",
+  "telefono": "011 6878-4583",
+  "web": "overobar.com",
+  "tieneWeb": true
+ }
+]

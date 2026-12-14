@@ -1,0 +1,35 @@
+[
+ {
+  "provincia": "Chubut",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Nails Deco y Belleza",
+  "ubicacion": "Av. San Martín 470, Rawson",
+  "telefono": "0280 484-8968",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Stan Beauty Shop",
+  "ubicacion": "Belgrano 436, Rawson",
+  "telefono": "0280 437-7500",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Insumos Barberías",
+  "ubicacion": "Roque Sáenz Peña 73, Rawson",
+  "telefono": "0280 470-5168",
+  "web": "insumosbarberias.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Dayloplas Trelew",
+  "ubicacion": "Ameghino 375, Trelew",
+  "telefono": "0280 457-2413",
+  "tieneWeb": false
+ }
+]

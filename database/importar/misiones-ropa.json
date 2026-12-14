@@ -1,0 +1,596 @@
+[
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Frida Boutique",
+  "ubicacion": "Bolívar 1714, Posadas",
+  "instagram": "@fridaposadas",
+  "seguidores": 26600,
+  "whatsapp": "5493765386341",
+  "telefono": "0376 538-6341",
+  "web": "frida.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Taverniti Posadas / Místico",
+  "ubicacion": "Tucumán 2015, Posadas",
+  "instagram": "@tavernitiposadas",
+  "seguidores": 536,
+  "whatsapp": "5493765396943",
+  "telefono": "0376 539-6943",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Las Rudas Boutique",
+  "ubicacion": "La Rioja 1812, Posadas",
+  "instagram": "@lasrudasboutique",
+  "seguidores": 18100,
+  "whatsapp": "543764390802",
+  "telefono": "0376 439-0802",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "El Paraíso de Lole",
+  "ubicacion": "La Rioja 1973, Posadas",
+  "instagram": "@paraisodelole",
+  "seguidores": 42300,
+  "whatsapp": "543764802871",
+  "telefono": "0376 480-2871",
+  "web": "elparaisodelole.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Ropaje Posadas Centro",
+  "ubicacion": "San Lorenzo 2222, Posadas",
+  "instagram": "@ropajeposadas",
+  "seguidores": 30200,
+  "whatsapp": "5493765056171",
+  "telefono": "0376 505-6171",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Galver",
+  "ubicacion": "Bolívar 1835, Posadas",
+  "instagram": "@galverposadas",
+  "seguidores": 3521,
+  "whatsapp": "5493764137000",
+  "telefono": "0376 447-1715",
+  "web": "galver.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Indiastore",
+  "ubicacion": "Colón 1476, Posadas",
+  "instagram": "@india.store.posadas",
+  "seguidores": 5642,
+  "telefono": "0376 429-0370",
+  "web": "indiastore.live",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Nora Boutique",
+  "ubicacion": "Av. República Oriental del Uruguay, Posadas",
+  "instagram": "@nora.boutique_pdas",
+  "seguidores": 13800,
+  "telefono": "0376 410-2474",
+  "web": "noraboutique.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "María Agustina",
+  "ubicacion": "Ayacucho, Posadas",
+  "instagram": "@mariaagustinaboutique",
+  "seguidores": 20400,
+  "whatsapp": "5493764758618",
+  "telefono": "0376 499-2720",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Apple Boutique",
+  "ubicacion": "San Lorenzo 1888, Posadas",
+  "instagram": "@appleboutique_posadas",
+  "seguidores": 14900,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Indumentaria M & M",
+  "ubicacion": "C. Bosetti 4379, Posadas",
+  "instagram": "@indumentaria1mm",
+  "seguidores": 139,
+  "telefono": "0376 483-5158",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Hoffmann Tienda Low Cost",
+  "ubicacion": "Posadas",
+  "instagram": "@hoffmann.lowcost",
+  "seguidores": 27900,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Rihanna Boutique",
+  "ubicacion": "Buenos Aires 1788, Posadas",
+  "instagram": "@rihannaboutiqueposadas",
+  "seguidores": 29900,
+  "whatsapp": "5493765017712",
+  "telefono": "0376 501-7712",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Tienda Inefable",
+  "ubicacion": "Carvallo 3787, Posadas",
+  "instagram": "@tienda_inefable",
+  "seguidores": 150000,
+  "telefono": "0376 462-3240",
+  "web": "inefabletienda.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Francesca Showroom",
+  "ubicacion": "Serrano 3025, Posadas",
+  "instagram": "@francesca_showroom",
+  "seguidores": 4448,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Espacio Cateí",
+  "ubicacion": "Entre Ríos 1720, Posadas",
+  "instagram": "@espaciocateiposadas",
+  "seguidores": 807,
+  "whatsapp": "5493765018789",
+  "telefono": "0376 501-8789",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Bonitas",
+  "ubicacion": "Av. Domingo Cabred 1527, Posadas",
+  "instagram": "@bonitas_posadas",
+  "seguidores": 14600,
+  "whatsapp": "5493765169195",
+  "telefono": "0376 516-9195",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Isa Distribuidora Mayorista",
+  "ubicacion": "Av. República Oriental del Uruguay, Posadas",
+  "instagram": "@isa.distribuidora",
+  "seguidores": 19800,
+  "whatsapp": "5493764226485",
+  "telefono": "0376 422-6485",
+  "web": "isadistribuidora.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Masculino Posadas",
+  "ubicacion": "Av. Blas Parera 2990, Posadas",
+  "instagram": "@m.masculinos",
+  "seguidores": 15600,
+  "whatsapp": "543764623595",
+  "telefono": "0376 462-3595",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Showroom Guapas",
+  "ubicacion": "Av. Martín Fierro 3800, Posadas",
+  "instagram": "@showroomguapas",
+  "seguidores": 243000,
+  "whatsapp": "5493764327576",
+  "telefono": "0376 432-7576",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Paradise Store",
+  "ubicacion": "San Lorenzo 1671, Posadas",
+  "telefono": "0376 436-0663",
+  "web": "paradisestore15.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Maru Shop",
+  "ubicacion": "Rivadavia 1651, Posadas",
+  "instagram": "@marushop39",
+  "seguidores": 286,
+  "telefono": "0376 470-5283",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Bersch Denim Showroom",
+  "ubicacion": "Av. Aguado 4156, Posadas",
+  "instagram": "@bersch_denim",
+  "seguidores": 8278,
+  "whatsapp": "5493764815065",
+  "telefono": "0376 488-1527",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Ita Boutique",
+  "ubicacion": "La Rioja 2334, Posadas",
+  "instagram": "@ita_boutiquee",
+  "seguidores": 564,
+  "telefono": "0376 468-9963",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Ruffina Boutique",
+  "ubicacion": "Colón 1520, Posadas",
+  "instagram": "@ruffina_boutique",
+  "seguidores": 26100,
+  "whatsapp": "5493765371503",
+  "telefono": "0375 562-9875",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Roxana Boutique",
+  "ubicacion": "Bolívar 2183, Posadas",
+  "telefono": "0376 442-0321",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Boutique del Ángel",
+  "ubicacion": "Posadas",
+  "instagram": "@laboutiquedelangel",
+  "seguidores": 2452,
+  "whatsapp": "5493764371075",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Benditta Boutique",
+  "ubicacion": "Posadas",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Lukze Boutique",
+  "ubicacion": "Tucumán 2087, Posadas",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Juana Showroom",
+  "ubicacion": "La Rioja 2080, Posadas",
+  "instagram": "@juanashowroom7",
+  "seguidores": 199,
+  "telefono": "0376 474-1462",
+  "web": "juanashowroom.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Khalúa",
+  "ubicacion": "Ayacucho, Posadas",
+  "instagram": "@khaluaposadas",
+  "seguidores": 14900,
+  "whatsapp": "5493765027815",
+  "telefono": "0376 502-7815",
+  "web": "khalua.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Adara Showroom",
+  "ubicacion": "Av. República Oriental del Uruguay, Posadas",
+  "instagram": "@adara_mshowroom",
+  "seguidores": 23600,
+  "whatsapp": "5493764585099",
+  "telefono": "0376 458-5099",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Lima Boutique",
+  "ubicacion": "Posadas",
+  "instagram": "@_limaboutique",
+  "seguidores": 21500,
+  "whatsapp": "5493764758245",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Mariquita Boutique",
+  "ubicacion": "Córdoba 1974, Posadas",
+  "instagram": "@mariquitaposadas",
+  "seguidores": 12900,
+  "telefono": "0376 456-3512",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Butterfly Showroom",
+  "ubicacion": "Av. Santa Cruz, Posadas",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Ma! Boutique",
+  "ubicacion": "Posadas",
+  "telefono": "0376 484-1542",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Yoyo Boutique",
+  "ubicacion": "Florencio Sánchez 4531, Posadas",
+  "instagram": "@yoyo.boutique2022",
+  "seguidores": 2540,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Paris Clothing",
+  "ubicacion": "3 de Febrero 1755, Posadas",
+  "instagram": "@parisclothingpdas",
+  "seguidores": 13000,
+  "whatsapp": "5493765050015",
+  "telefono": "0376 442-7024",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Calcuer",
+  "ubicacion": "Ayacucho 1967, Posadas",
+  "instagram": "@calcuer.multimarcas",
+  "seguidores": 4429,
+  "whatsapp": "543764106112",
+  "telefono": "0376 472-4494",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "A Diva Indumentaria",
+  "ubicacion": "Av. Zapiola 4778, Posadas",
+  "instagram": "@a_diva_indumentaria",
+  "seguidores": 823,
+  "whatsapp": "543764863099",
+  "telefono": "0376 486-3099",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "María Concheta",
+  "ubicacion": "Colón 1528, Posadas",
+  "instagram": "@maria._.concheta",
+  "seguidores": 175,
+  "telefono": "0376 472-7220",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Lucía Boutique",
+  "ubicacion": "Acevedo 3347, Posadas",
+  "instagram": "@luciastore.posadas",
+  "seguidores": 246,
+  "whatsapp": "5493765102604",
+  "telefono": "0376 510-2604",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Base Boutique",
+  "ubicacion": "Córdoba 1987, Posadas",
+  "instagram": "@baseshoppingposadas",
+  "seguidores": 662,
+  "telefono": "0376 442-0051",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Vampirufa Boutique de Diseño",
+  "ubicacion": "Colón 1387, Posadas",
+  "instagram": "@vampirufa_boutique",
+  "seguidores": 3793,
+  "telefono": "0376 437-7461",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Malibú Posadas",
+  "ubicacion": "Av. Cmte. Buchardo 3300, Posadas",
+  "instagram": "@malibu.posadas",
+  "seguidores": 65600,
+  "whatsapp": "5493764181155",
+  "telefono": "0376 418-1155",
+  "web": "malibuposadas.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Tienda Popeye",
+  "ubicacion": "Av. Maipú 1786, Posadas",
+  "instagram": "@tienda.popeye",
+  "seguidores": 27300,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Enigma Boutique",
+  "ubicacion": "Posadas",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "ABBA Boutique",
+  "ubicacion": "Félix de Azara 1389, Posadas",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Xiomara Showroom",
+  "ubicacion": "Av. Martín Fierro 2715, Posadas",
+  "instagram": "@xiomara.showroom",
+  "seguidores": 57400,
+  "whatsapp": "5493765179513",
+  "telefono": "0376 415-1933",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Emi Boutique",
+  "ubicacion": "Santa Fe 1980, Posadas",
+  "instagram": "@emi.boutique",
+  "seguidores": 2086,
+  "whatsapp": "5493765063585",
+  "telefono": "0376 506-3585",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Checca",
+  "ubicacion": "Colón 1240, Posadas",
+  "instagram": "@checcaoficial",
+  "seguidores": 18500,
+  "telefono": "0376 483-6270",
+  "web": "checca2.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Honolulu Talles Reales",
+  "ubicacion": "Av. República Oriental del Uruguay 3836, Posadas",
+  "instagram": "@honolulu.tallesreales",
+  "seguidores": 16400,
+  "whatsapp": "5493764181900",
+  "telefono": "0376 418-1900",
+  "web": "honolulutallesreales.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Lirios Showroom",
+  "ubicacion": "Av. Centenario 4253, Posadas",
+  "instagram": "@lirios.showroom",
+  "seguidores": 9042,
+  "whatsapp": "5493764980811",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Ann Showroom",
+  "ubicacion": "Av. Blas Parera 4594, Posadas",
+  "instagram": "@annshowroomm",
+  "seguidores": 1695,
+  "whatsapp": "543764574714",
+  "telefono": "0376 457-4714",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Beija Flor Showroom",
+  "ubicacion": "Av. Jauretche 2569, Posadas",
+  "instagram": "@beija.flor.misiones",
+  "seguidores": 615,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "Glu Showroom",
+  "ubicacion": "Posadas",
+  "instagram": "@glushowroom",
+  "seguidores": 21200,
+  "whatsapp": "543764215842",
+  "telefono": "0376 421-5842",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "KaEle Posadas",
+  "ubicacion": "San Martín 1967, Posadas",
+  "instagram": "@kaeleposadas",
+  "seguidores": 3594,
+  "telefono": "0376 496-3216",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Misiones",
+  "rubro": "Ropa",
+  "nombreLocal": "La Casa de Ángel",
+  "ubicacion": "Belgrano 1880, Posadas",
+  "instagram": "@lacasadelangelposadas",
+  "seguidores": 18800,
+  "whatsapp": "5493764148248",
+  "telefono": "0376 442-8877",
+  "tieneWeb": false
+ }
+]

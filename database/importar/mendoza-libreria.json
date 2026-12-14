@@ -1,0 +1,289 @@
+[
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Distribuidora Perú",
+  "ubicacion": "9 de Julio 728, Mendoza",
+  "whatsapp": "5492612466882",
+  "telefono": "0261 246-6882",
+  "web": "distribuidoraperu.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Kiwi",
+  "ubicacion": "Av. Juan B. Justo, Mendoza",
+  "whatsapp": "5492616854450",
+  "telefono": "0261 685-4450",
+  "web": "libreriaskiwi.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Antártida",
+  "ubicacion": "Av. San Martín 1136, Mendoza",
+  "telefono": "0261 425-2083",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería PB Mayorista",
+  "ubicacion": "25 de Mayo 48, Mendoza",
+  "whatsapp": "5492612590608",
+  "telefono": "0261 259-0608",
+  "web": "pizarrasblancas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Bombal",
+  "ubicacion": "Av. España 512, Mendoza",
+  "whatsapp": "5492615350164",
+  "telefono": "0261 535-0164",
+  "web": "distribuidorabombal.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería J. Foschi",
+  "ubicacion": "Videla Correa 20, Mendoza",
+  "instagram": "@libreriafoschi",
+  "seguidores": 1460,
+  "whatsapp": "5492616542901",
+  "telefono": "0261 654-2901",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Boga Arte",
+  "ubicacion": "Av. Colón 122, Mendoza",
+  "telefono": "0261 429-2691",
+  "web": "libreriaboga.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Casa Segal",
+  "ubicacion": "Av. Godoy Cruz 175, Mendoza",
+  "telefono": "0261 423-3230",
+  "web": "casa-segal.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Papelería Entre Ríos",
+  "ubicacion": "Av. San Martín 1126, Mendoza",
+  "telefono": "0261 441-3550",
+  "web": "papeleriaentrerios.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Ricardo Fernández Mayorista",
+  "ubicacion": "Av. San Martín 2449, Mendoza",
+  "whatsapp": "5492616108875",
+  "telefono": "0261 610-8875",
+  "web": "rfmayorista.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Benticuaga",
+  "ubicacion": "Av. Boulogne Sur Mer, Mendoza",
+  "whatsapp": "5492615572089",
+  "telefono": "0261 557-2089",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería y Regalería Parque",
+  "ubicacion": "Carlos Pellegrini 441, Mendoza",
+  "whatsapp": "5492616426147",
+  "telefono": "0261 642-6147",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Megamayorista",
+  "ubicacion": "Urquiza 37, Mendoza",
+  "telefono": "0261 425-7769",
+  "web": "megamayorista.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Rabbit",
+  "ubicacion": "Remedios de Escalada, Mendoza",
+  "whatsapp": "5492613629630",
+  "telefono": "0261 362-9630",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Ceverino",
+  "ubicacion": "Olascoaga 473, Mendoza",
+  "whatsapp": "5492617730721",
+  "telefono": "0261 773-0721",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Horus",
+  "ubicacion": "Moldes 55, Mendoza",
+  "whatsapp": "5492613433434",
+  "telefono": "0261 343-3434",
+  "web": "horuslibreria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Imperial",
+  "ubicacion": "Gutiérrez 82, Mendoza",
+  "whatsapp": "5492616173092",
+  "telefono": "0261 617-3092",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Centro Internacional del Libro",
+  "ubicacion": "San Juan 1649, Mendoza",
+  "whatsapp": "5492616797857",
+  "telefono": "0261 679-7857",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Papelera Comercial",
+  "ubicacion": "San Juan 542, Mendoza",
+  "whatsapp": "5492616571222",
+  "telefono": "0261 657-1222",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Flauer Librería Papelería",
+  "ubicacion": "Uruguay 547, Mendoza",
+  "whatsapp": "5492615722209",
+  "telefono": "0261 572-2209",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Dispak Distribuidora Papelera",
+  "ubicacion": "Cnel. Plaza 538, Mendoza",
+  "whatsapp": "5492617032062",
+  "telefono": "0261 703-2062",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Rey Sol",
+  "ubicacion": "Mendoza, Mendoza",
+  "whatsapp": "5492615950345",
+  "telefono": "0261 595-0345",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Juguetería Gabriel",
+  "ubicacion": "Arístides Villanueva, Mendoza",
+  "whatsapp": "5492615440535",
+  "telefono": "0261 544-0535",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Garabato's",
+  "ubicacion": "José Federico Moreno, Mendoza",
+  "whatsapp": "5492612485974",
+  "telefono": "0261 248-5974",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Papermax",
+  "ubicacion": "La Barraca Mall, Mendoza",
+  "whatsapp": "5492616541482",
+  "telefono": "0261 654-1482",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Lo Que Buscas Librería",
+  "ubicacion": "San Juan de Dios 724, Mendoza",
+  "whatsapp": "5492617514338",
+  "telefono": "0261 751-4338",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Ludditas Mendoza",
+  "ubicacion": "San Juan 1014, Mendoza",
+  "whatsapp": "5492616406073",
+  "telefono": "0261 640-6073",
+  "web": "ludditasmendoza.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Casarosario Store Libros",
+  "ubicacion": "Salta 2560, Mendoza",
+  "telefono": "0261 419-7816",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Cromo",
+  "ubicacion": "Paso de los Andes 1796, Mendoza",
+  "telefono": "0261 428-7456",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Acrom Mendoza",
+  "ubicacion": "Av. Mitre, Mendoza",
+  "whatsapp": "5492615729987",
+  "telefono": "0261 572-9987",
+  "web": "acrom.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Mendoza",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Ángeles",
+  "ubicacion": "Mendoza, Mendoza",
+  "whatsapp": "5492613029546",
+  "telefono": "0261 302-9546",
+  "web": "angeleslibreria.ar",
+  "tieneWeb": true
+ }
+]

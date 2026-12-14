@@ -1,0 +1,190 @@
+[
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería El Tano",
+  "ubicacion": "Rawson",
+  "telefono": "0280 461-7526",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Oñate",
+  "ubicacion": "Av. Tte. Coronel Murga, Rawson",
+  "telefono": "0280 441-3303",
+  "web": "libreriaonate.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Carmela",
+  "ubicacion": "Don Bosco 95, Rawson",
+  "telefono": "0280 467-1144",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "MOR Librería de Mar",
+  "ubicacion": "José Coronel 321, Rawson",
+  "instagram": "@mor_libreriademar",
+  "seguidores": 1575,
+  "whatsapp": "5492804033611",
+  "telefono": "0280 403-3611",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería MIX",
+  "ubicacion": "Belgrano 664, Trelew",
+  "telefono": "0280 456-7927",
+  "web": "mixlibreria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "AyB Librería Comercial",
+  "ubicacion": "Pje. San Juan 263, Trelew",
+  "telefono": "0280 443-4687",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Family",
+  "ubicacion": "Pellegrini 1458, Trelew",
+  "telefono": "0280 442-3426",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería y Regalería Papelito",
+  "ubicacion": "Musters 1906, Trelew",
+  "telefono": "0280 427-1667",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "ABG Librería & Juguetería",
+  "ubicacion": "Julio A. Roca, Trelew",
+  "whatsapp": "5492804420937",
+  "telefono": "0280 442-0937",
+  "web": "abgmayorista.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Oriol",
+  "ubicacion": "25 de Mayo 1601, Trelew",
+  "telefono": "0280 497-0496",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "EcoTecno Librería",
+  "ubicacion": "Remedios de Escalada, Trelew",
+  "telefono": "0280 461-7494",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Agencia Sur Librerías",
+  "ubicacion": "Rivadavia 434, Trelew",
+  "telefono": "0280 443-6564",
+  "web": "agenciasur.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Morón Textos",
+  "ubicacion": "Belgrano 220, Trelew",
+  "telefono": "0280 442-1258",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Papelera Pailacura",
+  "ubicacion": "Edison 453, Trelew",
+  "telefono": "0280 462-8141",
+  "web": "pailacura.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Los 3 Magos",
+  "ubicacion": "25 de Mayo 33, Trelew",
+  "telefono": "0280 443-2959",
+  "web": "los3magos.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Boutique del Libro",
+  "ubicacion": "Rivadavia 256, Trelew",
+  "telefono": "0280 436-1066",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Leda Libros",
+  "ubicacion": "Urquiza 237, Trelew",
+  "telefono": "0280 466-9878",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Distrilew Mayorista",
+  "ubicacion": "Edison 250, Trelew",
+  "telefono": "0280 443-8424",
+  "web": "distrilew.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Faustino Librería",
+  "ubicacion": "25 de Mayo 890, Trelew",
+  "telefono": "0280 430-0537",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Refugio",
+  "ubicacion": "España 190, Trelew",
+  "telefono": "0280 430-2444",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Librería y Regalería AURA",
+  "ubicacion": "Lloyd Jones 1205, Trelew",
+  "telefono": "0280 487-4389",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chubut",
+  "rubro": "Librería",
+  "nombreLocal": "Didactikids",
+  "ubicacion": "Av. Fontana 341, Trelew",
+  "telefono": "0280 455-6080",
+  "web": "didactikidstrelew.mitiendanube.com",
+  "tieneWeb": true
+ }
+]

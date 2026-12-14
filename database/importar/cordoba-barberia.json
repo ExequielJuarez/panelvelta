@@ -1,0 +1,285 @@
+[
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "El Centro del Peinador",
+  "ubicacion": "Sta Rosa 133, Córdoba",
+  "whatsapp": "5493513138769",
+  "telefono": "0351 313-8769",
+  "web": "centrodelpeinador.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "La Esquina del Peinador",
+  "ubicacion": "Sta Rosa 94, Córdoba",
+  "whatsapp": "5493518109635",
+  "telefono": "0351 810-9635",
+  "web": "laesquinadelpeinador.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Katty Group",
+  "ubicacion": "Centro, Córdoba",
+  "whatsapp": "5493517644400",
+  "telefono": "0351 764-4400",
+  "web": "kattygroup.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "El Shop del Pelo",
+  "ubicacion": "Av. Marcelo T. de Alvear, Córdoba",
+  "whatsapp": "5493512180888",
+  "telefono": "0351 218-0888",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "New Style Productos Capilares",
+  "ubicacion": "Humberto 1° 4980, Córdoba",
+  "instagram": "@cintiafunesnewstyle",
+  "seguidores": 983,
+  "whatsapp": "5493517528676",
+  "telefono": "0351 752-8676",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "El Showroom del Barbero",
+  "ubicacion": "Sta Rosa 117, Córdoba",
+  "whatsapp": "5493517028902",
+  "telefono": "0351 702-8902",
+  "web": "showroomdelbarbero.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "NIPOL Productos de Peluquería",
+  "ubicacion": "Paraná 320, Córdoba",
+  "whatsapp": "5493515210644",
+  "telefono": "0351 521-0644",
+  "web": "nipol.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Estética Angel",
+  "ubicacion": "Lima 15, Córdoba",
+  "whatsapp": "5493516668290",
+  "telefono": "0351 666-8290",
+  "web": "esteticaangel.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "AM Distribuidores",
+  "ubicacion": "Sta. Ana 2341, Córdoba",
+  "whatsapp": "5493517270229",
+  "telefono": "0351 727-0229",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Peinart Distribuidora",
+  "ubicacion": "Sta Rosa 345, Córdoba",
+  "whatsapp": "5493516135742",
+  "telefono": "0351 613-5742",
+  "web": "peinart.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Todo Cabello",
+  "ubicacion": "Centro, Córdoba",
+  "whatsapp": "5493516822355",
+  "telefono": "0351 682-2355",
+  "web": "todocabello.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Stockin Lavanda / Primont",
+  "ubicacion": "Corrientes 11, Córdoba",
+  "whatsapp": "5493516118029",
+  "telefono": "0351 611-8029",
+  "web": "stockinlavanda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Multimarca RR",
+  "ubicacion": "Frontera 3393, Córdoba",
+  "whatsapp": "5493515521059",
+  "telefono": "0351 552-1059",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Up Hair Distribuidora",
+  "ubicacion": "Remedios de Escalada, Córdoba",
+  "whatsapp": "5493513266864",
+  "telefono": "0351 326-6864",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Bertoldi Perfumería Profesional",
+  "ubicacion": "Av. Sabattini, Córdoba",
+  "whatsapp": "5493513983472",
+  "telefono": "0351 398-3472",
+  "web": "bertoldi.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "FYLAX",
+  "ubicacion": "Rivera Indarte 234, Córdoba",
+  "whatsapp": "5493516411472",
+  "telefono": "0351 641-1472",
+  "web": "fylax.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Cippitelli Tienda",
+  "ubicacion": "Córdoba",
+  "whatsapp": "5493513922325",
+  "telefono": "0351 392-2325",
+  "web": "pedix.app/cippitelli",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Insumos La Victoria",
+  "ubicacion": "Córdoba, Córdoba",
+  "whatsapp": "5493518076000",
+  "telefono": "0351 807-6000",
+  "web": "insumoslavictoria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "RAW Store",
+  "ubicacion": "Justo José de Urquiza, Córdoba",
+  "whatsapp": "5493518674734",
+  "telefono": "0351 867-4734",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Liliana Perfumería",
+  "ubicacion": "Av. Leandro N. Alem 32, Córdoba",
+  "instagram": "@lilianaperfumeria_",
+  "seguidores": 6283,
+  "whatsapp": "5493516769977",
+  "telefono": "0351 676-9977",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Insumos GC Beauty Nails",
+  "ubicacion": "27 de Abril 272, Córdoba",
+  "whatsapp": "5493513812719",
+  "telefono": "0351 381-2719",
+  "web": "gcnailsbeauty.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "B-PROF",
+  "ubicacion": "Sta Rosa 148, Córdoba",
+  "whatsapp": "5493518015466",
+  "telefono": "0351 801-5466",
+  "web": "bprof.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Marcas Mayorista",
+  "ubicacion": "Av. Circunvalación 887, Córdoba",
+  "whatsapp": "5493513561589",
+  "telefono": "0351 356-1589",
+  "web": "marcassrl.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Todo Uñas",
+  "ubicacion": "9 de Julio 106, Córdoba",
+  "instagram": "@todounias_ok",
+  "seguidores": 78700,
+  "whatsapp": "5493518109635",
+  "telefono": "0351 308-1111",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Rossetti",
+  "ubicacion": "Av. Vélez Sarsfield, Córdoba",
+  "telefono": "0354 442-4500",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Todo Para Tu Pelo",
+  "ubicacion": "Córdoba",
+  "whatsapp": "5493512280914",
+  "telefono": "0351 228-0914",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Crazy Hair",
+  "ubicacion": "Emilio Salgari 1509, Córdoba",
+  "instagram": "@distribuidoracrazyhair",
+  "seguidores": 2338,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Lokura Mayorista",
+  "ubicacion": "Buenos Aires 384, Córdoba",
+  "whatsapp": "5493512720022",
+  "telefono": "0351 272-0022",
+  "web": "lokuramayorista.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Corpet",
+  "ubicacion": "Santiago del Estero 50, Córdoba",
+  "telefono": "0351 426-3161",
+  "web": "corpet.com.ar",
+  "tieneWeb": true
+ }
+]

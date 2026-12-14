@@ -1,0 +1,172 @@
+[
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "451 Libros",
+  "ubicacion": "Av. San Martín Oeste, Santa Rosa",
+  "instagram": "@451libros",
+  "seguidores": 4896,
+  "whatsapp": "5492954244111",
+  "telefono": "02954 24-4111",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Quijote Libros",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "whatsapp": "5492954742100",
+  "telefono": "02954 74-2100",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Escolar Arcoiris",
+  "ubicacion": "T. Edison 1658, Santa Rosa",
+  "telefono": "02954 41-7681",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Distribuidora Coronel",
+  "ubicacion": "Catamarca 338, Santa Rosa",
+  "whatsapp": "5492954242464",
+  "telefono": "02954 24-2464",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Acuarela Librería Artística",
+  "ubicacion": "Av. San Martín 340, Santa Rosa",
+  "telefono": "02954 43-0426",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Petit Foto Librería y Sellos",
+  "ubicacion": "Av. San Martín 648, Santa Rosa",
+  "whatsapp": "5492954555935",
+  "telefono": "02954 55-5935",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Mundo Franco Librería y Juguetería",
+  "ubicacion": "Avellaneda 195, Santa Rosa",
+  "telefono": "02954 41-1556",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "AZ Librería",
+  "ubicacion": "José Ingenieros 769, Santa Rosa",
+  "whatsapp": "5492954861018",
+  "telefono": "02954 86-1018",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Biro Papelería & Accesorios",
+  "ubicacion": "Av. San Martín Oeste, Santa Rosa",
+  "whatsapp": "5492954372757",
+  "telefono": "02954 37-2757",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Ananá",
+  "ubicacion": "Cnel. Gil 260, Santa Rosa",
+  "whatsapp": "5492954703997",
+  "telefono": "02954 70-3997",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Kabiluu",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "instagram": "@kabiluu_libreria",
+  "seguidores": 135,
+  "whatsapp": "5492954530637",
+  "telefono": "02954 53-0637",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Juan Pablo II",
+  "ubicacion": "O'Higgins 15, Santa Rosa",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Grafito SRL",
+  "ubicacion": "Hilario Lagos 678, Santa Rosa",
+  "telefono": "02954 41-9009",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Polirrubro Gentili",
+  "ubicacion": "Santa Rosa, Santa Rosa",
+  "whatsapp": "5492954818560",
+  "telefono": "02954 81-8560",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Copia y Pega",
+  "ubicacion": "Toscano Sur 1690, Santa Rosa",
+  "whatsapp": "5492954641900",
+  "telefono": "02954 64-1900",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Tejoncito Maya",
+  "ubicacion": "Bernasconi 1827, Santa Rosa",
+  "whatsapp": "5492954826907",
+  "telefono": "02954 82-6907",
+  "web": "libreriatejoncitomaya.web.app",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Copi Zona",
+  "ubicacion": "Oliver 322, Santa Rosa",
+  "telefono": "02954 41-1525",
+  "web": "copizona.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "UJU Mayorista",
+  "ubicacion": "Av. Santiago Marzo, Santa Rosa",
+  "telefono": "02954 42-0265",
+  "web": "uju.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería P&P",
+  "ubicacion": "Nicolino Locche 559, Santa Rosa",
+  "whatsapp": "5492954645075",
+  "telefono": "02954 64-5075",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,257 @@
+[
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Las Flores",
+  "ubicacion": "Pasteur 570, CABA",
+  "telefono": "011 5828-4211",
+  "web": "librerialasflores.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Tienda Olazábal Librería",
+  "ubicacion": "Av. Olazábal 2427, CABA",
+  "whatsapp": "5491160341447",
+  "telefono": "011 6034-1447",
+  "web": "tiendaolazaballibreria.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "CALA Librería Gráfica",
+  "ubicacion": "Peña 2147, CABA",
+  "whatsapp": "5491139115280",
+  "telefono": "011 3911-5280",
+  "web": "calalibreriagrafica.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Vip Librería Comercial Técnica",
+  "ubicacion": "Av. San Martín 1316, CABA",
+  "telefono": "011 4585-5447",
+  "web": "vipapelera.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Saturno",
+  "ubicacion": "Av. Callao 427, CABA",
+  "whatsapp": "5491123974200",
+  "telefono": "011 2397-4200",
+  "web": "libreriasaturno.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Teorema",
+  "ubicacion": "Av. Santa Fe 4386, CABA",
+  "web": "libreriateorema.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librerías Levalle",
+  "ubicacion": "Av. Córdoba 1873, CABA",
+  "telefono": "011 4811-6969",
+  "web": "libreriaslevalle.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Thesis",
+  "ubicacion": "Av. Raúl Scalabrini Ortiz 1828, CABA",
+  "telefono": "011 4831-6090",
+  "web": "libreriathesis.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Peluffo",
+  "ubicacion": "Av. Corrientes 4276, CABA",
+  "telefono": "011 4862-2164",
+  "web": "peluffo.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería CopyArte",
+  "ubicacion": "Francisco Acuña de Figueroa 13, CABA",
+  "telefono": "011 5944-4156",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Upa",
+  "ubicacion": "Av. Congreso 3069, CABA",
+  "telefono": "011 4544-1224",
+  "web": "libreriaupa.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Papelería del Norte",
+  "ubicacion": "Av. Rivadavia 2449, CABA",
+  "telefono": "011 4952-0775",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Artística Rygo",
+  "ubicacion": "Av. de Mayo 720, CABA",
+  "whatsapp": "5491128242373",
+  "telefono": "011 2824-2373",
+  "web": "rygo.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Multicopy Art",
+  "ubicacion": "Av. Cabildo 2940, CABA",
+  "whatsapp": "5491125856013",
+  "telefono": "011 2585-6013",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Papeles de Abril",
+  "ubicacion": "Gral. Hornos 862, CABA",
+  "telefono": "011 4301-1608",
+  "web": "papelesdeabril.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Ícaro Librería",
+  "ubicacion": "Bonpland 1562, CABA",
+  "whatsapp": "5491125496891",
+  "telefono": "011 2549-6891",
+  "web": "icarolibreria.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Guido",
+  "ubicacion": "Av. Santa Fe 1441, CABA",
+  "telefono": "011 4801-2302",
+  "web": "libreriaguido.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Chocolatín",
+  "ubicacion": "Jorge Luis Borges 1898, CABA",
+  "instagram": "@libreriachocolatin",
+  "seguidores": 233,
+  "whatsapp": "5491126848667",
+  "telefono": "011 2684-8667",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Akai",
+  "ubicacion": "Soler 5923, CABA",
+  "telefono": "011 4949-5238",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Woopy Librería",
+  "ubicacion": "Marcelo T. de Alvear 159, CABA",
+  "web": "woopylibreria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librerías Niguro",
+  "ubicacion": "Nicaragua 5699, CABA",
+  "telefono": "011 4777-4541",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Tempo y Papelera",
+  "ubicacion": "Dr. Tomás M. de Anchorena, CABA",
+  "whatsapp": "5491128688837",
+  "telefono": "011 2868-8837",
+  "web": "libreriatempo.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Multimayo Tecno Librería Comercial",
+  "ubicacion": "Av. de Mayo 747, CABA",
+  "telefono": "011 4331-1913",
+  "web": "multimayo.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "MBG Librería Comercial",
+  "ubicacion": "Av. Belgrano 513, CABA",
+  "telefono": "011 4331-9595",
+  "web": "mbgsrl.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería BodyPel",
+  "ubicacion": "Ercilla 6701, CABA",
+  "telefono": "011 4644-1589",
+  "web": "bodypel.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Lacroze",
+  "ubicacion": "Av. Federico Lacroze 2780, CABA",
+  "instagram": "@librerialacroze",
+  "seguidores": 4443,
+  "whatsapp": "5491122479844",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Kahlo",
+  "ubicacion": "Rincón 271, CABA",
+  "telefono": "011 4141-5124",
+  "web": "libreriakahlo.mercadoshops.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Ciudad Autónoma de Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Papelera Delonce",
+  "ubicacion": "Lavalle 2277, CABA",
+  "telefono": "011 4951-2801",
+  "web": "papeleradelonce.com.ar",
+  "tieneWeb": true
+ }
+]

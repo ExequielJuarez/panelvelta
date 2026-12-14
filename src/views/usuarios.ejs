@@ -1,0 +1,68 @@
+<% locals.estilo = 'panel' %>
+<%- include('partials/head') %>
+<%- include('partials/panel-inicio') %>
+<% const v = valores || {}; %>
+
+<section class="cab">
+  <div>
+    <p class="cab__pre">Equipo</p>
+    <h1 class="cab__titulo">Usuarios del panel</h1>
+  </div>
+</section>
+
+<div class="grilla-2">
+  <section class="tarjeta">
+    <h2 class="tarjeta__titulo">Personas con acceso</h2>
+    <div class="tabla-envoltura">
+      <table class="tabla tabla--simple">
+        <thead><tr><th>Nombre</th><th>Usuario</th><th>Rol</th><th>Contactados</th><th><span class="oculto">Acciones</span></th></tr></thead>
+        <tbody>
+          <% usuarios.forEach(u => { %>
+            <tr>
+              <td data-t="Nombre"><strong><%= u.nombre %></strong></td>
+              <td data-t="Usuario"><%= u.usuario %></td>
+              <td data-t="Rol"><span class="etiqueta <%= u.rol !== 'equipo' ? 'etiqueta--admin' : '' %>"><%= nombreRol(u.rol) %></span></td>
+              <td data-t="Contactados"><%= porUsuario[u.id] || 0 %></td>
+              <td class="fila__acciones">
+                <details class="mini">
+                  <summary class="btn btn--chico">Contraseña</summary>
+                  <form action="/usuarios/<%= u.id %>/clave?_method=PUT" method="POST" class="mini__form">
+                    <input type="text" name="password" placeholder="Nueva contraseña" minlength="6" required autocomplete="off">
+                    <button type="submit" class="btn btn--primario btn--chico">Guardar</button>
+                  </form>
+                </details>
+                <% if (u.id !== usuario.id) { %>
+                  <form action="/usuarios/<%= u.id %>?_method=DELETE" method="POST" data-confirmar="¿Borrar el usuario de <%= u.nombre %>? Ya no va a poder entrar.">
+                    <button type="submit" class="icono-btn icono-btn--peligro" title="Borrar" aria-label="Borrar a <%= u.nombre %>">
+                      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
+                    </button>
+                  </form>
+                <% } %>
+              </td>
+            </tr>
+          <% }) %>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="tarjeta">
+    <h2 class="tarjeta__titulo">Agregar persona</h2>
+    <% if (error) { %><p class="alerta alerta--error" role="alert"><%= error %></p><% } %>
+    <form action="/usuarios" method="POST" class="form" novalidate>
+      <label class="campo"><span>Nombre</span><input type="text" name="nombre" value="<%= v.nombre || '' %>" maxlength="60" required><small>Es el que sale en "Contactado por".</small></label>
+      <label class="campo"><span>Usuario</span><input type="text" name="usuario" value="<%= v.usuario || '' %>" maxlength="40" autocapitalize="none" required><small>Para iniciar sesión. Sin espacios.</small></label>
+      <label class="campo"><span>Contraseña</span><input type="text" name="password" minlength="6" autocomplete="off" required><small>Mínimo 6 caracteres. Pasásela a la persona.</small></label>
+      <label class="campo"><span>Rol</span>
+        <select name="rol">
+          <option value="equipo" <%= !v.rol || v.rol === 'equipo' ? 'selected' : '' %>>Equipo (ve el listado, agrega y marca contactos)</option>
+          <option value="admin" <%= v.rol === 'admin' ? 'selected' : '' %>>Admin (además borra locales y desmarca contactos de otros)</option>
+          <option value="superadmin" <%= v.rol === 'superadmin' ? 'selected' : '' %>>Superadmin (todo, y crea usuarios)</option>
+        </select>
+      </label>
+      <button type="submit" class="btn btn--primario">Crear usuario</button>
+    </form>
+  </section>
+</div>
+
+<%- include('partials/panel-fin') %>

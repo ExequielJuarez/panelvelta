@@ -1,0 +1,244 @@
+[
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Imperio",
+  "ubicacion": "C. 21 286, La Plata",
+  "telefono": "0221 424-7409",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Papelería San Martín",
+  "ubicacion": "Av. 7 1423, La Plata",
+  "instagram": "@papeleriasanmartin__",
+  "seguidores": 2478,
+  "whatsapp": "5492214089968",
+  "telefono": "0221 482-2283",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Papel Tec",
+  "ubicacion": "Av. 7 1135, La Plata",
+  "whatsapp": "5492215315366",
+  "telefono": "0221 531-5366",
+  "web": "papeltec.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Arte & Color",
+  "ubicacion": "La Plata",
+  "whatsapp": "5492215279107",
+  "telefono": "0221 527-9107",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "La Papelera",
+  "ubicacion": "La Plata",
+  "whatsapp": "5492215594384",
+  "telefono": "0221 559-4384",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería F&F",
+  "ubicacion": "Av. 7 29, La Plata",
+  "whatsapp": "5492216266924",
+  "telefono": "0221 626-6924",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Glaxara",
+  "ubicacion": "La Plata",
+  "instagram": "@libreria_glaxara",
+  "seguidores": 2210,
+  "whatsapp": "542214633147",
+  "telefono": "0221 463-3147",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Punto",
+  "ubicacion": "C. 45 549, La Plata",
+  "instagram": "@puntolibreria",
+  "seguidores": 3812,
+  "whatsapp": "5492216754185",
+  "telefono": "0221 357-3154",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Casa Cavalletti",
+  "ubicacion": "Av. 7 711, La Plata",
+  "telefono": "0221 421-1247",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería El Principito",
+  "ubicacion": "Calle 2 260 Tolosa, La Plata",
+  "instagram": "@elprincipitotolosa",
+  "seguidores": 2508,
+  "telefono": "0221 420-2002",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Clips",
+  "ubicacion": "C. 68 850, La Plata",
+  "telefono": "0221 451-8588",
+  "web": "clipslibreria.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Pen Draw",
+  "ubicacion": "Plaza Hipólito Yrigoyen, La Plata",
+  "whatsapp": "5492215961822",
+  "telefono": "0221 596-1822",
+  "web": "pendraw.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Batik Librería y Papelería",
+  "ubicacion": "Av. 7 1178, La Plata",
+  "telefono": "0221 483-6412",
+  "web": "batik.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Sumar Mayorista",
+  "ubicacion": "C. 27 221, La Plata",
+  "whatsapp": "5492215993370",
+  "telefono": "0221 599-3370",
+  "web": "sumarmayorista.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "DH Librería",
+  "ubicacion": "Calle 118 1654, La Plata",
+  "whatsapp": "5492215053326",
+  "telefono": "0221 505-3326",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Los Alerces",
+  "ubicacion": "Av. 44 2071, La Plata",
+  "whatsapp": "5492216816189",
+  "telefono": "0221 681-6189",
+  "web": "losalerces.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Polibol",
+  "ubicacion": "Av. 44 369, La Plata",
+  "telefono": "0221 424-8720",
+  "web": "polibol.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Garabato",
+  "ubicacion": "Av. 13 424, La Plata",
+  "telefono": "0221 422-0840",
+  "web": "libreriagarabato.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Gafi",
+  "ubicacion": "Calle 48 539, La Plata",
+  "telefono": "0221 494-2310",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "El Faro",
+  "ubicacion": "Av. 13 535, La Plata",
+  "telefono": "0221 423-6095",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Cropapel",
+  "ubicacion": "C. 6 1649, La Plata",
+  "whatsapp": "5492216632037",
+  "telefono": "0221 663-2037",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Papel Plat",
+  "ubicacion": "C. 70 612, La Plata",
+  "telefono": "0221 400-0365",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "La Nave",
+  "ubicacion": "Av. 44 1599, La Plata",
+  "whatsapp": "5492215034653",
+  "telefono": "0221 503-4653",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Estrada",
+  "ubicacion": "La Plata",
+  "whatsapp": "5492213507268",
+  "telefono": "0221 350-7268",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Trazados Librería",
+  "ubicacion": "La Plata",
+  "whatsapp": "5492216780883",
+  "telefono": "0221 678-0883",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Librería",
+  "nombreLocal": "Bael Librería y Regalería",
+  "ubicacion": "Av. 38 22, La Plata",
+  "instagram": "@baellibreriayregaleria",
+  "seguidores": 1888,
+  "whatsapp": "542213144509",
+  "telefono": "0221 314-4509",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,228 @@
+[
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Lavinia Vinoteca y Charcutería",
+  "ubicacion": "Av. Almafuerte 1425, Paraná",
+  "telefono": "0343 471-8043",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Guarida Wine Store",
+  "ubicacion": "La Paz 330, Paraná",
+  "instagram": "@laguarida.winestore",
+  "seguidores": 8059,
+  "whatsapp": "5493435345962",
+  "telefono": "0343 534-5962",
+  "web": "laguaridawine.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Caverna Vinoteca",
+  "ubicacion": "Uruguay 392, Paraná",
+  "instagram": "@cavernavinoteca",
+  "seguidores": 2288,
+  "whatsapp": "5493434527733",
+  "telefono": "0343 452-7733",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Garay Bebidas & Afines",
+  "ubicacion": "Buenos Aires 481, Paraná",
+  "telefono": "0343 455-7799",
+  "web": "garaybebidas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "The Drink Store",
+  "ubicacion": "Enrique Carbó 711, Paraná",
+  "telefono": "0343 472-9644",
+  "web": "thedrinkstore.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Tasca Almacén Gourmet",
+  "ubicacion": "Corrientes 779, Paraná",
+  "telefono": "0343 438-1630",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Boutique del Vino",
+  "ubicacion": "Miguel David 57, Paraná",
+  "telefono": "0343 405-8793",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Made in Escabio",
+  "ubicacion": "Blas Parera 1669, Paraná",
+  "telefono": "0343 465-6300",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Súper de las Bebidas",
+  "ubicacion": "Miguel David 2119, Paraná",
+  "whatsapp": "5493435182883",
+  "telefono": "0343 518-2883",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Muy Barats Bebidas",
+  "ubicacion": "Av. Francisco Ramírez, Paraná",
+  "instagram": "@muybarats",
+  "seguidores": 5072,
+  "telefono": "0343 425-3557",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Permitido Bebidas",
+  "ubicacion": "Av. Don Bosco 2273, Paraná",
+  "telefono": "0343 470-5177",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Sakura Bebidas",
+  "ubicacion": "Av. Zanni 1304, Paraná",
+  "whatsapp": "5493435063531",
+  "telefono": "0343 506-3531",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Super Escabio Bebidas",
+  "ubicacion": "Villaguay 594, Paraná",
+  "telefono": "0343 446-8974",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "El Vinero",
+  "ubicacion": "Av. de las Américas, Paraná",
+  "telefono": "0343 475-9791",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Cosecha Don Pichón",
+  "ubicacion": "Av. Francisco Ramírez, Paraná",
+  "telefono": "0343 415-8624",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Bordalesa Vinoteca",
+  "ubicacion": "Blas Parera 1355, Paraná",
+  "telefono": "0343 454-3180",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinos de Ríos",
+  "ubicacion": "Augusto Bravard 292, Paraná",
+  "whatsapp": "5493435255065",
+  "telefono": "0343 525-5065",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Boulevard Drinks & Home",
+  "ubicacion": "Blvd. Racedo, Paraná",
+  "instagram": "@boulevard.pna",
+  "seguidores": 2206,
+  "whatsapp": "5493433002770",
+  "telefono": "0343 300-2770",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería de Origen",
+  "ubicacion": "Gualeguaychú 736, Paraná",
+  "telefono": "0343 422-5042",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vino de la Cava",
+  "ubicacion": "Hipólito Yrigoyen 71, Paraná",
+  "whatsapp": "5493433102222",
+  "telefono": "0343 310-2222",
+  "web": "vinodelacava.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Antares Vinoteca",
+  "ubicacion": "Paraná, Paraná",
+  "whatsapp": "5493435216555",
+  "telefono": "0343 521-6555",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Barrica Vinoteca",
+  "ubicacion": "Adolfo Alsina 760, Paraná",
+  "whatsapp": "5493435095610",
+  "telefono": "0343 509-5610",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca De Camino",
+  "ubicacion": "Leandro N. Alem, Paraná",
+  "instagram": "@vinoteca.decamino",
+  "seguidores": 397,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Sentidos Vinos y Más",
+  "ubicacion": "Roberto Satler 1669, Paraná",
+  "instagram": "@sentidos.winestore",
+  "seguidores": 841,
+  "whatsapp": "5493434507196",
+  "telefono": "0343 450-7196",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Entre Ríos",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Finca",
+  "ubicacion": "Malvinas 220, Paraná",
+  "telefono": "0343 463-6861",
+  "web": "lafincaonline.com.ar",
+  "tieneWeb": true
+ }
+]

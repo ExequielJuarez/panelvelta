@@ -1,0 +1,68 @@
+[
+ {
+  "provincia": "Jujuy",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Rayuela",
+  "ubicacion": "Gral. Belgrano 636, San Salvador de Jujuy",
+  "whatsapp": "5493885215192",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Horizonte",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@libreriahorizonte_",
+  "seguidores": 3457,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Librería",
+  "nombreLocal": "Librería El Campeón",
+  "ubicacion": "Gral. Güemes 901, San Salvador de Jujuy",
+  "instagram": "@libreriaelcampeon",
+  "seguidores": 7926,
+  "whatsapp": "543884640742",
+  "telefono": "0388 423-1163",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Popurrí",
+  "ubicacion": "Juana Manuela Gorriti 681, San Salvador de Jujuy",
+  "instagram": "@libreria_popurri",
+  "seguidores": 74300,
+  "whatsapp": "5493884557738",
+  "web": "https://libreriapopurri.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Magisterio",
+  "ubicacion": "San Salvador de Jujuy",
+  "instagram": "@libreriamagisterio",
+  "seguidores": 532,
+  "whatsapp": "5493884478669",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Atlas",
+  "ubicacion": "Alem, San Salvador de Jujuy",
+  "instagram": "@libreriaatlas",
+  "seguidores": 7350,
+  "web": "https://www.libreriaatlas.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Librería",
+  "nombreLocal": "Librería El Salvador",
+  "ubicacion": "Las Vicuñas 179, San Salvador de Jujuy",
+  "tieneWeb": false
+ }
+]

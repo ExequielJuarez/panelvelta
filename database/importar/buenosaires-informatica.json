@@ -1,0 +1,245 @@
+[
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Digital Market",
+  "ubicacion": "Av. 72 1464, La Plata",
+  "whatsapp": "5492215079662",
+  "telefono": "0221 507-9662",
+  "web": "digitalmarket.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "IDM Informática",
+  "ubicacion": "C. 30 506, La Plata",
+  "whatsapp": "5492216555279",
+  "telefono": "0221 655-5279",
+  "web": "idminformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "PCStore Computación",
+  "ubicacion": "C. 46 683, La Plata",
+  "whatsapp": "5491167298027",
+  "telefono": "0116 729-8027",
+  "web": "pcstorecomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "RES Informática",
+  "ubicacion": "C. 529 3603, La Plata",
+  "whatsapp": "5492213584400",
+  "telefono": "0221 358-4400",
+  "web": "resinformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "I-Computación",
+  "ubicacion": "Diag. 80 752, La Plata",
+  "telefono": "0221 477-2501",
+  "web": "icomputacion.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Otecno Informática",
+  "ubicacion": "C. 43 872, La Plata",
+  "whatsapp": "5492216956680",
+  "telefono": "0221 695-6680",
+  "web": "otecno.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "The Way Computación",
+  "ubicacion": "Av. 7 1101, La Plata",
+  "telefono": "0221 497-4399",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Silicon Informática",
+  "ubicacion": "C. 48 971, La Plata",
+  "instagram": "@silicon.informatica",
+  "seguidores": 3144,
+  "whatsapp": "5492216067454",
+  "telefono": "0221 606-7454",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "La Plata Computación",
+  "ubicacion": "Av. 60 1362, La Plata",
+  "whatsapp": "5492213534713",
+  "telefono": "0221 353-4713",
+  "web": "laplatacomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "CompuDoce",
+  "ubicacion": "C. 12 esq. 60, La Plata",
+  "whatsapp": "5492216370935",
+  "telefono": "0221 637-0935",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Tecno Gamer",
+  "ubicacion": "Diag. 80 695, La Plata",
+  "whatsapp": "5492216567121",
+  "telefono": "0221 656-7121",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Repara tu PC",
+  "ubicacion": "Calle 55, La Plata",
+  "whatsapp": "5492213081985",
+  "telefono": "0221 308-1985",
+  "web": "reparatupc.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "IMEI Computación",
+  "ubicacion": "Av. 13 18, La Plata",
+  "whatsapp": "5492215590622",
+  "telefono": "0221 559-0622",
+  "web": "imeicomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "SPE La Plata Computación",
+  "ubicacion": "C. 26 1850, La Plata",
+  "telefono": "0221 400-3315",
+  "web": "spelaplata.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Athari Digital",
+  "ubicacion": "C. 12 1489, La Plata",
+  "instagram": "@atharidigitallaplata",
+  "seguidores": 7084,
+  "whatsapp": "5492216404897",
+  "telefono": "0221 640-4897",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Info-Indexarte Informática",
+  "ubicacion": "Av. 60 440, La Plata",
+  "whatsapp": "5492215388051",
+  "telefono": "0221 538-8051",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "La Plata Cells",
+  "ubicacion": "Calle 13 723, La Plata",
+  "whatsapp": "5492216963649",
+  "telefono": "0221 696-3649",
+  "web": "laplatacells.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Cell Play",
+  "ubicacion": "Diag. 74 1385, La Plata",
+  "telefono": "0221 482-9502",
+  "web": "cellplay.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "SZ Miners",
+  "ubicacion": "Calle 13 99, La Plata",
+  "instagram": "@szminers",
+  "seguidores": 802,
+  "whatsapp": "5492215071994",
+  "telefono": "0221 507-1994",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "The Site",
+  "ubicacion": "C. 11 78, La Plata",
+  "telefono": "0221 423-3071",
+  "web": "thesite.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Inext Distribuidor Informático",
+  "ubicacion": "Calle 12 y Av. 51, La Plata",
+  "whatsapp": "5492213634352",
+  "telefono": "0221 363-4352",
+  "web": "inext.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Alayian Hnos.",
+  "ubicacion": "C. 12 1470, La Plata",
+  "whatsapp": "5492212337092",
+  "telefono": "0221 233-7092",
+  "web": "alayian.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Megadat Informática",
+  "ubicacion": "Calle 63 1563, La Plata",
+  "whatsapp": "5492213143794",
+  "telefono": "0221 314-3794",
+  "web": "megadat.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Tienda Capital",
+  "ubicacion": "Calle 44 1760, La Plata",
+  "whatsapp": "5492213996326",
+  "telefono": "0221 399-6326",
+  "web": "tiendacapital.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Informática",
+  "nombreLocal": "Intergames",
+  "ubicacion": "La Plata",
+  "whatsapp": "5492215120608",
+  "telefono": "0221 512-0608",
+  "tieneWeb": false
+ }
+]

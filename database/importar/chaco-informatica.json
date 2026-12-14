@@ -1,0 +1,286 @@
+[
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "RyR Computación",
+  "ubicacion": "Santiago del Estero 414, Resistencia, Chaco",
+  "instagram": "@ryr_computacion",
+  "seguidores": 29200,
+  "whatsapp": "5493625536555",
+  "telefono": "0362 553-6555",
+  "web": "ryrcomputacion.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Bios Informática",
+  "ubicacion": "Av. Belgrano 598, Resistencia, Chaco",
+  "whatsapp": "5493625435485",
+  "telefono": "0362 543-5485",
+  "web": "biosonline.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Arwan",
+  "ubicacion": "Av. San Martín 83, Resistencia, Chaco",
+  "instagram": "@arwancomputacion",
+  "seguidores": 4492,
+  "telefono": "0362 441-1605",
+  "web": "arwan.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Computar SRL",
+  "ubicacion": "Ameghino 85, Resistencia, Chaco",
+  "instagram": "@computarsrl",
+  "seguidores": 4920,
+  "telefono": "0362 443-1002",
+  "web": "computarsrl.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Veltron",
+  "ubicacion": "Santiago del Estero 326, Resistencia, Chaco",
+  "instagram": "@veltron.ar",
+  "seguidores": 40100,
+  "telefono": "0362 454-2772",
+  "web": "veltronstore.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Techfield Computación",
+  "ubicacion": "Arbo y Blanco 168, Resistencia, Chaco",
+  "instagram": "@techfieldrcia",
+  "seguidores": 534,
+  "whatsapp": "5493625221679",
+  "telefono": "0362 522-1679",
+  "web": "techfield.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Electrónica del Nordeste",
+  "ubicacion": "Av. Italia 16, Resistencia, Chaco",
+  "whatsapp": "5493624986531",
+  "telefono": "0362 498-6531",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Megatech",
+  "ubicacion": "Av. 9 de Julio 231, Resistencia, Chaco",
+  "instagram": "@megatechinfo",
+  "seguidores": 3975,
+  "whatsapp": "5493625426375",
+  "telefono": "0362 542-6375",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Chaco Insumos",
+  "ubicacion": "Juan B. Justo 509, Resistencia, Chaco",
+  "instagram": "@insumoschaco",
+  "seguidores": 582,
+  "telefono": "0362 433-0542",
+  "web": "chacoinsumos.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "ID Informática y Games",
+  "ubicacion": "Av. Marconi 1902, Resistencia, Chaco",
+  "telefono": "0362 465-9240",
+  "web": "idinformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "MAG Tecnología",
+  "ubicacion": "Arturo Illia 314, Resistencia, Chaco",
+  "instagram": "@mag.tecno",
+  "seguidores": 5738,
+  "whatsapp": "5493624560351",
+  "telefono": "0362 456-0351",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Servicios de Computación",
+  "ubicacion": "Av. Laprida 1235, Resistencia, Chaco",
+  "telefono": "0362 462-6910",
+  "web": "servicioscomputacion.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Unicom",
+  "ubicacion": "Av. 25 de Mayo 378, Resistencia, Chaco",
+  "telefono": "0362 431-7142",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Nodos Informática",
+  "ubicacion": "Santa Fe 274, Resistencia, Chaco",
+  "telefono": "0362 493-9610",
+  "web": "nodosinformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Stiac Informática",
+  "ubicacion": "Juan D. Perón 461, Resistencia, Chaco",
+  "instagram": "@stiacinformatica",
+  "seguidores": 611,
+  "whatsapp": "5493625430664",
+  "telefono": "0362 543-0664",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Luis A. Cuadrado",
+  "ubicacion": "Juan D. Perón 445, Resistencia, Chaco",
+  "instagram": "@luis_a.cuadrado",
+  "seguidores": 48800,
+  "whatsapp": "5493794271970",
+  "telefono": "0362 443-2600",
+  "web": "luisacuadrado.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Xpertum Computación",
+  "ubicacion": "Córdoba 780, Resistencia, Chaco",
+  "instagram": "@xpertumok",
+  "seguidores": 39,
+  "telefono": "0362 453-3911",
+  "web": "xpertum.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "RD Informática",
+  "ubicacion": "Los Andes, Resistencia, Chaco",
+  "whatsapp": "5493625524090",
+  "telefono": "0362 552-4090",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Tecnomanía",
+  "ubicacion": "Lisandro de la Torre 215, Resistencia, Chaco",
+  "instagram": "@tecnomania_chaco",
+  "seguidores": 8384,
+  "telefono": "0362 437-0991",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Sysmaster",
+  "ubicacion": "Pilagá 2245, Resistencia, Chaco",
+  "telefono": "0362 462-3209",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "STI Chaco",
+  "ubicacion": "Resistencia, Chaco",
+  "telefono": "0362 468-6108",
+  "web": "stichaco.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Divlec",
+  "ubicacion": "Juan D. Perón 1123, Resistencia, Chaco",
+  "telefono": "0362 464-0277",
+  "web": "divlec.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Gechaco",
+  "ubicacion": "9 de Julio 1872, Resistencia, Chaco",
+  "telefono": "0362 462-4075",
+  "web": "gechaco.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Clubio",
+  "ubicacion": "Resistencia, Chaco",
+  "web": "clubio.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Soluciones Informáticas",
+  "ubicacion": "Los Hacheros 169, Resistencia, Chaco",
+  "telefono": "0362 407-0213",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Tecnoflip",
+  "ubicacion": "Av. Independencia 1937, Resistencia, Chaco",
+  "instagram": "@_tecnoflip_",
+  "seguidores": 1220,
+  "whatsapp": "5493624162494",
+  "telefono": "0362 416-2494",
+  "web": "tecnoflip.empretienda.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Users Computers",
+  "ubicacion": "Hipólito Yrigoyen, Resistencia, Chaco",
+  "telefono": "0362 444-4040",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "ECOM Chaco",
+  "ubicacion": "Roque Sáenz Peña 370, Resistencia, Chaco",
+  "telefono": "0362 441-9300",
+  "web": "ecom.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Informática",
+  "nombreLocal": "Server Informática",
+  "ubicacion": "Av. Castelli 460, Resistencia, Chaco",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,268 @@
+[
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Smarts Tienda Tecno",
+  "ubicacion": "Faustino Allende 645, Córdoba",
+  "whatsapp": "5493517403888",
+  "telefono": "0351 740-3888",
+  "web": "smarts.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Casa Tecno Argentina",
+  "ubicacion": "Ayacucho 81, Córdoba",
+  "whatsapp": "5493516842809",
+  "telefono": "0351 684-2809",
+  "web": "casatecno.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Backup Computación",
+  "ubicacion": "9 de Julio 575, Córdoba",
+  "telefono": "0351 426-4624",
+  "web": "backupcomputacion.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "RM Insumos Argentina",
+  "ubicacion": "Pje. Hilario Fernández, Córdoba",
+  "whatsapp": "5493512700375",
+  "telefono": "0351 270-0375",
+  "web": "rminsumos.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Compu Córdoba Computación",
+  "ubicacion": "Blvd. Illia, Córdoba",
+  "telefono": "0351 421-8377",
+  "web": "compucordoba.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Mundo Notebook",
+  "ubicacion": "Blvr. Chacabuco 36, Córdoba",
+  "web": "mundonotebook.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Nubanet Casa de Computación",
+  "ubicacion": "Lima 289, Córdoba",
+  "whatsapp": "5493515502121",
+  "telefono": "0351 550-2121",
+  "web": "nubanet.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Córdoba Notebooks",
+  "ubicacion": "Gral. Simón Bolívar 37, Córdoba",
+  "whatsapp": "5493517549564",
+  "telefono": "0351 754-9564",
+  "web": "cordobanotebooks.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Veronesi Tech",
+  "ubicacion": "Av. Colón 658, Córdoba",
+  "whatsapp": "5493513650296",
+  "telefono": "0351 365-0296",
+  "web": "veronesitech.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "TotalCompu",
+  "ubicacion": "San Jerónimo 270, Córdoba",
+  "telefono": "0351 425-5593",
+  "web": "totalcompu.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "JAB Computación",
+  "ubicacion": "Av. Ambrosio Olmos 759, Córdoba",
+  "whatsapp": "5493517030406",
+  "telefono": "0351 703-0406",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "MELDIM Informática",
+  "ubicacion": "Entre Ríos 2048, Córdoba",
+  "whatsapp": "5493519161636",
+  "telefono": "0351 916-1636",
+  "web": "meldim.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Siglo 21 Informática",
+  "ubicacion": "25 de Mayo 75, Córdoba",
+  "telefono": "0351 426-4924",
+  "web": "siglo21informatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Cyber Fox Esports",
+  "ubicacion": "Av. Colón 251, Córdoba",
+  "whatsapp": "5493512434240",
+  "telefono": "0351 243-4240",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "PRO Notebooks",
+  "ubicacion": "Av. Maipú 147, Córdoba",
+  "whatsapp": "5493516378299",
+  "telefono": "0351 637-8299",
+  "web": "pronotebooks.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Mass Computación",
+  "ubicacion": "Av. Duarte Quirós 1182, Córdoba",
+  "telefono": "0351 425-7592",
+  "web": "masscomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Del Moral Informática",
+  "ubicacion": "José Antonio de Sucre, Córdoba",
+  "whatsapp": "5493513228665",
+  "telefono": "0351 322-8665",
+  "web": "delmoralinformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "JF Computación",
+  "ubicacion": "Av. Las Malvinas 1571, Córdoba",
+  "whatsapp": "5493513000157",
+  "telefono": "0351 300-0157",
+  "web": "jfcomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Métodos Informática",
+  "ubicacion": "Av. Pueyrredón, Córdoba",
+  "telefono": "0351 487-0004",
+  "web": "metodosinformatica.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Full Technology",
+  "ubicacion": "Obispo Trejo 307, Córdoba",
+  "whatsapp": "5493513191802",
+  "telefono": "0351 319-1802",
+  "web": "fulltechnology.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Vortex Computación",
+  "ubicacion": "Maestro Vidal 925, Córdoba",
+  "whatsapp": "5493518169018",
+  "telefono": "0351 816-9018",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "TecnoApp",
+  "ubicacion": "Sarmiento, Córdoba",
+  "whatsapp": "5493512563499",
+  "telefono": "0351 256-3499",
+  "web": "tecnoapp.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Gorila Games",
+  "ubicacion": "Félix Frías 1450, Córdoba",
+  "whatsapp": "5493512276647",
+  "telefono": "0351 227-6647",
+  "web": "gorilagames.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "PC FOX",
+  "ubicacion": "9 de Julio 515, Córdoba",
+  "whatsapp": "5493517586684",
+  "telefono": "0351 758-6684",
+  "web": "pcfoxcba.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "La Cañada Computación",
+  "ubicacion": "Caseros 394, Córdoba",
+  "whatsapp": "5493513127796",
+  "telefono": "0351 312-7796",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Soluciones Tecnológicas Córdoba",
+  "ubicacion": "Miguel Calixto del Corro, Córdoba",
+  "whatsapp": "5493515060559",
+  "telefono": "0351 506-0559",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Celulares y Computación",
+  "ubicacion": "Independencia 225, Córdoba",
+  "whatsapp": "5493518155285",
+  "telefono": "0351 815-5285",
+  "web": "celularesycomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Informática",
+  "nombreLocal": "Casa Schettini",
+  "ubicacion": "Av. Figueroa Alcorta, Córdoba",
+  "telefono": "0351 425-7298",
+  "web": "casaschettini-shop.com",
+  "tieneWeb": true
+ }
+]

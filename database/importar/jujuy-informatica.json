@@ -1,0 +1,136 @@
+[
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Ova Informática",
+  "ubicacion": "B° Chijra, San Salvador de Jujuy",
+  "instagram": "@ovainformatica",
+  "seguidores": 7206,
+  "whatsapp": "5493884638369",
+  "web": "https://ovainformatica.com/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Nova Informática S.A.",
+  "ubicacion": "Av. Senador Pérez 574, San Salvador de Jujuy",
+  "instagram": "@novainformaticastore",
+  "seguidores": 4927,
+  "whatsapp": "5493884296286",
+  "telefono": "0388 422-9111",
+  "web": "https://novainfo.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Me Gusta Tecno",
+  "ubicacion": "Independencia 808, San Salvador de Jujuy",
+  "instagram": "@megustatecno",
+  "seguidores": 405,
+  "whatsapp": "5493884707658",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "MEBAC Jujuy",
+  "ubicacion": "Gral. San Martín 283, San Salvador de Jujuy",
+  "instagram": "@mebacjujuy",
+  "seguidores": 6243,
+  "whatsapp": "5493885879174",
+  "telefono": "0388 424-2705",
+  "web": "https://mebac.com.ar/jujuy/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Whatshopp Informática y Celulares",
+  "ubicacion": "Av. José de la Iglesia 1048, San Salvador de Jujuy",
+  "instagram": "@whatshoppinfycelulares",
+  "seguidores": 825,
+  "whatsapp": "5493885163564",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "INI Computación",
+  "ubicacion": "Gral. San Martín 908, San Salvador de Jujuy",
+  "instagram": "@inicomputacionjujuy21",
+  "seguidores": 267,
+  "whatsapp": "5493883463180",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Informática NOA",
+  "ubicacion": "Palma Sola 1278, San Salvador de Jujuy",
+  "whatsapp": "5493885214566",
+  "web": "https://informaticanoa.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "C&C Informática",
+  "ubicacion": "Gral. Necochea 497, San Salvador de Jujuy",
+  "telefono": "0388 422-7128",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Sitec Informática",
+  "ubicacion": "Av. J. D. Iglesia 2014, San Salvador de Jujuy",
+  "whatsapp": "5493884373137",
+  "web": "https://sitecinformatica.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Sicom Tecnología",
+  "ubicacion": "Gral. Alvear 854, San Salvador de Jujuy",
+  "instagram": "@sicomtecnologia",
+  "seguidores": 130,
+  "telefono": "0388 422-5999",
+  "web": "https://gruposicom.com.ar/",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "TecnoSofts",
+  "ubicacion": "Ituzaingó 480, San Salvador de Jujuy",
+  "whatsapp": "5493885188072",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Simecom SRL",
+  "ubicacion": "Gral. Güemes 1057, San Salvador de Jujuy",
+  "telefono": "0388 423-4700",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "LyComTech",
+  "ubicacion": "Av. El Éxodo 202, San Salvador de Jujuy",
+  "telefono": "0388 422-9535",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Jujuy",
+  "rubro": "Informática",
+  "nombreLocal": "Fix Computación",
+  "ubicacion": "San Salvador de Jujuy",
+  "telefono": "0388 426-2722",
+  "tieneWeb": false
+ }
+]

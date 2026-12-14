@@ -1,0 +1,144 @@
+[
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Miro Art de Peluquería",
+  "ubicacion": "Calle 54 y 31, La Plata",
+  "telefono": "0221 457-5637",
+  "web": "artpeluqueria54y31.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Difubell",
+  "ubicacion": "C. 68 402, La Plata",
+  "telefono": "0221 483-6868",
+  "web": "difubell.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "CH Insumos",
+  "ubicacion": "La Plata",
+  "instagram": "@ch.insumoss",
+  "seguidores": 456,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "El Zeuz del Peinador",
+  "ubicacion": "Calle 120 2170, La Plata",
+  "whatsapp": "5492215691470",
+  "telefono": "0221 569-1470",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "La Casa del Barbero",
+  "ubicacion": "C. 75 535, La Plata",
+  "whatsapp": "5492215471590",
+  "telefono": "0221 547-1590",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Mundo Nails Insumos",
+  "ubicacion": "C. 54 619, La Plata",
+  "whatsapp": "5492216400263",
+  "telefono": "0221 640-0263",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Las Margaritas",
+  "ubicacion": "C. 58 838, La Plata",
+  "whatsapp": "5492216068422",
+  "telefono": "0221 606-8422",
+  "web": "lasmargaritas.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Tienda de Skincare Cossmika",
+  "ubicacion": "C. 37 1657, La Plata",
+  "whatsapp": "5492213529511",
+  "telefono": "0221 352-9511",
+  "web": "cossmikacosmiatra.mitiendanube.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Cloe Cosmética",
+  "ubicacion": "C. 9 180, La Plata",
+  "whatsapp": "5492212223861",
+  "telefono": "0221 222-3861",
+  "web": "cloecosmetica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Idraet Professional Beauty La Plata",
+  "ubicacion": "C. 9 827, La Plata",
+  "whatsapp": "5492213036541",
+  "telefono": "0221 303-6541",
+  "web": "laplata.idraetbeautyshop.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Halcon Supplies",
+  "ubicacion": "Galería Sagitario, La Plata",
+  "whatsapp": "5492214386451",
+  "telefono": "0221 438-6451",
+  "web": "halconsupplies.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Insumos Black",
+  "ubicacion": "C. 3 737, La Plata",
+  "telefono": "0221 400-3563",
+  "web": "insumosblack2020.empretienda.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Perfumería Cristal",
+  "ubicacion": "Diag. 73 2687, La Plata",
+  "whatsapp": "5492213522086",
+  "telefono": "0221 352-2086",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Centro SBZ La Plata",
+  "ubicacion": "C. 3 732, La Plata",
+  "whatsapp": "5492216235949",
+  "telefono": "0221 623-5949",
+  "web": "centrosbz.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Buenos Aires",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Artículos de Peluquería D61",
+  "ubicacion": "Av. 137 1617, La Plata",
+  "whatsapp": "5492215794232",
+  "telefono": "0221 579-4232",
+  "web": "distribuidora61ok.com.ar",
+  "tieneWeb": true
+ }
+]

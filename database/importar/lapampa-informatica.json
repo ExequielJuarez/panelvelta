@@ -1,0 +1,215 @@
+[
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Best Informática",
+  "ubicacion": "Bartolomé Mitre 243, Santa Rosa",
+  "telefono": "02954 43-9800",
+  "web": "bestinformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Compu Pampa",
+  "ubicacion": "Av. España 161, Santa Rosa",
+  "whatsapp": "5492954563434",
+  "telefono": "02954 56-3434",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Santa Rosa Gaming",
+  "ubicacion": "Av. Pedro Luro 635, Santa Rosa",
+  "whatsapp": "5492954217044",
+  "telefono": "02954 21-7044",
+  "web": "santarosagaming.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "RAM Informática",
+  "ubicacion": "Lebenson 3980, Santa Rosa",
+  "whatsapp": "5492954227622",
+  "telefono": "02954 22-7622",
+  "web": "raminformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "PC Patagonia",
+  "ubicacion": "Av. Ameghino 761, Santa Rosa",
+  "whatsapp": "5492954822960",
+  "telefono": "02954 82-2960",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "PXL",
+  "ubicacion": "Leandro N. Alem 73, Santa Rosa",
+  "whatsapp": "5492954373062",
+  "telefono": "02954 37-3062",
+  "web": "pxl.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Compubyte",
+  "ubicacion": "Leandro N. Alem 327, Santa Rosa",
+  "instagram": "@compubyte_",
+  "seguidores": 3573,
+  "whatsapp": "5492954647029",
+  "telefono": "02954 64-7029",
+  "web": "linktr.ee/compubyte_",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Fly Computers",
+  "ubicacion": "Entre Ríos 47, Santa Rosa",
+  "telefono": "02954 41-4496",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Mas Tecno",
+  "ubicacion": "Av. San Martín 332, Santa Rosa",
+  "whatsapp": "5492954561048",
+  "telefono": "02954 56-1048",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Compumax New",
+  "ubicacion": "Neuquén 72, Santa Rosa",
+  "telefono": "02954 41-0629",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Rivera Computadoras",
+  "ubicacion": "Cnel. Gil 165, Santa Rosa",
+  "whatsapp": "5492954804203",
+  "telefono": "02954 80-4203",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "GMG Informática",
+  "ubicacion": "José Ingenieros 1213, Santa Rosa",
+  "whatsapp": "5492954519281",
+  "telefono": "02954 51-9281",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Génesis Tecno",
+  "ubicacion": "Alvear 288, Santa Rosa",
+  "instagram": "@genesistecno",
+  "seguidores": 5583,
+  "whatsapp": "5492954555062",
+  "telefono": "02954 55-5062",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "MG Sistemas",
+  "ubicacion": "Mármol 1005, Santa Rosa",
+  "whatsapp": "5492954564400",
+  "telefono": "02954 56-4400",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Printer Service",
+  "ubicacion": "Lope de Vega 464, Santa Rosa",
+  "whatsapp": "5492954529386",
+  "telefono": "02954 52-9386",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "M&P Insumos Tecnológicos",
+  "ubicacion": "Dr. Mariano Moreno 275, Santa Rosa",
+  "whatsapp": "5492954705052",
+  "telefono": "02954 70-5052",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Tecnócodys Insumos",
+  "ubicacion": "Cnel. Gil 87, Santa Rosa",
+  "whatsapp": "5492954736933",
+  "telefono": "02954 73-6933",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "PC Mundo +",
+  "ubicacion": "Catriló, Santa Rosa",
+  "telefono": "02954 41-3000",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Xiram",
+  "ubicacion": "Av. Spinetto, Santa Rosa",
+  "telefono": "02954 45-5811",
+  "web": "xiram.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "AdicTec Soluciones Tecnológicas",
+  "ubicacion": "Mármol 1299, Santa Rosa",
+  "instagram": "@somosadictec",
+  "seguidores": 1143,
+  "whatsapp": "5492954545738",
+  "telefono": "02954 54-5738",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Tecnocity",
+  "ubicacion": "Av. España 285, Santa Rosa",
+  "whatsapp": "5492954338238",
+  "telefono": "02954 33-8238",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Insert",
+  "ubicacion": "Oliver 376, Santa Rosa",
+  "web": "insert.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Pampa",
+  "rubro": "Informática",
+  "nombreLocal": "Full Tec",
+  "ubicacion": "Bartolomé Mitre 384, Santa Rosa",
+  "whatsapp": "5492954274512",
+  "telefono": "02954 27-4512",
+  "tieneWeb": false
+ }
+]

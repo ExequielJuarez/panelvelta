@@ -1,0 +1,103 @@
+[
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Hair Shop",
+  "ubicacion": "Galería Alberdi, Av. Alberdi, Resistencia, Chaco",
+  "instagram": "@hair_shop_insumos",
+  "seguidores": 15000,
+  "whatsapp": "5493625336505",
+  "telefono": "0362 533-6505",
+  "web": "catalogo.treinta.co/WebHairshop",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Juli Productos Capilares",
+  "ubicacion": "Fortín Loma Negra 2000, Resistencia, Chaco",
+  "whatsapp": "5493625194313",
+  "telefono": "0362 519-4313",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Todo para tu Pelo",
+  "ubicacion": "Julio E. Acosta 23, Resistencia, Chaco",
+  "instagram": "@todoparatupelo_resistencia",
+  "seguidores": 9097,
+  "whatsapp": "5493625212451",
+  "telefono": "0362 521-2451",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Donna Cosmética Capilar",
+  "ubicacion": "Av. Belgrano 634, Resistencia, Chaco",
+  "instagram": "@donna.cosmeticacapilar",
+  "seguidores": 10800,
+  "whatsapp": "543624374362",
+  "telefono": "0362 437-4362",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "La Estética 2000",
+  "ubicacion": "José María Paz 376, Resistencia, Chaco",
+  "whatsapp": "5493625437775",
+  "telefono": "0362 543-7775",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Roma",
+  "ubicacion": "García Merou 255, Resistencia, Chaco",
+  "telefono": "0362 400-3970",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Alma Insumos",
+  "ubicacion": "Av. Chaco 1299, Resistencia, Chaco",
+  "instagram": "@almainsumosoficial",
+  "seguidores": 10600,
+  "whatsapp": "5493625305062",
+  "telefono": "0362 530-5062",
+  "web": "almainsumos.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Professional Style",
+  "ubicacion": "Pueyrredón 480, Resistencia, Chaco",
+  "instagram": "@distribuidoraprofessionalstyle",
+  "seguidores": 17900,
+  "whatsapp": "5493625245282",
+  "telefono": "0362 524-5282",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Fanny Productos Capilares",
+  "ubicacion": "Av. Castelli 2385, Resistencia, Chaco",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Chaco",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Glows Insumos de Estética",
+  "ubicacion": "Ángel D'Ambra 36, Resistencia, Chaco",
+  "instagram": "@glows.rcia",
+  "seguidores": 1484,
+  "whatsapp": "5493624118755",
+  "telefono": "0362 430-1167",
+  "tieneWeb": false
+ }
+]

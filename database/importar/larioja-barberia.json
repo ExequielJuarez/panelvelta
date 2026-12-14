@@ -1,0 +1,85 @@
+[
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Bertoldi Perfumería Profesional",
+  "ubicacion": "San Martín 150, La Rioja",
+  "telefono": "0380 433-1885",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "RenovePro",
+  "ubicacion": "España esq. Milán, La Rioja",
+  "instagram": "@renovepro",
+  "seguidores": 1788,
+  "whatsapp": "5493804852543",
+  "telefono": "0380 485-2543",
+  "web": "renovepro.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "PB Insumos de Barbería y Peluquería",
+  "ubicacion": "Av. Ramírez de Velazco, La Rioja",
+  "instagram": "@pbinsumos.lr",
+  "seguidores": 446,
+  "whatsapp": "5493804175227",
+  "telefono": "0380 417-5227",
+  "web": "pbinsumos.carrd.co",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "SH Distribuidora",
+  "ubicacion": "13 de Julio, La Rioja",
+  "instagram": "@sh.peluqueria",
+  "seguidores": 1751,
+  "telefono": "0380 455-8022",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "LR Insumos",
+  "ubicacion": "La Rioja",
+  "instagram": "@lrinsumoss",
+  "seguidores": 5812,
+  "whatsapp": "5493804137969",
+  "telefono": "0380 462-9299",
+  "web": "lrinsumos.dongestion.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "DG Distribuidora",
+  "ubicacion": "La Rioja",
+  "instagram": "@dgdistribuidoralr",
+  "seguidores": 7418,
+  "whatsapp": "5493804641320",
+  "web": "distribuidoradgonline.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Distribuidora Tonos",
+  "ubicacion": "La Rioja",
+  "instagram": "@perfumeriatonos",
+  "seguidores": 13500,
+  "web": "tonosperfumeria.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "La Rioja",
+  "rubro": "Insumos de barbería",
+  "nombreLocal": "Miguel Delgado Tendencias y Estilos",
+  "ubicacion": "Mora Blanca 29, La Rioja",
+  "telefono": "0380 495-7824",
+  "tieneWeb": false
+ }
+]

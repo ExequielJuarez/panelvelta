@@ -1,0 +1,304 @@
+[
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "CIBART Centro Integral de Bebidas",
+  "ubicacion": "Av. Juan B. Justo 5185, Córdoba",
+  "whatsapp": "5493519003437",
+  "telefono": "0351 900-3437",
+  "web": "cibart.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Planta Baja",
+  "ubicacion": "Duarte Quirós 865, Córdoba",
+  "whatsapp": "5493515485150",
+  "telefono": "0351 548-5150",
+  "web": "plantabaja.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Galo Wines",
+  "ubicacion": "Obispo Trejo 1040, Córdoba",
+  "whatsapp": "5493518596950",
+  "telefono": "0351 859-6950",
+  "web": "galowines.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Fratelli",
+  "ubicacion": "Av. Duarte Quirós 1696, Córdoba",
+  "instagram": "@fratelli.vinoteca",
+  "seguidores": 1674,
+  "whatsapp": "5493516019115",
+  "telefono": "0351 601-9115",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Dejavú",
+  "ubicacion": "Luis de Góngora 1010, Córdoba",
+  "instagram": "@dejavu.vinoteca",
+  "seguidores": 5098,
+  "whatsapp": "5493515180704",
+  "telefono": "0351 518-0704",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Los Fenicios Vinoteca",
+  "ubicacion": "Blvd. Illia, Córdoba",
+  "whatsapp": "5493513373301",
+  "telefono": "0351 337-3301",
+  "web": "losfenicios.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Don Porrón Vinoteca",
+  "ubicacion": "Blvd. Bulnes 2498, Córdoba",
+  "whatsapp": "5493512622613",
+  "telefono": "0351 262-2613",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Mix de Tintas Wine Club",
+  "ubicacion": "27 de Abril 664, Córdoba",
+  "instagram": "@mixdetintas.wines",
+  "seguidores": 6968,
+  "whatsapp": "5493513146197",
+  "telefono": "0351 314-6197",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Moscato Vinoteca",
+  "ubicacion": "Javier Lascano Colodrero, Córdoba",
+  "whatsapp": "5493513929825",
+  "telefono": "0351 392-9825",
+  "web": "moscatovinoteca.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Barracón",
+  "ubicacion": "Córdoba, Córdoba",
+  "whatsapp": "5493517713992",
+  "telefono": "0351 771-3992",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Grappa Vinos y Bebidas",
+  "ubicacion": "Juan Antonio Lavalleja, Córdoba",
+  "whatsapp": "5493512128444",
+  "telefono": "0351 212-8444",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Bodega de Crisol",
+  "ubicacion": "Córdoba, Córdoba",
+  "instagram": "@labodegatiendadevinos",
+  "seguidores": 3825,
+  "whatsapp": "5493513313685",
+  "telefono": "0351 868-2690",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Brie Delicatessen",
+  "ubicacion": "Rondeau 505, Córdoba",
+  "whatsapp": "5493517032233",
+  "telefono": "0351 703-2233",
+  "web": "linktr.ee/briedelicatessen",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Le Secret du Vin",
+  "ubicacion": "Av. Poeta Lugones, Córdoba",
+  "instagram": "@lesecretduvin",
+  "seguidores": 694,
+  "whatsapp": "5493513222753",
+  "telefono": "0351 322-2753",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Malbec Almacén de Vinos",
+  "ubicacion": "Av. Sabattini, Córdoba",
+  "whatsapp": "5493516676244",
+  "telefono": "0351 667-6244",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Don Ciriaco Vinoteca",
+  "ubicacion": "Gral. Viamonte, Córdoba",
+  "whatsapp": "5493518099572",
+  "telefono": "0351 809-9572",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinería Núñez",
+  "ubicacion": "Octavio Pinto 3288, Córdoba",
+  "telefono": "0351 481-7297",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Clin Bebidas Nueva Córdoba",
+  "ubicacion": "Obispo Salguero 655, Córdoba",
+  "instagram": "@clin.nuevacordoba",
+  "seguidores": 15500,
+  "whatsapp": "5493513610281",
+  "telefono": "0351 253-5005",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Urbano Vinoteca",
+  "ubicacion": "Av. Río Bamba 161, Córdoba",
+  "instagram": "@urbanovinoteca",
+  "seguidores": 1094,
+  "telefono": "0351 484-4615",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Oporto Bebidas y Delicatesse",
+  "ubicacion": "Blvd. San Juan 782, Córdoba",
+  "instagram": "@manudeoporto",
+  "seguidores": 5114,
+  "whatsapp": "5493516756419",
+  "telefono": "0351 675-6419",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Safra Vinos Rondeau",
+  "ubicacion": "Rondeau 675, Córdoba",
+  "whatsapp": "5493518507343",
+  "telefono": "0351 850-7343",
+  "web": "safravinos.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Ocho Cuartos Bebidas",
+  "ubicacion": "Santa Fe, Córdoba",
+  "whatsapp": "5493513558133",
+  "telefono": "0351 355-8133",
+  "web": "ochocuartosbebidas.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Syrah",
+  "ubicacion": "Av. Fuerza Aérea, Córdoba",
+  "instagram": "@vinotecasyrah",
+  "seguidores": 1338,
+  "whatsapp": "5493515229794",
+  "telefono": "0351 522-9794",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Imperio Vinoteca",
+  "ubicacion": "Av. Armada Argentina, Córdoba",
+  "instagram": "@imperio.vinoteca",
+  "seguidores": 4762,
+  "whatsapp": "5493513300169",
+  "telefono": "0351 330-0169",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Rincón de Vinos",
+  "ubicacion": "Campillo 541, Córdoba",
+  "whatsapp": "5493517329809",
+  "telefono": "0351 732-9809",
+  "web": "rincondevinos.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Wine Way Vinoteca",
+  "ubicacion": "Córdoba, Córdoba",
+  "instagram": "@winewaycordoba",
+  "seguidores": 601,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Cava del Boulevard",
+  "ubicacion": "Blvd. San Juan 316, Córdoba",
+  "instagram": "@lacavadelboulevard",
+  "seguidores": 4597,
+  "whatsapp": "5493513227868",
+  "telefono": "0351 322-7868",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Copa V Almacén de Bebidas",
+  "ubicacion": "Av. Armada Argentina, Córdoba",
+  "whatsapp": "5493516439763",
+  "telefono": "0351 643-9763",
+  "web": "pedix.app/copav-bebidas",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca Macana",
+  "ubicacion": "Montevideo 20, Córdoba",
+  "whatsapp": "5493518088680",
+  "telefono": "0351 808-8680",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Córdoba",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinatería Wine Bar",
+  "ubicacion": "Dr. T. Achával Rodríguez, Córdoba",
+  "instagram": "@vinateriawinebar",
+  "seguidores": 10400,
+  "whatsapp": "5493512089139",
+  "web": "vinateriabar.com",
+  "tieneWeb": true
+ }
+]

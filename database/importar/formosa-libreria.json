@@ -1,0 +1,308 @@
+[
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Capítulo Librería",
+  "ubicacion": "Av. 25 de Mayo 799, Formosa",
+  "instagram": "@capituloformosa",
+  "seguidores": 11000,
+  "whatsapp": "5493704989428",
+  "telefono": "0370 484-3911",
+  "web": "capituloformosa.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Casa Mía",
+  "ubicacion": "Av. 25 de Mayo 345, Formosa",
+  "telefono": "0370 426-9026",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Luis Gayozo S.R.L.",
+  "ubicacion": "Brandsen 1936, Formosa",
+  "instagram": "@luis_gayozo",
+  "seguidores": 238,
+  "telefono": "0370 442-8407",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librepapel",
+  "ubicacion": "Paraguay 399, Formosa",
+  "instagram": "@librepapel.libreria",
+  "seguidores": 229,
+  "whatsapp": "5493704387176",
+  "telefono": "0370 438-7176",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Marly",
+  "ubicacion": "Rivadavia 665, Formosa",
+  "instagram": "@libreria_marly",
+  "seguidores": 1181,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "El Rincón del Estudiante",
+  "ubicacion": "Av. Dr. Luis Gutnisky, Formosa",
+  "instagram": "@elrincondelestudiante_2024",
+  "seguidores": 2709,
+  "whatsapp": "5493705055181",
+  "telefono": "0370 505-5181",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Marine",
+  "ubicacion": "Formosa",
+  "telefono": "0370 427-0130",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Novedades Total",
+  "ubicacion": "Formosa",
+  "telefono": "0370 486-8960",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Picasso",
+  "ubicacion": "Maipú 342, Formosa",
+  "instagram": "@libreria_picasso",
+  "seguidores": 1162,
+  "whatsapp": "5493704391400",
+  "telefono": "0370 439-1400",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "L&A Librería",
+  "ubicacion": "Obispo Scozzina 239, Formosa",
+  "telefono": "0370 420-6324",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Eureka",
+  "ubicacion": "Av. Néstor Kirchner 4665, Formosa",
+  "instagram": "@eurekalibreria",
+  "seguidores": 3531,
+  "whatsapp": "5493704599101",
+  "telefono": "0370 459-9101",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Tuti Fruti Librería",
+  "ubicacion": "Salta, Formosa",
+  "telefono": "0370 438-2091",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Rincón del Arandú",
+  "ubicacion": "O'Higgins 665, Formosa",
+  "instagram": "@rincondelarandu",
+  "seguidores": 136,
+  "telefono": "0370 470-9585",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Mr. Magoo",
+  "ubicacion": "Fotheringham 1200, Formosa",
+  "instagram": "@mr.magoolibreria",
+  "seguidores": 781,
+  "whatsapp": "5493704309089",
+  "telefono": "0370 430-9089",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Pixelez Librería",
+  "ubicacion": "Trinidad González 1129, Formosa",
+  "instagram": "@pixelezlibreria",
+  "seguidores": 2479,
+  "whatsapp": "5493705054472",
+  "telefono": "0370 505-4472",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Masterbook Librería",
+  "ubicacion": "Av. Dr. Luis Gutnisky 3636, Formosa",
+  "instagram": "@masterbook.libreria",
+  "seguidores": 302,
+  "telefono": "0370 471-0027",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Marijor",
+  "ubicacion": "Belgrano 658, Formosa",
+  "instagram": "@libreria.marijor",
+  "seguidores": 6891,
+  "telefono": "0370 438-0938",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería La Cumbre",
+  "ubicacion": "B° Eva Perón, Formosa",
+  "telefono": "0370 447-6647",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Maivag Librería",
+  "ubicacion": "Av. Néstor Kirchner 3159, Formosa",
+  "telefono": "0370 499-1261",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería MYC",
+  "ubicacion": "Arenales 3740, Formosa",
+  "telefono": "0370 455-4840",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Aby",
+  "ubicacion": "Av. Italia 2916, Formosa",
+  "whatsapp": "5493705138099",
+  "telefono": "0370 513-8099",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Letras Sueltas",
+  "ubicacion": "República de Francia 2499, Formosa",
+  "instagram": "@letrassueltas69",
+  "seguidores": 172,
+  "telefono": "0370 495-2478",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Ana-Fer",
+  "ubicacion": "Av. González Lelong 1370, Formosa",
+  "instagram": "@anafer2501",
+  "seguidores": 171,
+  "whatsapp": "5493705200305",
+  "telefono": "0370 520-0305",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Tala",
+  "ubicacion": "Formosa",
+  "instagram": "@tala202588",
+  "seguidores": 86,
+  "telefono": "0370 476-5286",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Sueños de Colores",
+  "ubicacion": "Av. González Lelong, Formosa",
+  "telefono": "0370 454-7184",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Divino Niño Jesús",
+  "ubicacion": "Av. Italia 2007, Formosa",
+  "telefono": "0370 424-8566",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Zenoba Librería",
+  "ubicacion": "Juan José Silva 5150, Formosa",
+  "telefono": "0370 440-7321",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "RyR Librería",
+  "ubicacion": "Hipólito M. Rojas, Formosa",
+  "telefono": "0370 468-7850",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería Tío Ariel",
+  "ubicacion": "Brandsen 849, Formosa",
+  "telefono": "0370 469-6298",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Libros para Crecer",
+  "ubicacion": "San Martín 1020, Formosa",
+  "instagram": "@librosparacrecer_",
+  "seguidores": 11600,
+  "telefono": "0370 401-7018",
+  "web": "librosparacrecer.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería La Pluma",
+  "ubicacion": "B° 7 de Noviembre, Formosa",
+  "telefono": "0370 405-9648",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Librería El Estudiante",
+  "ubicacion": "Pringles 1686, Formosa",
+  "telefono": "0370 468-2805",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Formosa",
+  "rubro": "Librería",
+  "nombreLocal": "Editorial Librería Gualamba",
+  "ubicacion": "Belgrano 777, Formosa",
+  "telefono": "0370 442-7734",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,93 @@
+[
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "Compu Doctor",
+  "ubicacion": "Pasaje Las Rejas, San Fernando del Valle de Catamarca",
+  "instagram": "@compu_doctor",
+  "seguidores": 674,
+  "whatsapp": "5493834526837",
+  "telefono": "0383 452-6837",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "Vinderman Tecnología Informática",
+  "ubicacion": "República 845, San Fernando del Valle de Catamarca",
+  "instagram": "@vindermantecno",
+  "seguidores": 254,
+  "telefono": "0383 454-1222",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "ENTER Soluciones Informáticas",
+  "ubicacion": "Mariano Moreno Nte. 531, San Fernando del Valle de Catamarca",
+  "instagram": "@enter_soluciones",
+  "seguidores": 1379,
+  "whatsapp": "5493834354522",
+  "telefono": "0383 435-4522",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "NoaWeb",
+  "ubicacion": "Rivadavia 856, Galería Libertad, San Fernando del Valle de Catamarca",
+  "instagram": "@noa_web",
+  "seguidores": 7703,
+  "telefono": "0383 485-3653",
+  "web": "noaweb.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "EM Informática",
+  "ubicacion": "B° Montecristo Mz 91, San Fernando del Valle de Catamarca",
+  "telefono": "0383 434-6047",
+  "web": "em-informatica.odoo.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "Compuservice",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "telefono": "0383 402-8018",
+  "web": "compuservice.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "PC Catamarca",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@pccatamarca",
+  "seguidores": 1633,
+  "telefono": "0383 426-6363",
+  "web": "catalogo.treinta.co/pccatamarca-tienda",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "365 Computación",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@365.computacion",
+  "seguidores": 74,
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Catamarca",
+  "rubro": "Informática",
+  "nombreLocal": "Byron Gaming Informática",
+  "ubicacion": "San Fernando del Valle de Catamarca",
+  "instagram": "@byrongaminginformatica",
+  "seguidores": 568,
+  "whatsapp": "543834395903",
+  "tieneWeb": false
+ }
+]

@@ -1,0 +1,214 @@
+[
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Maxx Informática",
+  "ubicacion": "Gral. Conrado Villegas, Neuquén",
+  "whatsapp": "5492995248929",
+  "telefono": "0299 524-8929",
+  "web": "maxxinformatica.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Compurey Computación",
+  "ubicacion": "Rivadavia 286, Neuquén",
+  "telefono": "0299 447-3630",
+  "web": "compurey.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Notebooks Neuquén",
+  "ubicacion": "Diag. 9 de Julio 98, Neuquén",
+  "whatsapp": "5492995853500",
+  "telefono": "0299 585-3500",
+  "web": "notebooksneuquen.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Estudio Uno Computación",
+  "ubicacion": "Perito Moreno 255, Neuquén",
+  "whatsapp": "5492995850700",
+  "telefono": "0299 585-0700",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Más Tecnología",
+  "ubicacion": "La Pampa 664, Neuquén",
+  "whatsapp": "5492995939678",
+  "telefono": "0299 593-9678",
+  "web": "mastecnologia.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Compuneuquén",
+  "ubicacion": "Gdor. Elordi 80, Neuquén",
+  "telefono": "0299 448-6441",
+  "web": "compuneuquen.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Solari Computación",
+  "ubicacion": "Juan B. Justo 864, Neuquén",
+  "whatsapp": "5492996308921",
+  "telefono": "0299 630-8921",
+  "web": "solaricomputacion.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Alienbox",
+  "ubicacion": "Gral. Belgrano, Neuquén",
+  "whatsapp": "5492995348254",
+  "telefono": "0299 534-8254",
+  "web": "alienbox.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Real Color Neuquén",
+  "ubicacion": "Gral. Belgrano, Neuquén",
+  "telefono": "0299 442-0523",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "iTec Mayorista de Tecnología",
+  "ubicacion": "Juan Julián Lastra 152, Neuquén",
+  "whatsapp": "5492995520652",
+  "telefono": "0299 552-0652",
+  "web": "ingenieriaitec.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "C.A.S Computación",
+  "ubicacion": "Juan B. Alberdi, Neuquén",
+  "telefono": "0299 408-1444",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Cartuchos",
+  "ubicacion": "Sgto. Cabral 626, Neuquén",
+  "telefono": "0299 448-2801",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Netsis Servicios Informáticos",
+  "ubicacion": "Hipólito Yrigoyen 222, Neuquén",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Electrotics",
+  "ubicacion": "Islas Malvinas 730, Neuquén",
+  "whatsapp": "5492996303086",
+  "telefono": "0299 630-3086",
+  "web": "electrotics.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Punto TECH",
+  "ubicacion": "Gral. Belgrano, Neuquén",
+  "whatsapp": "5492996831465",
+  "telefono": "0299 683-1465",
+  "web": "puntotechnqn.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Puntoexe",
+  "ubicacion": "La Rioja 307, Neuquén",
+  "instagram": "@puntoexenqn",
+  "seguidores": 1330,
+  "whatsapp": "5492995317906",
+  "telefono": "0299 531-7906",
+  "web": "linktr.ee/puntoexe",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "SIK Computación y Celulares",
+  "ubicacion": "Dr. David Abraham 1896, Neuquén",
+  "whatsapp": "5492996237270",
+  "telefono": "0299 623-7270",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Ecoprint",
+  "ubicacion": "Bouquet Roldán 70, Neuquén",
+  "whatsapp": "5492995746828",
+  "telefono": "0299 574-6828",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "La Casa del Cartucho",
+  "ubicacion": "Ministro Amancio Alcorta, Neuquén",
+  "telefono": "0299 447-0909",
+  "web": "casadelcartucho.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Sumintech Neuquén",
+  "ubicacion": "Sarmiento 1131, Neuquén",
+  "whatsapp": "5492996356102",
+  "telefono": "0299 635-6102",
+  "web": "sumintech.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "CBS Computación",
+  "ubicacion": "Gral. Belgrano, Neuquén",
+  "telefono": "0299 443-0328",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Electro-TV",
+  "ubicacion": "Teniente Ibáñez 680, Neuquén",
+  "telefono": "0299 466-4228",
+  "web": "electro-tv.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Informática",
+  "nombreLocal": "Daroprint",
+  "ubicacion": "Tierra del Fuego 207, Neuquén",
+  "telefono": "0299 442-9547",
+  "tieneWeb": false
+ }
+]

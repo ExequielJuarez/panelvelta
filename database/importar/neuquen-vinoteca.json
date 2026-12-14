@@ -1,0 +1,146 @@
+[
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Triana la Vinoteca",
+  "ubicacion": "Córdoba 370, Neuquén",
+  "whatsapp": "5492995837682",
+  "telefono": "0299 583-7682",
+  "web": "trianalavinoteca.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Portento Vinoteca",
+  "ubicacion": "Av. Argentina 810, Neuquén",
+  "instagram": "@portentoneuquen",
+  "seguidores": 9760,
+  "whatsapp": "5492995573589",
+  "telefono": "0299 557-3589",
+  "web": "linktr.ee/portentovinotecanqn",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Casa León Wines",
+  "ubicacion": "Alderete 1607, Neuquén",
+  "instagram": "@casaleon.wines",
+  "seguidores": 8125,
+  "whatsapp": "5492996059647",
+  "telefono": "0299 605-9647",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca El Lagar",
+  "ubicacion": "Ángel Edelman 35, Neuquén",
+  "whatsapp": "5492995834052",
+  "telefono": "0299 583-4052",
+  "web": "ellagarwineshop.com.ar",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinoteca La Masía",
+  "ubicacion": "Dr. Luis F. Leloir, Neuquén",
+  "whatsapp": "5492996263593",
+  "telefono": "0299 626-3593",
+  "web": "lamasiavinoteca.com",
+  "tieneWeb": true
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Quercus Almacén de Bebidas",
+  "ubicacion": "Choique, Neuquén",
+  "whatsapp": "5492995164527",
+  "telefono": "0299 516-4527",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vino a Tu Casa",
+  "ubicacion": "Santa Fe 342, Neuquén",
+  "telefono": "0299 458-4700",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "La Estación Vinoteca Boutique",
+  "ubicacion": "Collón Curá 414, Neuquén",
+  "instagram": "@laestacion.vinoteca",
+  "seguidores": 3038,
+  "whatsapp": "5492995055180",
+  "telefono": "0299 505-5180",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Almacén de Vinos Jorge Orte",
+  "ubicacion": "Gral. Belgrano, Neuquén",
+  "instagram": "@almacendevinosjorgeorte",
+  "seguidores": 489,
+  "whatsapp": "5492995047753",
+  "telefono": "0299 504-7753",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "657 Cervezas Almacén de Bebidas",
+  "ubicacion": "Las Flores 657, Neuquén",
+  "telefono": "0299 438-8267",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Vinancio Winery Lab",
+  "ubicacion": "La Rioja 1007, Neuquén",
+  "whatsapp": "5492996748881",
+  "telefono": "0299 674-8881",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Álamo Vinos y Delicatessen",
+  "ubicacion": "San Martín 978, Neuquén",
+  "whatsapp": "5492996583810",
+  "telefono": "0299 658-3810",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Qué Pinta Hoy",
+  "ubicacion": "Libertad 214, Neuquén",
+  "instagram": "@quepintahoy.nqn",
+  "seguidores": 322,
+  "whatsapp": "5492994636476",
+  "telefono": "0299 463-6476",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Bouquet de Rêves",
+  "ubicacion": "Carlos H. Rodríguez 27, Neuquén",
+  "telefono": "0299 448-8444",
+  "tieneWeb": false
+ },
+ {
+  "provincia": "Neuquén",
+  "rubro": "Vinoteca",
+  "nombreLocal": "Wenery",
+  "ubicacion": "Juan Julián Lastra 240, Neuquén",
+  "tieneWeb": false
+ }
+]
