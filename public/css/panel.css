@@ -137,28 +137,13 @@
 @media (max-width: 760px) {
   .kpis { gap: 8px; }
   .kpi { padding: 12px; }
-  .filtros__buscar { flex-wrap: wrap; padding: 8px; }
-  .filtros__buscar select { flex: 1; max-width: none; }
   .form--grilla { grid-template-columns: 1fr; }
-  .tabla thead { display: none; }
-  .tabla, .tabla tbody, .tabla tr, .tabla td { display: block; width: 100%; }
-  .tabla tr { padding: 12px 16px; border-bottom: 1px solid var(--linea); display: grid; grid-template-columns: 1fr 1fr; gap: 8px 14px; }
-  .tabla tbody tr:last-child { border-bottom: 0; }
-  .tabla td { padding: 0; border: 0; min-width: 0; }
-  .tabla td[data-t]::before { content: attr(data-t); display: block; font-size: 10.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--apagado); margin-bottom: 1px; }
-  .tabla td[data-t="Local"] { grid-column: 1 / -1; order: -2; font-size: 16px; }
-  .tabla td[data-t="Local"]::before { display: none; }
-  .tabla td[data-t="Contactado"] { grid-column: 1 / -1; padding: 10px 12px; border-radius: 10px; background: var(--fondo); }
-  .tabla td[data-t="Contactado"]::before { display: none; }
-  .fila--ok td[data-t="Contactado"] { background: var(--verde-suave); }
-  .tabla td.fila__acciones { grid-column: 1 / -1; display: flex; justify-content: flex-start; }
 }
 
 .link--tel { display: block; color: var(--tinta-2); white-space: nowrap; font-size: 13px; }
 .link--web { color: var(--acento); white-space: nowrap; }
 .sin-web { display: inline-block; padding: 3px 9px; border-radius: 999px; background: #fff3dc; color: var(--ambar); font-size: 12px; font-weight: 800; white-space: nowrap; }
 .filtros__buscar select { max-width: 200px; }
-@media (max-width: 760px) { .filtros__buscar select { flex: 1 1 40%; } .filtros__buscar input { flex: 1 1 calc(100% - 40px); } }
 
 .chips__t { align-self: center; min-width: 78px; font-size: 11.5px; font-weight: 800; letter-spacing: 0.08em; text-transform: uppercase; color: var(--apagado); }
 .chip--cat.activo { background: var(--acento); border-color: var(--acento); }
@@ -196,3 +181,99 @@
 .filtros__buscar input { flex: 1 1 200px; }
 .filtros__buscar select { font-size: 13.5px; padding: 0 6px; }
 .btn--icono { width: 40px; min-height: 40px; padding: 0; justify-content: center; }
+
+/* ── Filtros ─────────────────────────────────────────────── */
+.filtros__selects { display: contents; }
+.filtros__toggle { display: none; }
+.filtros__n { display: inline-grid; place-items: center; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 999px; background: var(--acento); color: #fff; font-size: 11px; }
+.filtros__limpiar { color: var(--apagado); }
+/* Equipo: solo con / sin web */
+.segmentos { display: inline-flex; gap: 4px; padding: 4px; border-radius: 999px; background: var(--blanco); border: 1px solid var(--linea); box-shadow: var(--sombra); justify-self: start; }
+.segmentos a { padding: 8px 16px; border-radius: 999px; font-size: 13.5px; font-weight: 700; color: var(--apagado); }
+.segmentos a.activo { background: var(--vw-azul); color: #fff; }
+
+/* WhatsApp: abre el chat directo */
+.link--wa { display: inline-flex; align-items: center; gap: 6px; }
+.ico-wa { width: 16px; height: 16px; flex: none; }
+.ico-movil, .solo-movil { display: none; }
+
+/* ── Celular ─────────────────────────────────────────────── */
+@media (max-width: 760px) {
+  .pnl-main--compacto { padding: 10px 10px 60px; gap: 10px; }
+
+  /* Buscador en una línea; los selectores se abren con "Filtros" */
+  .filtros__buscar { flex-wrap: wrap; gap: 6px; padding: 6px 6px 6px 12px; }
+  .filtros__buscar input { flex: 1 1 0; font-size: 15px; min-height: 38px; }
+  .filtros__toggle { display: inline-flex; gap: 6px; min-height: 38px; padding: 0 12px; }
+  .filtros__toggle svg { width: 16px; height: 16px; }
+  .filtros__ir { display: none; }
+  .filtros__buscar .btn--icono { width: 38px; min-height: 38px; }
+  .filtros__selects { display: none; }
+  .filtros__buscar.abierto .filtros__selects { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; width: 100%; padding: 4px 6px 4px 0; }
+  .filtros__buscar.abierto .filtros__selects select { max-width: none; width: 100%; min-height: 38px; }
+  .segmentos { justify-self: stretch; display: flex; }
+  .segmentos a { flex: 1; text-align: center; }
+
+  .provincia__cab { padding: 10px 14px; gap: 4px 10px; }
+  .provincia__cab h2 { font-size: 16px; }
+
+  /* Cada local: tarjeta compacta con lo importante arriba y los botones para contactar */
+  .tabla thead { display: none; }
+  .tabla, .tabla tbody { display: block; width: 100%; }
+  .tabla tr.fila { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 12px; padding: 12px 14px; border-bottom: 1px solid var(--linea); }
+  .tabla td { display: block; padding: 0; border: 0; min-width: 0; }
+  .tabla td.vacia, .c-nombre, .c-mail { display: none !important; }
+  .c-local { order: 1; flex: 1 1 0; }
+  .c-local .fila__local { font-size: 16px; line-height: 1.25; }
+  .c-cat { order: 2; }
+  .c-cat .etiqueta { font-size: 11px; padding: 2px 8px; }
+  .c-ubic { order: 3; flex: 1 1 100%; font-size: 13px; }
+  .c-ubic .link-mapa { display: inline-flex; gap: 4px; align-items: flex-start; text-decoration: none; color: var(--apagado); font-weight: 600; }
+  .ico-movil { display: inline-block; width: 14px; height: 14px; flex: none; margin-top: 2px; }
+  .solo-movil { display: inline; color: var(--apagado); font-size: 12.5px; }
+  /* Instagram · seguidores · web en una sola línea */
+  .c-ig { order: 4; font-size: 13.5px; }
+  .c-seg { order: 5; font-size: 13.5px; }
+  .c-web { order: 6; font-size: 13.5px; }
+  .c-wa { order: 7; }
+  .c-cont { order: 8; }
+  .c-acc { order: 9; }
+
+  /* WhatsApp y llamar como botones grandes */
+  .c-wa { flex: 1 1 100%; display: flex !important; gap: 8px; margin-top: 2px; }
+  .c-wa .link { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: 10px; font-size: 14px; font-weight: 800; text-decoration: none; white-space: nowrap; }
+  .c-wa .link--wa { background: #25d366; color: #fff; }
+  .c-wa .link--wa span::before { content: "WhatsApp "; }
+  .c-wa .link--wa span { font-size: 0; }
+  .c-wa .link--wa span::before { font-size: 14px; }
+  .c-wa .link--tel { background: var(--fondo); color: var(--tinta); border: 1px solid var(--linea); }
+  .c-wa .link--tel span::before { content: "Llamar"; font-size: 14px; }
+  .c-wa .link--tel span { font-size: 0; }
+  .c-wa .ico-wa, .c-wa .ico-movil { width: 18px; height: 18px; margin: 0; }
+
+  .c-cont { flex: 1 1 0; padding: 8px 10px; border-radius: 10px; background: var(--fondo); }
+  .fila--ok .c-cont { background: var(--verde-suave); }
+  .contacto { min-width: 0; }
+  .c-acc { display: flex !important; }
+}
+@media (max-width: 760px) {
+  .pnl-top__fila { gap: 10px; }
+  .pnl-nav a { padding: 9px 11px; }
+  .pnl-nav a:not(.activo) span { display: none; }
+}
+.pnl-nav a svg { flex: none; display: block; }
+@media (max-width: 760px) {
+  .filtros__buscar .btn--icono { order: 1; }
+  .filtros__selects { order: 2; }
+}
+@media (max-width: 760px) {
+  .pnl-nav { gap: 2px; }
+  .pnl-nav a { padding: 9px 9px; }
+  .pnl-usuario summary > svg { display: none; }
+  .pnl-usuario summary { padding: 4px; }
+}
+@media (min-width: 761px) {
+  .filtros__buscar input { flex: 1 1 150px; }
+  .filtros__buscar select { max-width: 175px; }
+}
+.filtros__ir { display: none; }

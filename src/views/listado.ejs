@@ -15,48 +15,61 @@
 %>
 
 <section class="filtros">
-  <form action="/" method="GET" class="filtros__buscar">
-    <% if (filtros.provincia) { %><input type="hidden" name="provincia" value="<%= filtros.provincia %>"><% } %>
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-    <input type="search" name="q" value="<%= filtros.q %>" placeholder="Buscar local, nombre, ubicación, Instagram…" aria-label="Buscar">
-    <select name="provincia" aria-label="Provincia" onchange="this.form.submit()">
-      <option value="">Todas las provincias</option>
-      <% provincias.forEach(p => { const c = porProvincia[p]; %>
-        <option value="<%= p %>" <%= filtros.provincia === p ? 'selected' : '' %>><%= p %><%= c ? ` (${c.total})` : '' %></option>
-      <% }) %>
-    </select>
-    <select name="estado" aria-label="Estado" onchange="this.form.submit()">
-      <option value="">Todos los estados</option>
-      <option value="pendientes" <%= filtros.estado === 'pendientes' ? 'selected' : '' %>>Sin contactar</option>
-      <option value="contactados" <%= filtros.estado === 'contactados' ? 'selected' : '' %>>Contactados</option>
-    </select>
-    <select name="rubro" aria-label="Categoría" onchange="this.form.submit()">
-      <option value="">Todas las categorías</option>
-      <% rubros.forEach(r => { %><option value="<%= r %>" <%= filtros.rubro === r ? 'selected' : '' %>><%= r %></option><% }) %>
-    </select>
-    <select name="seg" aria-label="Seguidores en Instagram" onchange="this.form.submit()">
-      <option value="">Todos los seguidores</option>
-      <% [['0-1000','Menos de 1.000'],['1000-5000','1.000 a 5.000'],['5000-10000','5.000 a 10.000'],['10000-50000','10.000 a 50.000'],['50000+','Más de 50.000']].forEach(([v, t]) => { %>
-        <option value="<%= v %>" <%= filtros.seg === v ? 'selected' : '' %>><%= t %> seguidores</option>
-      <% }) %>
-    </select>
-    <select name="orden" aria-label="Ordenar" onchange="this.form.submit()">
-      <option value="">Ordenar por nombre</option>
-      <option value="seguidores" <%= filtros.orden === 'seguidores' ? 'selected' : '' %>>Más seguidores primero</option>
-    </select>
-    <select name="web" aria-label="Página web" onchange="this.form.submit()">
-      <option value="">Con y sin web</option>
-      <option value="sin" <%= filtros.web === 'sin' ? 'selected' : '' %>>Sin web</option>
-      <option value="con" <%= filtros.web === 'con' ? 'selected' : '' %>>Con web</option>
-      <option value="revisar" <%= filtros.web === 'revisar' ? 'selected' : '' %>>Web sin revisar</option>
-    </select>
-    <button type="submit" class="btn">Buscar</button>
-    <% if (puedeCargar) { %>
+  <% if (puedeCargar) { %>
+    <% const activos = ['provincia', 'estado', 'rubro', 'seg', 'orden', 'web'].filter(k => filtros[k]).length; %>
+    <form action="/" method="GET" class="filtros__buscar" id="filtros">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+      <input type="search" name="q" value="<%= filtros.q %>" placeholder="Buscar local, ubicación, Instagram…" aria-label="Buscar">
+      <button type="button" class="btn filtros__toggle" data-filtros aria-expanded="false">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 6h16M7 12h10M10 18h4"/></svg>
+        Filtros<% if (activos) { %> <b class="filtros__n"><%= activos %></b><% } %>
+      </button>
+      <div class="filtros__selects">
+        <select name="provincia" aria-label="Provincia" onchange="this.form.submit()">
+          <option value="">Todas las provincias</option>
+          <% provincias.forEach(p => { const c = porProvincia[p]; %>
+            <option value="<%= p %>" <%= filtros.provincia === p ? 'selected' : '' %>><%= p %><%= c ? ` (${c.total})` : '' %></option>
+          <% }) %>
+        </select>
+        <select name="estado" aria-label="Estado" onchange="this.form.submit()">
+          <option value="">Todos los estados</option>
+          <option value="pendientes" <%= filtros.estado === 'pendientes' ? 'selected' : '' %>>Sin contactar</option>
+          <option value="contactados" <%= filtros.estado === 'contactados' ? 'selected' : '' %>>Contactados</option>
+        </select>
+        <select name="rubro" aria-label="Categoría" onchange="this.form.submit()">
+          <option value="">Todas las categorías</option>
+          <% rubros.forEach(r => { %><option value="<%= r %>" <%= filtros.rubro === r ? 'selected' : '' %>><%= r %></option><% }) %>
+        </select>
+        <select name="seg" aria-label="Seguidores en Instagram" onchange="this.form.submit()">
+          <option value="">Todos los seguidores</option>
+          <% [['0-1000','Menos de 1.000'],['1000-5000','1.000 a 5.000'],['5000-10000','5.000 a 10.000'],['10000-50000','10.000 a 50.000'],['50000+','Más de 50.000']].forEach(([v, t]) => { %>
+            <option value="<%= v %>" <%= filtros.seg === v ? 'selected' : '' %>><%= t %> seguidores</option>
+          <% }) %>
+        </select>
+        <select name="orden" aria-label="Ordenar" onchange="this.form.submit()">
+          <option value="">Ordenar por nombre</option>
+          <option value="seguidores" <%= filtros.orden === 'seguidores' ? 'selected' : '' %>>Más seguidores primero</option>
+        </select>
+        <select name="web" aria-label="Página web" onchange="this.form.submit()">
+          <option value="">Con y sin web</option>
+          <option value="sin" <%= filtros.web === 'sin' ? 'selected' : '' %>>Sin web</option>
+          <option value="con" <%= filtros.web === 'con' ? 'selected' : '' %>>Con web</option>
+          <option value="revisar" <%= filtros.web === 'revisar' ? 'selected' : '' %>>Web sin revisar</option>
+        </select>
+        <% if (activos || filtros.q) { %><a href="/" class="btn filtros__limpiar">Limpiar</a><% } %>
+      </div>
+      <button type="submit" class="btn filtros__ir">Buscar</button>
       <a href="/locales/nuevo<%= filtros.provincia ? '?provincia=' + encodeURIComponent(filtros.provincia) : '' %>" class="btn btn--primario btn--icono" title="Agregar local" aria-label="Agregar local">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>
       </a>
-    <% } %>
-  </form>
+    </form>
+  <% } else { %>
+    <nav class="segmentos" aria-label="Filtrar por página web">
+      <a href="/" class="<%= !filtros.web ? 'activo' : '' %>">Todos</a>
+      <a href="/?web=sin" class="<%= filtros.web === 'sin' ? 'activo' : '' %>">Sin web</a>
+      <a href="/?web=con" class="<%= filtros.web === 'con' ? 'activo' : '' %>">Con web</a>
+    </nav>
+  <% } %>
 </section>
 
 <% if (!grupos.length) { %>
@@ -98,28 +111,28 @@
           </tr>
         </thead>
         <tbody>
-          <% g.locales.forEach(l => { const ig = linkInstagram(l.instagram), wa = linkWhatsapp(l.whatsapp), mapa = linkMapa(l.ubicacion, l.provincia); %>
+          <% g.locales.forEach(l => { const ig = linkInstagram(l.instagram), wa = linkWhatsapp(l.whatsapp), mapa = linkMapa(l.ubicacion, l.provincia), w = linkWeb(l.web); %>
             <tr id="local-<%= l.id %>" class="fila <%= l.contactado ? 'fila--ok' : '' %>" data-id="<%= l.id %>">
-              <td data-t="Ubicación">
-                <% if (mapa) { %><a href="<%= mapa %>" target="_blank" rel="noopener" class="link-mapa"><%= esLink(l.ubicacion) ? 'Ver en el mapa' : l.ubicacion %></a><% } else { %><span class="nada">—</span><% } %>
+              <td data-t="Ubicación" class="c-ubic <%= mapa ? '' : 'vacia' %>">
+                <% if (mapa) { %><a href="<%= mapa %>" target="_blank" rel="noopener" class="link-mapa"><svg class="ico-movil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0112 2.5a7 7 0 017 7C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg><%= esLink(l.ubicacion) ? 'Ver en el mapa' : l.ubicacion %></a><% } else { %><span class="nada">—</span><% } %>
               </td>
-              <td data-t="Nombre"><%= l.nombre || '—' %></td>
-              <td data-t="Local"><strong class="fila__local"><%= l.nombreLocal %></strong></td>
-              <td data-t="Categoría"><% if (l.rubro) { %><span class="etiqueta"><%= l.rubro %></span><% } else { %><span class="nada">—</span><% } %></td>
-              <td data-t="Instagram"><% if (ig) { %><a href="<%= ig.url %>" target="_blank" rel="noopener" class="link link--ig"><%= ig.usuario %></a><% } else { %><span class="nada">—</span><% } %></td>
-              <td data-t="Seguidores"><% if (l.seguidores != null) { %><b class="seguidores"><%= l.seguidores.toLocaleString('es-AR') %></b><% } else { %><span class="nada">—</span><% } %></td>
-              <td data-t="WhatsApp / Tel.">
-                <% if (wa) { %><a href="<%= wa.url %>" target="_blank" rel="noopener" class="link link--wa"><%= wa.numero %></a><% } %>
-                <% if (l.telefono) { %><a href="tel:<%= l.telefono.replace(/[^\d+]/g, '') %>" class="link link--tel"><%= l.telefono %></a><% } %>
+              <td data-t="Nombre" class="c-nombre <%= l.nombre ? '' : 'vacia' %>"><%= l.nombre || '—' %></td>
+              <td data-t="Local" class="c-local"><strong class="fila__local"><%= l.nombreLocal %></strong></td>
+              <td data-t="Categoría" class="c-cat <%= l.rubro ? '' : 'vacia' %>"><% if (l.rubro) { %><span class="etiqueta"><%= l.rubro %></span><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="Instagram" class="c-ig <%= ig ? '' : 'vacia' %>"><% if (ig) { %><a href="<%= ig.url %>" target="_blank" rel="noopener" class="link link--ig"><%= ig.usuario %></a><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="Seguidores" class="c-seg <%= l.seguidores != null ? '' : 'vacia' %>"><% if (l.seguidores != null) { %><b class="seguidores"><%= l.seguidores.toLocaleString('es-AR') %></b><span class="solo-movil"> seguidores</span><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="WhatsApp / Tel." class="c-wa <%= wa || l.telefono ? '' : 'vacia' %>">
+                <% if (wa) { %><a href="<%= wa.url %>" target="_blank" rel="noopener" class="link link--wa" data-wa="<%= wa.numero %>" title="Abrir chat de WhatsApp"><svg class="ico-wa" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 00-8.6 15.1L2 22l5-1.3A10 10 0 1012 2zm0 18.2a8.2 8.2 0 01-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1112 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 01-3.3-2.9c-.3-.4.3-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 00-.7.3 3 3 0 00-.9 2.2 5.2 5.2 0 001.1 2.7 11.8 11.8 0 004.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 001.7-1.2 2.2 2.2 0 00.2-1.2c-.1-.1-.3-.2-.5-.3z"/></svg><span><%= wa.numero %></span></a><% } %>
+                <% if (l.telefono) { %><a href="tel:<%= l.telefono.replace(/[^\d+]/g, '') %>" class="link link--tel"><svg class="ico-movil" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2"/></svg><span><%= l.telefono %></span></a><% } %>
                 <% if (!wa && !l.telefono) { %><span class="nada">—</span><% } %>
               </td>
-              <td data-t="Gmail"><% if (l.email) { %><a href="mailto:<%= l.email %>" class="link link--mail"><%= l.email %></a><% } else { %><span class="nada">—</span><% } %></td>
-              <td data-t="Web">
-                <% const w = linkWeb(l.web); if (w) { %><a href="<%= w.url %>" target="_blank" rel="noopener noreferrer" class="link link--web"><%= w.texto %></a>
+              <td data-t="Gmail" class="c-mail <%= l.email ? '' : 'vacia' %>"><% if (l.email) { %><a href="mailto:<%= l.email %>" class="link link--mail"><%= l.email %></a><% } else { %><span class="nada">—</span><% } %></td>
+              <td data-t="Web" class="c-web">
+                <% if (w) { %><a href="<%= w.url %>" target="_blank" rel="noopener noreferrer" class="link link--web"><%= w.texto %></a>
                 <% } else if (l.tieneWeb === false) { %><span class="sin-web">Sin web</span>
                 <% } else { %><span class="nada">Sin revisar</span><% } %>
               </td>
-              <td data-t="Contactado">
+              <td data-t="Contactado" class="c-cont">
                 <label class="contacto">
                   <input type="checkbox" class="contacto__check" <%= l.contactado ? 'checked' : '' %> <%= puedeDesmarcar(l) ? '' : 'disabled' %> aria-label="Marcar <%= l.nombreLocal %> como contactado">
                   <span class="contacto__texto">
@@ -131,7 +144,7 @@
                   </span>
                 </label>
               </td>
-              <td class="fila__acciones">
+              <td class="fila__acciones c-acc">
                 <a href="/locales/<%= l.id %>/editar" class="icono-btn" title="Editar" aria-label="Editar <%= l.nombreLocal %>">
                   <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M4 20h4L19 9l-4-4L4 16zM13.5 6.5l4 4"/></svg>
                 </a>

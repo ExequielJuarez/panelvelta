@@ -10,11 +10,21 @@ function instagram(valor) {
   return { usuario: "@" + usuario, url: `https://instagram.com/${usuario}` };
 }
 
-// Solo los números, para wa.me
+// Número en formato internacional de WhatsApp para Argentina (549 + área + número)
+function numeroWhatsapp(valor) {
+  let n = String(valor || "").replace(/\D/g, "");
+  if (!n) return "";
+  if (n.startsWith("0")) n = n.slice(1);
+  if (n.length === 10) n = "549" + n; // 381 5555555 → 549381...
+  else if (n.length === 12 && n.startsWith("54") && !n.startsWith("549")) n = "549" + n.slice(2); // falta el 9 de celular
+  return n;
+}
+
+// Link que abre el chat directo (en la compu, panel.js lo cambia a WhatsApp Web)
 function whatsapp(valor) {
-  const numeros = String(valor || "").replace(/\D/g, "");
-  if (!numeros) return null;
-  return { numero: String(valor).trim(), url: `https://wa.me/${numeros}` };
+  const numero = numeroWhatsapp(valor);
+  if (!numero) return null;
+  return { numero, url: `https://wa.me/${numero}` };
 }
 
 // Link de Google Maps para la ubicación (si ya es un link, se usa tal cual)

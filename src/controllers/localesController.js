@@ -60,13 +60,15 @@ module.exports = {
   // Listado dividido por provincia, con filtros
   async listado(req, res) {
     const alcance = req.alcance;
-    const provincia = alcance.provincias.includes(req.query.provincia) ? req.query.provincia : "";
-    const estado = ["pendientes", "contactados"].includes(req.query.estado) ? req.query.estado : "";
-    const q = String(req.query.q || "").trim().slice(0, 80);
-    const rubro = alcance.rubros.includes(req.query.rubro) ? req.query.rubro : "";
-    const web = ["sin", "con", "revisar"].includes(req.query.web) ? req.query.web : "";
-    const seg = RANGOS_SEGUIDORES[req.query.seg] ? req.query.seg : "";
-    const orden = req.query.orden === "seguidores" ? "seguidores" : "";
+    // El equipo solo filtra por web (con / sin / todas); el resto de los filtros es para admin
+    const qy = esAdmin(req.session.usuarioLogueado) ? req.query : { web: req.query.web };
+    const provincia = alcance.provincias.includes(qy.provincia) ? qy.provincia : "";
+    const estado = ["pendientes", "contactados"].includes(qy.estado) ? qy.estado : "";
+    const q = String(qy.q || "").trim().slice(0, 80);
+    const rubro = alcance.rubros.includes(qy.rubro) ? qy.rubro : "";
+    const web = ["sin", "con", "revisar"].includes(qy.web) ? qy.web : "";
+    const seg = RANGOS_SEGUIDORES[qy.seg] ? qy.seg : "";
+    const orden = qy.orden === "seguidores" ? "seguidores" : "";
 
     const base = whereAlcance(alcance);
     const where = { ...base };

@@ -129,4 +129,21 @@
   document.addEventListener('keydown', function (e) {
     if (e.key === 'Escape') document.querySelectorAll('details.asignar[open]').forEach(function (d) { d.open = false; });
   });
+
+  // Celular: el botón "Filtros" muestra / oculta los selectores
+  var botonFiltros = document.querySelector('[data-filtros]');
+  if (botonFiltros) botonFiltros.addEventListener('click', function () {
+    var form = botonFiltros.closest('form');
+    var abierto = form.classList.toggle('abierto');
+    botonFiltros.setAttribute('aria-expanded', abierto ? 'true' : 'false');
+  });
+
+  // WhatsApp: en el celular wa.me abre la app directo; en la compu se abre el chat en WhatsApp Web
+  var esCelular = /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent);
+  if (!esCelular) {
+    document.querySelectorAll('a[data-wa]').forEach(function (a) {
+      a.href = 'https://web.whatsapp.com/send?phone=' + a.dataset.wa;
+      a.target = 'whatsapp';
+    });
+  }
 })();
