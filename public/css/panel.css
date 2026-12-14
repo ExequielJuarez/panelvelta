@@ -282,3 +282,11 @@
   .tabla tr.fila { border-bottom: 3px solid var(--acento); }
   .tabla tr.fila:last-child { border-bottom: 0; }
 }
+/* Botón de Instagram (solo celular): reemplaza a "Llamar" */
+.btn-ig-movil { display: none; }
+@media (max-width: 760px) {
+  .c-wa .link--tel, .c-wa .nada, .c-ig { display: none !important; }
+  .btn-ig-movil { flex: 1 1 0; display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 40px; padding: 0 12px; border-radius: 10px; font-size: 14px; font-weight: 800; color: #fff; background: linear-gradient(45deg, #f09433, #dc2743 50%, #bc1888); white-space: nowrap; }
+  .btn-ig-movil svg { width: 18px; height: 18px; flex: none; }
+  .btn-ig-movil--no { background: var(--fondo); color: var(--linea-fuerte); border: 1px solid var(--linea); cursor: default; }
+}
