@@ -277,3 +277,8 @@
   .filtros__buscar select { max-width: 175px; }
 }
 .filtros__ir { display: none; }
+/* Celular: línea azul bien visible entre cada local */
+@media (max-width: 760px) {
+  .tabla tr.fila { border-bottom: 3px solid var(--acento); }
+  .tabla tr.fila:last-child { border-bottom: 0; }
+}
