@@ -25,6 +25,14 @@ function mapa(ubicacion, provincia) {
   return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${texto}, ${provincia}, Argentina`)}`;
 }
 
+// Página web → link absoluto (si se cargó "tienda.com" sin https:// el navegador lo tomaba como ruta del panel)
+function web(valor) {
+  const texto = String(valor || "").trim();
+  if (!texto) return null;
+  const url = /^https?:\/\//i.test(texto) ? texto : "https://" + texto.replace(/^\/+/, "");
+  return { url, texto: url.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "") };
+}
+
 const esLink = (texto) => /^https?:\/\//i.test(String(texto || "").trim());
 
-module.exports = { linkInstagram: instagram, linkWhatsapp: whatsapp, linkMapa: mapa, esLink };
+module.exports = { linkInstagram: instagram, linkWhatsapp: whatsapp, linkMapa: mapa, linkWeb: web, esLink };

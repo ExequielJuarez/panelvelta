@@ -64,23 +64,6 @@
     </select>
     <button type="submit" class="btn">Buscar</button>
   </form>
-
-  <% const totalRubros = Object.values(porRubro).reduce((s, n) => s + n, 0); %>
-  <div class="chips" aria-label="Filtrar por categoría">
-    <span class="chips__t">Categoría</span>
-    <a href="<%= url({ rubro: '' }) %>" class="chip chip--cat <%= !filtros.rubro ? 'activo' : '' %>">Todas <small><%= totalRubros %></small></a>
-    <% rubros.forEach(r => { %>
-      <a href="<%= url({ rubro: r }) %>" class="chip chip--cat <%= filtros.rubro === r ? 'activo' : '' %>"><%= r %> <small><%= porRubro[r] || 0 %></small></a>
-    <% }) %>
-  </div>
-
-  <div class="chips" aria-label="Filtrar por provincia">
-    <span class="chips__t">Provincia</span>
-    <a href="<%= url({ provincia: '' }) %>" class="chip <%= !filtros.provincia ? 'activo' : '' %>">Todas <small><%= resumen.total %></small></a>
-    <% provincias.filter(p => porProvincia[p]).forEach(p => { const c = porProvincia[p]; %>
-      <a href="<%= url({ provincia: p }) %>" class="chip <%= filtros.provincia === p ? 'activo' : '' %>" data-chip="<%= p %>" data-total="<%= c.total %>"><%= p %> <small><%= c.hechos %>/<%= c.total %></small></a>
-    <% }) %>
-  </div>
 </section>
 
 <% if (!grupos.length) { %>
@@ -139,7 +122,7 @@
               </td>
               <td data-t="Gmail"><% if (l.email) { %><a href="mailto:<%= l.email %>" class="link link--mail"><%= l.email %></a><% } else { %><span class="nada">—</span><% } %></td>
               <td data-t="Web">
-                <% if (l.web) { %><a href="<%= l.web %>" target="_blank" rel="noopener" class="link link--web"><%= l.web.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '') %></a>
+                <% const w = linkWeb(l.web); if (w) { %><a href="<%= w.url %>" target="_blank" rel="noopener noreferrer" class="link link--web"><%= w.texto %></a>
                 <% } else if (l.tieneWeb === false) { %><span class="sin-web">Sin web</span>
                 <% } else { %><span class="nada">Sin revisar</span><% } %>
               </td>

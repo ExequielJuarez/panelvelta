@@ -67,6 +67,12 @@ async function agregarColumnas(db) {
     await qi.addColumn("locales", col, { ...def, allowNull: true });
     console.log(`   + columna locales.${col}`);
   }
+  const deUsuarios = await qi.describeTable("usuarios");
+  for (const col of ["provincias", "rubros"]) {
+    if (deUsuarios[col]) continue;
+    await qi.addColumn("usuarios", col, { type: DataTypes.TEXT, allowNull: true });
+    console.log(`   + columna usuarios.${col}`);
+  }
 }
 
 async function preparar() {

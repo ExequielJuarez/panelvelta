@@ -1,5 +1,27 @@
 const bcrypt = require("bcryptjs");
 const db = require("../model/database/models");
+const PROVINCIAS = require("../data/provincias");
+const RUBROS = require("../data/rubros");
+
+// Lee los checkboxes de provincias/categorías (si marcó todas, se guarda como "todas")
+const elegidas = (valor, opciones) => {
+  const marcadas = [].concat(valor || []).map(String);
+  const lista = opciones.filter((o) => marcadas.includes(o));
+  return lista.length === opciones.length ? [] : lista;
+};
+
+// Datos comunes de la pantalla de usuarios (siempre con todas las opciones)
+async function pantallaUsuarios(extra) {
+  const usuarios = await db.Usuario.findAll({ order: [["rol", "ASC"], ["nombre", "ASC"]] });
+  const contactos = await db.Local.findAll({
+    attributes: ["contactadoPorId", [db.sequelize.fn("COUNT", db.sequelize.col("id")), "n"]],
+    where: { contactado: true },
+    group: ["contactadoPorId"],
+    raw: true,
+  });
+  const porUsuario = Object.fromEntries(contactos.map((c) => [c.contactadoPorId, Number(c.n)]));
+  return { titulo: "Equipo", seccion: "usuarios", usuarios, porUsuario, error: null, valores: {}, provincias: PROVINCIAS, rubros: RUBROS, ...extra };
+}
 
 // Solo permitimos volver a rutas internas
 const destinoSeguro = (url) =>
@@ -40,15 +62,7 @@ module.exports = {
 
   // ── Usuarios del equipo (solo superadmin) ───────────────────────
   async lista(req, res) {
-    const usuarios = await db.Usuario.findAll({ order: [["rol", "ASC"], ["nombre", "ASC"]] });
-    const contactos = await db.Local.findAll({
-      attributes: ["contactadoPorId", [db.sequelize.fn("COUNT", db.sequelize.col("id")), "n"]],
-      where: { contactado: true },
-      group: ["contactadoPorId"],
-      raw: true,
-    });
-    const porUsuario = Object.fromEntries(contactos.map((c) => [c.contactadoPorId, Number(c.n)]));
-    res.render("usuarios", { titulo: "Equipo", seccion: "usuarios", usuarios, porUsuario, error: null, valores: {} });
+    res.render("usuarios", await pantallaUsuarios());
   },
 
   async crear(req, res) {
@@ -56,6 +70,8 @@ module.exports = {
       nombre: String(req.body.nombre || "").trim(),
       usuario: String(req.body.usuario || "").trim().toLowerCase(),
       rol: ["superadmin", "admin"].includes(req.body.rol) ? req.body.rol : "equipo",
+      provincias: elegidas(req.body.provincias, PROVINCIAS),
+      rubros: elegidas(req.body.rubros, RUBROS),
     };
     const password = String(req.body.password || "");
     let error = null;
@@ -64,10 +80,7 @@ module.exports = {
     else if (password.length < 6) error = "La contraseña tiene que tener al menos 6 caracteres.";
     else if (await db.Usuario.count({ where: { usuario: valores.usuario } })) error = "Ese usuario ya existe.";
 
-    if (error) {
-      const usuarios = await db.Usuario.findAll({ order: [["rol", "ASC"], ["nombre", "ASC"]] });
-      return res.status(422).render("usuarios", { titulo: "Equipo", seccion: "usuarios", usuarios, porUsuario: {}, error, valores });
-    }
+    if (error) return res.status(422).render("usuarios", await pantallaUsuarios({ error, valores }));
     await db.Usuario.create({ ...valores, password: bcrypt.hashSync(password, 10) });
     req.session.flash = `Usuario "${valores.usuario}" creado.`;
     res.redirect("/usuarios");
@@ -83,6 +96,15 @@ module.exports = {
     }
     await u.update({ password: bcrypt.hashSync(password, 10) });
     req.session.flash = `Contraseña de ${u.nombre} actualizada.`;
+    res.redirect("/usuarios");
+  },
+
+  // Provincias y categorías que ve cada usuario (nada marcado = todas)
+  async asignar(req, res) {
+    const u = await db.Usuario.findByPk(req.params.id);
+    if (!u) return res.redirect("/usuarios");
+    await u.update({ provincias: elegidas(req.body.provincias, PROVINCIAS), rubros: elegidas(req.body.rubros, RUBROS) });
+    req.session.flash = `Asignación de ${u.nombre} guardada.`;
     res.redirect("/usuarios");
   },
 

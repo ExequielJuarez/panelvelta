@@ -117,4 +117,16 @@
         .catch(function () {});
     }, 8000);
   }
+
+  // Ventana de "Asignar": se cierra con el botón Cancelar, con Escape o tocando afuera
+  document.addEventListener('click', function (e) {
+    var cerrar = e.target.closest && e.target.closest('[data-cerrar]');
+    if (cerrar) return void (cerrar.closest('details').open = false);
+    document.querySelectorAll('details.asignar[open]').forEach(function (d) {
+      if (!d.contains(e.target)) d.open = false;
+    });
+  });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape') document.querySelectorAll('details.asignar[open]').forEach(function (d) { d.open = false; });
+  });
 })();

@@ -1,8 +1,7 @@
 const { Op } = require("sequelize");
 const db = require("../model/database/models");
-const PROVINCIAS = require("../data/provincias");
-const RUBROS = require("../data/rubros");
 const { esAdmin } = require("../helpers/roles");
+const { whereAlcance, puedeVer } = require("../helpers/alcance");
 
 const CAMPOS = ["provincia", "ubicacion", "nombre", "nombreLocal", "rubro", "instagram", "whatsapp", "telefono", "email", "web"];
 const LIMITES = { provincia: 60, ubicacion: 160, nombre: 80, nombreLocal: 120, rubro: 40, instagram: 120, whatsapp: 30, telefono: 30, email: 120, web: 200 };
@@ -28,15 +27,17 @@ function leerSeguidores(valor) {
 }
 
 // Lee y valida el formulario de un local
-function leerFormulario(body) {
+function leerFormulario(body, alcance) {
   const valores = {};
   for (const c of CAMPOS) valores[c] = String(body[c] || "").trim().slice(0, LIMITES[c]);
   const errores = {};
-  if (!PROVINCIAS.includes(valores.provincia)) errores.provincia = "Elegí la provincia.";
+  if (!alcance.provincias.includes(valores.provincia)) errores.provincia = "Elegí la provincia.";
   if (!valores.nombreLocal) errores.nombreLocal = "Escribí el nombre del local.";
   if (valores.email && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(valores.email)) errores.email = "El email no es válido.";
   if (valores.whatsapp && !/^[+\d\s()-]{6,30}$/.test(valores.whatsapp)) errores.whatsapp = "Solo números (con código de área).";
-  if (valores.rubro && !RUBROS.includes(valores.rubro)) errores.rubro = "Elegí una categoría de la lista.";
+  if (valores.rubro && !alcance.rubros.includes(valores.rubro)) errores.rubro = "Elegí una categoría de la lista.";
+  // Si tiene categorías asignadas, el local tiene que quedar en una de ellas (si no, no lo vería)
+  else if (!valores.rubro && alcance.limitaRubros) errores.rubro = "Elegí la categoría.";
   if (valores.web && !/^https?:\/\//i.test(valores.web)) valores.web = "https://" + valores.web;
   // ¿Tiene web? "si" / "no" / vacío = sin revisar (si se cargó el link, tiene)
   // Seguidores: "12.500", "12,5 mil", "12k" → 12500
@@ -58,15 +59,17 @@ const estadoContacto = (l) => ({
 module.exports = {
   // Listado dividido por provincia, con filtros
   async listado(req, res) {
-    const provincia = PROVINCIAS.includes(req.query.provincia) ? req.query.provincia : "";
+    const alcance = req.alcance;
+    const provincia = alcance.provincias.includes(req.query.provincia) ? req.query.provincia : "";
     const estado = ["pendientes", "contactados"].includes(req.query.estado) ? req.query.estado : "";
     const q = String(req.query.q || "").trim().slice(0, 80);
-    const rubro = RUBROS.includes(req.query.rubro) ? req.query.rubro : "";
+    const rubro = alcance.rubros.includes(req.query.rubro) ? req.query.rubro : "";
     const web = ["sin", "con", "revisar"].includes(req.query.web) ? req.query.web : "";
     const seg = RANGOS_SEGUIDORES[req.query.seg] ? req.query.seg : "";
     const orden = req.query.orden === "seguidores" ? "seguidores" : "";
 
-    const where = {};
+    const base = whereAlcance(alcance);
+    const where = { ...base };
     if (provincia) where.provincia = provincia;
     if (estado) where.contactado = estado === "contactados";
     if (rubro) where.rubro = rubro;
@@ -85,23 +88,16 @@ module.exports = {
         : [["provincia", "ASC"], ["nombreLocal", "ASC"]] });
 
     // Agrupados por provincia, en el orden de la lista de provincias
-    const grupos = PROVINCIAS.map((p) => ({ provincia: p, locales: locales.filter((l) => l.provincia === p) })).filter((g) => g.locales.length);
+    const grupos = alcance.provincias.map((p) => ({ provincia: p, locales: locales.filter((l) => l.provincia === p) })).filter((g) => g.locales.length);
 
-    // Cantidades por provincia (para los chips, sin filtros de búsqueda)
+    // Cantidades por provincia (para el selector y los totales, sin filtros de búsqueda)
     const conteo = await db.Local.findAll({
+      where: base,
       attributes: ["provincia", [db.sequelize.fn("COUNT", db.sequelize.col("id")), "total"], [db.sequelize.fn("SUM", db.sequelize.col("contactado")), "hechos"]],
       group: ["provincia"],
       raw: true,
     });
     const porProvincia = Object.fromEntries(conteo.map((c) => [c.provincia, { total: Number(c.total), hechos: Number(c.hechos) || 0 }]));
-    // Cantidades por categoría (dentro de la provincia elegida, para combinar los dos filtros)
-    const conteoRubro = await db.Local.findAll({
-      attributes: ["rubro", [db.sequelize.fn("COUNT", db.sequelize.col("id")), "total"]],
-      where: provincia ? { provincia } : {},
-      group: ["rubro"],
-      raw: true,
-    });
-    const porRubro = Object.fromEntries(conteoRubro.map((c) => [c.rubro || "", Number(c.total)]));
     const total = conteo.reduce((s, c) => s + Number(c.total), 0);
     const hechos = conteo.reduce((s, c) => s + (Number(c.hechos) || 0), 0);
 
@@ -113,20 +109,19 @@ module.exports = {
       porProvincia,
       resumen: { total, hechos, pendientes: total - hechos },
       filtros: { provincia, estado, q, rubro, web, seg, orden },
-      rubros: RUBROS,
-      porRubro,
     });
   },
 
   nuevo(req, res) {
-    const provincia = PROVINCIAS.includes(req.query.provincia) ? req.query.provincia : "";
-    res.render("local-form", { titulo: "Nuevo local", seccion: "locales", rubros: RUBROS, local: null, valores: { provincia }, errores: {} });
+    const { provincias } = req.alcance;
+    const provincia = provincias.includes(req.query.provincia) ? req.query.provincia : provincias.length === 1 ? provincias[0] : "";
+    res.render("local-form", { titulo: "Nuevo local", seccion: "locales", local: null, valores: { provincia }, errores: {} });
   },
 
   async crear(req, res) {
-    const { valores, errores } = leerFormulario(req.body);
+    const { valores, errores } = leerFormulario(req.body, req.alcance);
     if (Object.keys(errores).length) {
-      return res.status(422).render("local-form", { titulo: "Nuevo local", seccion: "locales", rubros: RUBROS, local: null, valores, errores });
+      return res.status(422).render("local-form", { titulo: "Nuevo local", seccion: "locales", local: null, valores, errores });
     }
     await db.Local.create(valores);
     req.session.flash = `"${valores.nombreLocal}" agregado en ${valores.provincia}.`;
@@ -135,16 +130,16 @@ module.exports = {
 
   async editar(req, res) {
     const local = await db.Local.findByPk(req.params.id);
-    if (!local) return res.redirect("/");
-    res.render("local-form", { titulo: "Editar local", seccion: "locales", rubros: RUBROS, local, valores: local.get(), errores: {} });
+    if (!puedeVer(req.alcance, local)) return res.redirect("/");
+    res.render("local-form", { titulo: "Editar local", seccion: "locales", local, valores: local.get(), errores: {} });
   },
 
   async actualizar(req, res) {
     const local = await db.Local.findByPk(req.params.id);
-    if (!local) return res.redirect("/");
-    const { valores, errores } = leerFormulario(req.body);
+    if (!puedeVer(req.alcance, local)) return res.redirect("/");
+    const { valores, errores } = leerFormulario(req.body, req.alcance);
     if (Object.keys(errores).length) {
-      return res.status(422).render("local-form", { titulo: "Editar local", seccion: "locales", rubros: RUBROS, local, valores, errores });
+      return res.status(422).render("local-form", { titulo: "Editar local", seccion: "locales", local, valores, errores });
     }
     await local.update(valores);
     req.session.flash = `"${valores.nombreLocal}" actualizado.`;
@@ -153,7 +148,7 @@ module.exports = {
 
   async borrar(req, res) {
     const local = await db.Local.findByPk(req.params.id);
-    if (local) {
+    if (puedeVer(req.alcance, local)) {
       await local.destroy();
       req.session.flash = `"${local.nombreLocal}" borrado.`;
     }
@@ -163,7 +158,7 @@ module.exports = {
   // Marcar / desmarcar "contactado". Queda el nombre de quien lo marcó y lo ven todos.
   async marcarContactado(req, res) {
     const local = await db.Local.findByPk(req.params.id);
-    if (!local) return res.status(404).json({ ok: false, mensaje: "Ese local ya no existe" });
+    if (!puedeVer(req.alcance, local)) return res.status(404).json({ ok: false, mensaje: "Ese local ya no existe" });
     const yo = req.session.usuarioLogueado;
     const marcar = req.body.contactado === true || req.body.contactado === "true" || req.body.contactado === "1";
 
@@ -186,7 +181,10 @@ module.exports = {
   // Estado de contacto de todos los locales (la página lo consulta cada pocos segundos
   // para que se vea en vivo cuando otro marca uno)
   async estado(req, res) {
-    const locales = await db.Local.findAll({ attributes: ["id", "contactado", "contactadoPorId", "contactadoPorNombre", "contactadoEn"] });
+    const locales = await db.Local.findAll({
+      where: whereAlcance(req.alcance),
+      attributes: ["id", "contactado", "contactadoPorId", "contactadoPorNombre", "contactadoEn"],
+    });
     res.json({ ok: true, locales: locales.map(estadoContacto) });
   },
 };

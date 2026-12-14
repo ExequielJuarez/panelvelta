@@ -14,7 +14,14 @@ module.exports = (sequelize, DataTypes) => {
       rubro: DataTypes.STRING(40),
       seguidores: DataTypes.INTEGER.UNSIGNED, // seguidores de Instagram (null = sin dato)
       telefono: DataTypes.STRING(30),
-      web: DataTypes.STRING(200), // link de su página, si tiene
+      // Link de su página, si tiene. Siempre se guarda con https:// para que sea un link externo
+      web: {
+        type: DataTypes.STRING(200),
+        set(valor) {
+          const t = String(valor || "").trim();
+          this.setDataValue("web", !t ? null : /^https?:\/\//i.test(t) ? t : "https://" + t.replace(/^\/+/, ""));
+        },
+      },
       tieneWeb: DataTypes.BOOLEAN, // true / false / null = sin revisar
       contactado: { type: DataTypes.BOOLEAN, allowNull: false, defaultValue: false },
       contactadoPorId: DataTypes.INTEGER.UNSIGNED,

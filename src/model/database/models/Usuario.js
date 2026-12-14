@@ -1,5 +1,21 @@
 // Personas del equipo que entran al panel
 module.exports = (sequelize, DataTypes) => {
+  // Columna de texto que guarda una lista (JSON) y se lee como array
+  const lista = (col) => ({
+    type: DataTypes.TEXT,
+    allowNull: true,
+    get() {
+      try {
+        const v = JSON.parse(this.getDataValue(col) || "[]");
+        return Array.isArray(v) ? v : [];
+      } catch {
+        return [];
+      }
+    },
+    set(v) {
+      this.setDataValue(col, Array.isArray(v) && v.length ? JSON.stringify(v) : null);
+    },
+  });
   const Usuario = sequelize.define(
     "Usuario",
     {
@@ -16,6 +32,9 @@ module.exports = (sequelize, DataTypes) => {
       },
       password: { type: DataTypes.CHAR(60), allowNull: false }, // hash bcrypt
       rol: { type: DataTypes.ENUM("superadmin", "admin", "equipo"), allowNull: false, defaultValue: "equipo" },
+      // Provincias y categorías que puede ver (lista vacía = todas)
+      provincias: lista("provincias"),
+      rubros: lista("rubros"),
     },
     {
       tableName: "usuarios",

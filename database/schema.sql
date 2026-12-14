@@ -8,6 +8,8 @@ CREATE TABLE IF NOT EXISTS usuarios (
   usuario        VARCHAR(40)   NOT NULL,
   password       CHAR(60)      NOT NULL COMMENT 'hash bcrypt',
   rol            ENUM('superadmin', 'admin', 'equipo') NOT NULL DEFAULT 'equipo',
+  provincias     TEXT          NULL COMMENT 'JSON: provincias que ve (NULL = todas)',
+  rubros         TEXT          NULL COMMENT 'JSON: categorías que ve (NULL = todas)',
   creado_en      DATETIME      NOT NULL,
   actualizado_en DATETIME      NOT NULL,
   PRIMARY KEY (id),

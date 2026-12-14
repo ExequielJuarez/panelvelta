@@ -1,7 +1,13 @@
 <% locals.estilo = 'panel' %>
 <%- include('partials/head') %>
 <%- include('partials/panel-inicio') %>
-<% const v = valores || {}; %>
+<% const v = valores || {};
+   // Texto corto de lo asignado ("Todas" si no tiene nada limitado)
+   const resumenLista = (lista, todas) => !lista || !lista.length ? todas : lista.length <= 2 ? lista.join(', ') : lista.slice(0, 2).join(', ') + ' y ' + (lista.length - 2) + ' más';
+   // Grupo de casillas de provincias o categorías
+   const casillas = (nombre, opciones, marcadas) => opciones.map(o =>
+     '<label class="check"><input type="checkbox" name="' + nombre + '" value="' + o.replace(/"/g, '&quot;') + '"' + ((marcadas || []).includes(o) ? ' checked' : '') + '><span>' + o + '</span></label>'
+   ).join(''); %>
 
 <section class="cab">
   <div>
@@ -15,15 +21,39 @@
     <h2 class="tarjeta__titulo">Personas con acceso</h2>
     <div class="tabla-envoltura">
       <table class="tabla tabla--simple">
-        <thead><tr><th>Nombre</th><th>Usuario</th><th>Rol</th><th>Contactados</th><th><span class="oculto">Acciones</span></th></tr></thead>
+        <thead><tr><th>Nombre</th><th>Usuario</th><th>Rol</th><th>Ve</th><th>Contactados</th><th><span class="oculto">Acciones</span></th></tr></thead>
         <tbody>
           <% usuarios.forEach(u => { %>
             <tr>
               <td data-t="Nombre"><strong><%= u.nombre %></strong></td>
               <td data-t="Usuario"><%= u.usuario %></td>
               <td data-t="Rol"><span class="etiqueta <%= u.rol !== 'equipo' ? 'etiqueta--admin' : '' %>"><%= nombreRol(u.rol) %></span></td>
+              <td data-t="Ve" class="asignado">
+                <% if (u.rol === 'superadmin') { %>
+                  <span class="apagado">Todo</span>
+                <% } else { %>
+                  <span><b>Prov.:</b> <%= resumenLista(u.provincias, 'Todas') %></span>
+                  <span><b>Cat.:</b> <%= resumenLista(u.rubros, 'Todas') %></span>
+                <% } %>
+              </td>
               <td data-t="Contactados"><%= porUsuario[u.id] || 0 %></td>
               <td class="fila__acciones">
+                <% if (u.rol !== 'superadmin') { %>
+                  <details class="mini asignar">
+                    <summary class="btn btn--chico">Asignar</summary>
+                    <form action="/usuarios/<%= u.id %>/asignacion?_method=PUT" method="POST" class="mini__form mini__form--asignar">
+                      <p class="asignar__nombre">Qué ve <%= u.nombre %></p>
+                      <p class="asignar__t">Provincias <small>(nada marcado = todas)</small></p>
+                      <div class="checks"><%- casillas('provincias', provincias, u.provincias) %></div>
+                      <p class="asignar__t">Categorías <small>(nada marcado = todas)</small></p>
+                      <div class="checks"><%- casillas('rubros', rubros, u.rubros) %></div>
+                      <div class="asignar__botones">
+                        <button type="button" class="btn btn--chico" data-cerrar>Cancelar</button>
+                        <button type="submit" class="btn btn--primario btn--chico">Guardar asignación</button>
+                      </div>
+                    </form>
+                  </details>
+                <% } %>
                 <details class="mini">
                   <summary class="btn btn--chico">Contraseña</summary>
                   <form action="/usuarios/<%= u.id %>/clave?_method=PUT" method="POST" class="mini__form">
@@ -60,6 +90,16 @@
           <option value="superadmin" <%= v.rol === 'superadmin' ? 'selected' : '' %>>Superadmin (todo, y crea usuarios)</option>
         </select>
       </label>
+      <fieldset class="campo campo--checks">
+        <legend>Provincias que ve</legend>
+        <div class="checks"><%- casillas('provincias', provincias, v.provincias) %></div>
+        <small>Si no marcás ninguna, ve todas.</small>
+      </fieldset>
+      <fieldset class="campo campo--checks">
+        <legend>Categorías que ve</legend>
+        <div class="checks"><%- casillas('rubros', rubros, v.rubros) %></div>
+        <small>Si no marcás ninguna, ve todas. El superadmin siempre ve todo.</small>
+      </fieldset>
       <button type="submit" class="btn btn--primario">Crear usuario</button>
     </form>
   </section>
